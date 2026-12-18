@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0009-3013-4978"
 license: MIT
 repository-code: "https://github.com/dimhold/new-year-snow"
-date-released: 2026-12-15
+version: 1.0.0
+date-released: 2026-12-18
 abstract: >-
   Counts of white New Year's Eves (at least 1 cm of snow on the ground on
   the morning of 31 December at the city's main station) for 21 cities of
@@ -21,12 +22,20 @@ abstract: >-
   and none whiter; the largest drop, Kaliningrad from 18 of 29 to 11 of 30,
   is not clear of chance after correction for 10 tests, and it depends on
   values added after they were seen. The 7-year green run of Warsaw and
-  Brest (2018-2024) has a 20-43% chance under independent years. The work
-  also documents whole winters of false zeros in the ECA&D copy of Nizhny
+  Brest (2018-2024) has a 20-43% chance under independent years. The same
+  count for the morning of 1 January agrees with 31 December in 1100 of
+  1162 city years; the snow was gone by morning 20 times, in a thaw 18
+  times of the 19 with weather data. On 1 January 5 of the 10 comparable
+  cities became less white and none whiter. Kaliningrad's 14 green
+  1 Januaries in a row (2011-2024) have a 15% chance of appearing somewhere
+  among the 36 city mornings. Belhydromet's list of snowless New Years in
+  Minsk agrees with the station in 39 of 41 readable years. The work also
+  documents whole winters of false zeros in the ECA&D copy of Nizhny
   Novgorod and likely Rostov on Don.
 keywords:
   - snow depth
   - New Year's Eve
+  - New Year's Day
   - white Christmas
   - station data
   - ECA&D
