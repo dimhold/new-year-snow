@@ -7,12 +7,15 @@ status: closed
 lang: en
 access: public
 public_repo: https://github.com/dimhold/new-year-snow
+doi: https://doi.org/10.5281/zenodo.25380552
 started: 2026-12-13
 closed: 2026-12-17
 published: 2026-12-15
 ---
 
 # Is snow on New Year's Eve getting rarer, or does it only seem so?
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25380552.svg)](https://doi.org/10.5281/zenodo.25380552)
 
 ## Answer
 
@@ -257,3 +260,7 @@ terms of each source (`data/README.md`).
 - 2026-12-17: science review of the 1 January addition in 3 rounds
   (`reviews/04-science-jan1.md`), style review and a test with a fresh
   reader; the addition published.
+- 2026-12-18: release v1.0.0 archived on Zenodo, DOI
+  [10.5281/zenodo.25380552](https://doi.org/10.5281/zenodo.25380552)
+  (all versions); the code is also saved in
+  [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/dimhold/new-year-snow).
