@@ -1,0 +1,156 @@
+claim,key,value
+C54,1 cm arrived overnight (list file),42
+C54,1 cm arrived: total; doubtful (another record white on 31 Dec); list,42; 5; Kaliningrad 1977 Rostov-on-Don 1954 Tallinn 2018 Vilnius 2018 Voronezh 2015
+C54,1 cm gone: total; not doubtful,20; 20
+C54,1 cm: both known; white-white; white-green; green-white; green-green,1162; 834; 20; 42; 266
+C54,10 cm arrived overnight (list file),21
+C54,10 cm arrived: total; doubtful (another record white on 31 Dec); list,21; 3; Brest 2009 Minsk 1984 Rostov-on-Don 1982
+C54,10 cm gone: total; not doubtful,28; 23
+C54,10 cm: both known; white-white; white-green; green-white; green-green,1162; 520; 28; 21; 593
+C55,Astana group 31 Dec -> 1 Jan,always white 50/50 -> always white 48/48
+C55,Kazan group 31 Dec -> 1 Jan,always white 75/75 -> always white 74/74
+C55,Nizhny Novgorod group 31 Dec -> 1 Jan,always white 75/75 -> always white 75/75
+C55,Tallinn group 31 Dec -> 1 Jan,often green 49/76 -> mostly white 55/76
+C55,Tallinn white then green; green then white,2; 8
+C55,Yekaterinburg group 31 Dec -> 1 Jan,always white 76/76 -> always white 75/75
+C55,cities in the same group on both mornings,17 of 18
+C56,"Tallinn 1991-2020 green on 31 Dec, white on 1 Jan: years (depth on 1 Jan)",2003 (1) 2006 (2) 2007 (2) 2015 (1) 2017 (3) 2018 (1)
+C56,normal 10 cm Brest 1 Jan,"fall -17 points (-36 to +4), 9/30 -> 4/30, Holm p 1.0"
+C56,normal 10 cm Brest 31 Dec,"fall -27 points (-46 to -4), excludes 0, 12/30 -> 4/30, Holm p 0.391"
+C56,normal 10 cm Kaliningrad 1 Jan,"fall -4 points (-24 to +16), 6/29 -> 5/30, Holm p 1.0"
+C56,normal 10 cm Kazan 1 Jan,"rise +0 points (-14 to +14), 28/29 -> 29/30, Holm p 1.0"
+C56,normal 10 cm Moscow 1 Jan,"fall -16 points (-36 to +6), 24/29 -> 20/30, Holm p 1.0"
+C56,normal 10 cm Nizhny Novgorod 1 Jan,"fall -3 points (-18 to +11), 29/30 -> 28/30, Holm p 1.0"
+C56,normal 10 cm Saint Petersburg 1 Jan,"fall -20 points (-42 to +5), 17/30 -> 11/30, Holm p 1.0"
+C56,normal 10 cm Tallinn 1 Jan,"fall -10 points (-32 to +13), 11/30 -> 8/30, Holm p 1.0"
+C56,normal 10 cm Tallinn 31 Dec,"fall -17 points (-38 to +7), 12/30 -> 7/30, Holm p 1.0"
+C56,normal 10 cm Voronezh 1 Jan,"rise +3 points (-21 to +27), 15/30 -> 16/30, Holm p 1.0"
+C56,normal 10 cm Voronezh 31 Dec,"none +0 points (-24 to +24), 16/30 -> 16/30, Holm p 1.0"
+C56,normal 10 cm Warsaw 1 Jan,"fall -10 points (-28 to +9), 6/30 -> 3/30, Holm p 1.0"
+C56,normal 10 cm Yekaterinburg 1 Jan,"none +0 points (-15 to +15), 28/30 -> 28/30, Holm p 1.0"
+C56,normal 2 cm Brest 1 Jan,"fall -13 points (-36 to +11), 19/30 -> 15/30, Holm p 1.0"
+C56,normal 2 cm Kaliningrad 1 Jan,"fall -22 points (-43 to +3), 16/29 -> 10/30, Holm p 1.0"
+C56,normal 2 cm Kazan 1 Jan,"none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0"
+C56,normal 2 cm Moscow 1 Jan,"fall -7 points (-21 to +6), 29/29 -> 28/30, Holm p 1.0"
+C56,normal 2 cm Nizhny Novgorod 1 Jan,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0"
+C56,normal 2 cm Saint Petersburg 1 Jan,"fall -17 points (-36 to +3), 27/30 -> 22/30, Holm p 1.0"
+C56,normal 2 cm Tallinn 1 Jan,"fall -3 points (-26 to +20), 19/30 -> 18/30, Holm p 1.0"
+C56,normal 2 cm Voronezh 1 Jan,"fall -7 points (-27 to +14), 25/30 -> 23/30, Holm p 1.0"
+C56,normal 2 cm Warsaw 1 Jan,"fall -23 points (-44 to +1), 15/30 -> 8/30, Holm p 1.0"
+C56,normal 2 cm Yekaterinburg 1 Jan,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0"
+C56,normal Brest 1 Jan,"fall -10 points (-33 to +14), 19/30 -> 16/30, Holm p 1.0"
+C56,normal Brest 31 Dec,"fall -7 points (-30 to +18), 17/30 -> 15/30, Holm p 1.0"
+C56,normal Kaliningrad 1 Jan,"fall -25 points (-47 to +0), 17/29 -> 10/30, Holm p 0.6921"
+C56,normal Kazan 1 Jan,"none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0"
+C56,normal Moscow 1 Jan,"fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0"
+C56,normal Nizhny Novgorod 1 Jan,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0"
+C56,normal Saint Petersburg 1 Jan,"fall -17 points (-35 to +2), 28/30 -> 23/30, Holm p 1.0"
+C56,normal Tallinn 1 Jan,"none +0 points (-22 to +22), 21/30 -> 21/30, Holm p 1.0"
+C56,normal Tallinn 31 Dec,"fall -20 points (-41 to +5), 21/30 -> 15/30, Holm p 1.0"
+C56,normal Voronezh 1 Jan,"none +0 points (-18 to +18), 26/30 -> 26/30, Holm p 1.0"
+C56,normal Voronezh 31 Dec,"fall -7 points (-26 to +13), 26/30 -> 24/30, Holm p 1.0"
+C56,normal Warsaw 1 Jan,"fall -17 points (-39 to +8), 16/30 -> 11/30, Holm p 1.0"
+C56,normal Yekaterinburg 1 Jan,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0"
+C57,Brest longest green run 31 Dec / 1 Jan,"7 (2018-2024), p 0.196 / 10 (2015-2024), p 0.007"
+C57,Brest night 2025 (1 January 2026),"1.0 cm, white 1"
+C57,Kaliningrad 1 Jan 1991-2020 from letter: years; white,18; 2
+C57,Kaliningrad 1 Jan 1991-2020 from other sources: years; white,12; 8
+C57,Kaliningrad SYNOP on 1 January of nights 2011-2024,no report 5 silent 9
+C57,Kaliningrad longest green run 31 Dec / 1 Jan,"8 (1987-1994), p 0.195 / 14 (2011-2024), p 0.004"
+C57,Tallinn longest green run 31 Dec / 1 Jan,"6 (2015-2020), p 0.089 / 4 (1989-1992), p 0.271"
+C57,Vienna longest green run 31 Dec / 1 Jan,"7 (1986-1992), p 0.791 / 7 (1974-1980), p 0.55"
+C57,Warsaw longest green run 31 Dec / 1 Jan,"7 (2018-2024), p 0.432 / 10 (2015-2024), p 0.096"
+C57,Warsaw night 2025 (1 January 2026),"23.0 cm, white 1"
+C57,chance that at least 1 of 36 city mornings has a run as unlikely as Brest's (per city 0.00685),0.22
+C57,chance that at least 1 of 36 city mornings has a run as unlikely as Kaliningrad's (per city 0.00443),0.15
+C58,Minsk 1 Jan 1975-2025: years; read; agree; disagree; unknown,51; 41; 39; 2; 10
+C58,disagree,"1981 (night 1980) Belhydromet snow, ours absent rihmi_letter H=0 S=0 Q1=1; 1985 (night 1984) Belhydromet absent, ours snow hsdsd SD=16 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0"
+C58,listed absent: ours absent with cover state; absent depth only; snow; unknown,2; 3; 1; 5
+C58,not listed: ours snow; absent; unknown,34; 1; 5
+C58,unknown years (1 January),1975 1994 1996 1997 1998 1999 2014 2018 2024 2025
+C58,without depth-only years: read; agree,38; 36
+C59,Brest far south-west: snowless New Year every  1975-2025,22 of 51; 1976 1981 1984 1988 1989 1990 1991 1994 1995 2005 2007 2012 2014 2017 2018 2019 2020 2021 2022 2023 2024 2025
+C59,Minsk centre: snowless New Year once in 4-5 ye 1975-2025,6 of 41; 1976 1981 1990 1995 2005 2007
+C59,Minsk more than 15 cm about once in 4 years (S 1951-2026,13 of 65; 1953 1955 1960 1967 1968 1969 1978 1979 1982 1985 1987 2002 2011
+C59,Minsk more than 15 cm about once in 4 years (S 1975-2025,7 of 41; 1978 1979 1982 1985 1987 2002 2011
+C59,Minsk not more than 15 cm since 2012 (S11) 2012-2025,0 of 10; 2012:3 2013:7 2015:2 2016:8 2017:1 2019:12 2020:4 2021:1 2022:2 2023:10
+C59,Vitebsk north: snowless New Year once in 8 years 1975-2025,0 of 20; 
+C60,Minsk SYNOP 1 Jan 2001-2025 white; silent,19; 6
+C60,Minsk SYNOP silent on 1 Jan 2001-2025 (year of 1 Jan); Belhydromet list 2001-2025,2005 2007 2014 2018 2024 2025; 2005 2007 2014 2018 2024 2025
+C61,all items vs station: labels; agree; disagreements,83; 76; Saint Petersburg 2020 green/1; Saint Petersburg 2024 white/0; Moscow 2013 green/1; Brest 2017 white/0; Tallinn 2017 green/1; Tallinn 2024 green/1; Riga 2023 white/0
+C61,items of 1 January vs station: labels; agree; disagreements,55; 49; Moscow 2013 green/1; Saint Petersburg 2020 green/1; Saint Petersburg 2024 white/0; Tallinn 2017 green/1; Tallinn 2018 green/1; Tallinn 2024 green/1
+C62,era5land_white vs photos without station or SYNOP: labels; photo green series white; reverse,45; 13; 0
+C62,ims_white vs photos without station or SYNOP: labels; photo green series white; reverse,45; 9; 1
+C62,photos vs SYNOP: labels; agree; photo green report snow; reverse,63; 51; 12; 0
+C63,"Brest (south-west) | station 1 Jan, all known years","44 of 76 white (0.58), 1950-2025 "
+C63,"Brest (south-west) | station 1 Jan, last 30 known years","14 of 30 white (0.47), 1996-2025 "
+C63,Kaliningrad | era5land_white 1 Jan 2004-2023,"agree 16 of 20; differ: [2004, 2008, 2009, 2011] "
+C63,Kaliningrad | ims_white 1 Jan 2004-2023,"agree 12 of 20; differ: [2007, 2008, 2009, 2011, 2012, 2017, 2018, 2021] "
+C63,Kaliningrad | station_white 1 Jan 2004-2023,"agree 15 of 20; differ: [2009, 2011, 2014, 2017, 2021] "
+C63,"Minsk (centre) | station 1 Jan, all known years","41 of 50 white (0.82), 1950-2006 "
+C63,"Minsk (centre) | station 1 Jan, last 30 known years","23 of 30 white (0.77), 1970-2006 "
+C63,Moscow | 1 January depth by source,ecad 2; era5_land 17; ghcn 2; rihmi 2 match
+C63,Moscow | 1 January depth by source,era5_land 12; ghcn 3; rihmi 3 match
+C63,Moscow | 1 January depth by source,era5_land 3; ghcn 3; rihmi 3 match
+C63,Moscow | 1 January depth by source,era5_land 4; rihmi 0 match
+C63,Moscow | 1 January depth by source,era5_land 5; ghcn 1; rihmi 1 match
+C63,"Moscow | green years on 1 Jan, all known years",green: [2017]; 73 known years 1950-2024 match
+C63,Vilnius | era5land_white 1 Jan 2005-2024,green 6 of 20 known 
+C63,Vilnius | ims_white 1 Jan 2005-2024,green 8 of 20 known 
+C63,Vilnius | station_white 1 Jan 2005-2024,green 7 of 9 known 
+C64,"depth: ISD patchy, station white",n 7; agree or white 0; 
+C64,depth: city years with station value and ISD white/green,n 375; agree or white 357; 
+C64,"depth: same, 1973-1999",n 187; agree or white 180; 
+C64,"depth: same, 2000-2025",n 187; agree or white 176; 
+C64,open: open 2000-2025 city years with an ISD row; answered,n 80; agree or white 7; Kyiv 2005 patchy ; Kyiv 2007 patchy ; Kyiv 2011 patchy ; Vienna 2010 green 0; Vienna 2014 white 5; Vilnius 2003 white 20; Vitebsk 2002 white 19
+C64,snowfall: snowfall with 0 cm in the morning,n 83; agree or white ; 
+C64,snowfall: snowfall=0: station white,n 263; agree or white 131; 
+C64,snowfall: snowfall=1: station white,n 458; agree or white 375; 
+C65,forum and review items; post days,32; 02.01:2 31.12:30
+C66,1 cm gone overnight: nights; confirmed; doubtful; series only,20; 12; 0; 8
+C66,1 cm list (verdict),Brest 2017 2->0 (confirmed); Kaliningrad 1964 11->0 (confirmed); Kaliningrad 1982 2->0 (confirmed); Kaliningrad 2014 4->0 (series only); Kaliningrad 2017 5->0 (series only); Kyiv 1964 2->0 (confirmed); Minsk 1958 3->0 (confirmed); Riga 1963 4->0 (confirmed); Riga 1973 1->0 (series only); Riga 1982 1->0 (confirmed); Rostov-on-Don 1979 1->0 (confirmed); Rostov-on-Don 2014 1->0 (series only); Tallinn 1980 2->0 (series only); Tallinn 2022 2->0 (series only); Vienna 1977 1->0 (series only); Vilnius 1958 3->0 (confirmed); Warsaw 1965 7->0 (series only); Warsaw 1982 4->0 (confirmed); Warsaw 2011 1->0 (confirmed); Warsaw 2017 1->0 (confirmed)
+C66,1 cm: nights with weather; thaw among them,19; 18
+C66,"Brest 2017: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","2->0; 3.3/7; 5.1/0.5; 6, 1; 0/1"
+C66,"Kaliningrad 1964: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","11->0; 4.6/4.9; 1.8/5.3; , ; 5/2"
+C66,"Kaliningrad 2014: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","4->0; 1.8/4.9; 1.4/0.3; 4.4, 1; 1/1"
+C66,"Kaliningrad 2017: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","5->0; 3.5/9.4; 1.9/8.7; 8.2, 1; 2/1"
+C66,"Rostov-on-Don 2014: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","1->0; -4.6/-5.5; 0/0; -5.7, 0; 1/1"
+C66,"Warsaw 2017: cm; TMAX 31/1; PRCP 31/1; ISD night max, rain; ERA5","1->0; /; 3.8/0; 9, 1; 3/0"
+C66,depth on 31 Dec 1 to 4 cm,17 of 20
+C66,nights with 2 or more cities,1958: Minsk Vilnius; 1964: Kaliningrad Kyiv; 1982: Kaliningrad Riga Warsaw; 2014: Kaliningrad Rostov-on-Don; 2017: Brest Kaliningrad Warsaw
+C66,no weather,Warsaw 1965
+C66,one-night snow,Brest 2017 Kyiv 1964 Tallinn 1980 Vienna 1977 Warsaw 2011 Warsaw 2017
+C66,thaw base rate green-green all: city years with weather; thaw,258; 217
+C66,thaw base rate green-green cities with snow gone: city years with weather; thaw,232; 197
+C66,thaw base rate green-white all: city years with weather; thaw,42; 29
+C66,thaw base rate green-white cities with snow gone: city years with weather; thaw,37; 27
+C66,thaw base rate white-green all: city years with weather; thaw,19; 18
+C66,thaw base rate white-green cities with snow gone: city years with weather; thaw,19; 18
+C66,thaw base rate white-white all: city years with weather; thaw,818; 323
+C66,thaw base rate white-white cities with snow gone: city years with weather; thaw,311; 145
+C66,thaw only by TMAX of 1 January (1 cm),Rostov-on-Don 1979
+C67,10 cm gone overnight: nights; confirmed; doubtful; series only,28; 18; 5; 5
+C67,10 cm list (verdict),Almaty 2001 10->6 (confirmed); Astana 2003 10->9 (confirmed); Brest 1964 12->9 (confirmed); Brest 1966 11->8 (confirmed); Brest 1970 13->9 (confirmed); Brest 2000 10->9 (confirmed); Kaliningrad 1964 11->0 (confirmed); Kaliningrad 1965 11->7 (confirmed); Kaliningrad 1967 10->9 (confirmed); Kaliningrad 2000 13->8 (doubtful); Kaliningrad 2025 11->7 (series only); Kyiv 1981 10->8 (confirmed); Moscow 1982 10->9 (doubtful); Moscow 1991 10->9 (confirmed); Moscow 1994 10->8 (confirmed); Rostov-on-Don 1955 12->8 (confirmed); Rostov-on-Don 2001 10->5 (confirmed); Rostov-on-Don 2025 10->9 (series only); Saint Petersburg 1984 12->8 (doubtful); Saint Petersburg 2014 13->6 (series only); Tallinn 1961 14->9 (confirmed); Vienna 1964 10->9 (series only); Voronezh 1962 10->9 (doubtful); Voronezh 1970 10->5 (confirmed); Voronezh 2002 10->8 (confirmed); Voronezh 2022 14->7 (confirmed); Voronezh 2023 11->6 (doubtful); Warsaw 1964 12->2 (series only)
+C67,10 cm: drop of 1-3 cm; median drop,13 of 28; 4.0
+C67,10 cm: nights with weather; thaw among them,25; 20
+C68,Kaliningrad 1 Jan years from the letter,1983 1987 1988 1989 1990 1991 1993 1994 1997 1998 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+C68,Kaliningrad known years 31 Dec / 1 Jan,75 / 75
+C68,Rostov-on-Don 1 Jan years from the letter,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+C68,Rostov-on-Don known years 31 Dec / 1 Jan,59 / 62
+C68,letter Kaliningrad: rows; valid; overlap; agree; open; answered; white; detail; vs ERA5; vs IMS; vs photo; unanswered,76; 75; 47; 47; 15; 15; 1; 2011 0; 2012 0; 2013 0; 2014 0; 2015 0; 2016 0; 2017 0; 2018 0; 2019 0; 2020 0; 2021 0; 2022 0; 2023 0; 2024 0; 2025 7; 12/15; 12/15; 11/13; 
+C68,letter Kyiv: rows; valid; overlap; agree; open; answered; white; detail; vs ERA5; vs IMS; vs photo; unanswered,42; 38; 37; 37; 0; 0; 0; ; 0/0; 0/0; 0/0; 
+C68,letter Minsk: rows; valid; overlap; agree; open; answered; white; detail; vs ERA5; vs IMS; vs photo; unanswered,42; 40; 39; 39; 0; 0; 0; ; 0/0; 0/0; 0/0; 
+C68,letter Rostov-on-Don: rows; valid; overlap; agree; open; answered; white; detail; vs ERA5; vs IMS; vs photo; unanswered,76; 62; 46; 46; 20; 16; 5; 2010 0; 2011 0; 2012 0; 2013 0; 2014 0; 2015 17; 2016 8; 2017 0; 2018 17; 2019 0; 2020 0; 2021 12; 2022 0; 2023 0; 2024 0; 2025 9; 12/16; 12/16; 6/6; 2006 (9999;99;9;0;0); 2007 (9999;99;9;0;0); 2008 (9999;99;9;0;0); 2009 (9999;99;9;0;0)
+C68,letter all: rows; valid; overlap; agree; open; answered; white; detail; vs ERA5; vs IMS; vs photo; unanswered,236; 215; 169; 169; 35; 31; 6; 2011 0; 2012 0; 2013 0; 2014 0; 2015 0; 2016 0; 2017 0; 2018 0; 2019 0; 2020 0; 2021 0; 2022 0; 2023 0; 2024 0; 2025 7; 2010 0; 2011 0; 2012 0; 2013 0; 2014 0; 2015 17; 2016 8; 2017 0; 2018 17; 2019 0; 2020 0; 2021 12; 2022 0; 2023 0; 2024 0; 2025 9; 24/31; 24/31; 17/19; 2006 (9999;99;9;0;0); 2007 (9999;99;9;0;0); 2008 (9999;99;9;0;0); 2009 (9999;99;9;0;0)
+C69,CIS silent 06 reports: city-years; national below 1 cm; silent with snow,26; 20; Saint Petersburg 2001 32.0 cm Saint Petersburg 2006 8.0 cm Saint Petersburg 2014 6.0 cm Voronezh 2001 40.0 cm Voronezh 2004 8.0 cm Voronezh 2015 2.0 cm
+C69,GHCN validation on 1 January Brest,fail; agreement 0.915
+C69,GHCN validation on 1 January Warsaw,pass; agreement 1.0
+C69,Gomel 1 Jan 2000-2025 by report,green 2 silent 11 white 13
+C69,Grodno 1 Jan 2000-2025 by report,green 2 no report 5 patchy 2 silent 7 white 10
+C69,Minsk 1 Jan 2000-2025 by report,silent 6 white 20
+C69,Mogilev 1 Jan 2000-2025 by report,green 1 patchy 2 silent 6 white 17
+C69,Vitebsk 1 Jan 2000-2025 by report,green 2 silent 4 unknown 1 white 19
+C69,"calibration, 06 report without group 4: city-years; national below 1 cm",38; 28
+C69,"calibration, group 4 present: city-years; agree",52; 52
+C69,new overlap: city-years; agree,36; 36
+C69,synop-cities rows,182

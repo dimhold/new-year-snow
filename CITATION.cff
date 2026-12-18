@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Is snow on New Year's Eve getting rarer? 22 cities and 76 winters of station data"
+type: software
+authors:
+  - family-names: Semenkevich
+    given-names: Dmitriy
+    orcid: "https://orcid.org/0009-0009-3013-4978"
+license: MIT
+repository-code: "https://github.com/dimhold/new-year-snow"
+date-released: 2026-12-15
+abstract: >-
+  Counts of white New Year's Eves (at least 1 cm of snow on the ground on
+  the morning of 31 December at the city's main station) for 21 cities of
+  Belarus, Russia, Ukraine, the Baltic states, Poland and Kazakhstan, plus
+  Vienna as a check, 1950-2025, from merged national station archives
+  (ECA&D, RIHMI-WDC, NSIDC HSDSD, IMGW, LHMT), with ERA5-Land, the IMS
+  snow map and raw SYNOP reports compared but not merged. Kazan,
+  Yekaterinburg and Nizhny Novgorod were white in every known year. Of 10
+  cities comparable between 1961-1990 and 1991-2020, 7 became less white
+  and none whiter; the largest drop, Kaliningrad from 18 of 29 to 11 of 30,
+  is not clear of chance after correction for 10 tests, and it depends on
+  values added after they were seen. The 7-year green run of Warsaw and
+  Brest (2018-2024) has a 20-43% chance under independent years. The work
+  also documents whole winters of false zeros in the ECA&D copy of Nizhny
+  Novgorod and likely Rostov on Don.
+keywords:
+  - snow depth
+  - New Year's Eve
+  - white Christmas
+  - station data
+  - ECA&D
+  - RIHMI-WDC
+  - ERA5-Land
+  - SYNOP
+  - Eastern Europe
+  - climate normals

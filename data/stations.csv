@@ -1,0 +1,26 @@
+# One station per city and source: the city's main synoptic station (named after the city);
+# where a source has several within 25 km, the one with the city's name and the longest record.
+# Chosen 2026-12-13 from station lists only, before any snow value was read (CRITERIA.md, dated note).
+city,ecad,ghcn,hsdsd,imgw,rihmi,note
+Minsk,399,BOM00026850,26850,,,
+Brest,653,BOM00033008,33008,,33008,ECA&D station 922 TERESPOL not picked; but the blend 653 itself takes Terespol (Poland 7.4 km) in 29 years 1973-2025 and every year after 2007
+Grodno,,BOM00026825,,,,
+Gomel,,BOM00033041,,,,
+Mogilev,,BOM00026863,,,,
+Vitebsk,,BOM00026666,,,,
+Moscow,87,RSM00027612,27612,,27612,VDNKh
+Saint Petersburg,85,RSM00026063,26063,,26063,
+Voronezh,1282,RSM00034123,34122,,34123,HSDSD index 34122 differs from GHCN 34123
+Rostov-on-Don,403,RSM00034730,34731,,,HSDSD index 34731 differs from GHCN 34730; GHCN AZOV not used
+Nizhny Novgorod,3224,RSM00027459,27553,,27459,HSDSD GOR'KIJ 27553 differs from GHCN 27459
+Kaliningrad,77,RSM00026702,26702,,,
+Kazan,391,RSM00027595,27595,,27595,
+Yekaterinburg,405,RSM00028440,28440,,28440,SVERDLOVSK in HSDSD
+Kyiv,252,UPM00033345,33345,,,
+Vilnius,202,LH000026730,26730,,,LHMT Vilniaus AMS (2016-2025) as an extra national source
+Riga,446,LG000026422,26422,,,ECA&D station 21960 RIGA LU not picked; but the blend 446 itself takes RIGA LU (central site about 4 km away) for 2019-2025
+Tallinn,11363,EN000026038,26038,,,
+Warsaw,209,PLM00012375,,352200375,,Okecie (WMO 12375) in every source; other Warsaw stations not used
+Almaty,3289,KZ000036870,36870,,,mountain stations not used
+Astana,3278,KZ000035188,35188,,,CELINOGRAD in HSDSD
+Vienna,16,AU000005901,,,,Hohe Warte; ECA&D 24756 duplicate name not used

@@ -1,0 +1,97 @@
+city,year,kind,photos,white,green,patchy,unclear,missing,label,majority,station_white,station_depth_cm,era5land_white,ims_white
+Kaliningrad,2019,calibration,9,0,0,0,9,0,too few,too few,0,0.0,0,0
+Moscow,2009,calibration,20,4,4,0,12,0,conflict,conflict,1,29.0,1,1
+Moscow,2010,calibration,14,7,1,0,6,0,conflict,white,1,29.0,1,1
+Moscow,2011,calibration,13,8,0,2,3,0,white,white,1,8.0,1,1
+Moscow,2012,calibration,20,4,1,1,14,0,conflict,white,1,17.0,1,1
+Moscow,2013,calibration,14,0,5,0,9,0,green,green,1,3.0,1,1
+Moscow,2014,calibration,20,4,5,1,10,0,conflict,green,1,14.0,1,1
+Moscow,2015,calibration,17,0,3,3,11,0,green,green,1,3.0,1,1
+Moscow,2016,calibration,18,0,10,0,8,0,green,green,1,21.0,1,1
+Moscow,2017,calibration,20,0,12,0,8,0,green,green,0,0.0,1,1
+Moscow,2018,calibration,17,1,6,0,10,0,conflict,green,1,23.0,1,1
+Moscow,2019,calibration,20,0,7,1,12,0,green,green,1,2.0,1,1
+Moscow,2021,calibration,20,0,12,2,6,0,green,green,1,23.0,1,1
+Moscow,2022,calibration,7,0,3,0,4,0,green,green,1,30.0,1,1
+Moscow,2023,calibration,20,3,4,0,13,0,conflict,green,1,17.0,1,0
+Moscow,2024,calibration,5,3,0,0,2,0,white,white,1,6.0,1,1
+Riga,2008,calibration,3,1,0,0,2,0,too few,too few,0,0.0,1,1
+Riga,2019,calibration,11,0,3,0,8,0,green,green,0,0.0,0,0
+Riga,2024,calibration,20,0,13,0,7,0,green,green,0,0.0,1,0
+Rostov-on-Don,2012,calibration,9,0,0,0,9,0,too few,too few,0,0.0,1,1
+Saint Petersburg,2008,calibration,13,1,6,0,6,0,conflict,green,1,7.0,1,1
+Saint Petersburg,2009,calibration,6,0,0,0,6,0,too few,too few,1,46.0,1,1
+Saint Petersburg,2010,calibration,20,20,0,0,0,0,white,white,1,34.0,1,1
+Saint Petersburg,2011,calibration,20,0,1,6,13,0,green,green,0,0.0,0,0
+Saint Petersburg,2012,calibration,20,13,0,2,5,0,white,white,1,19.0,1,1
+Saint Petersburg,2013,calibration,4,0,1,0,3,0,too few,too few,0,0.0,0,0
+Saint Petersburg,2014,calibration,10,0,0,0,10,0,too few,too few,1,13.0,1,1
+Saint Petersburg,2015,calibration,18,0,2,0,16,0,too few,too few,1,1.0,0,1
+Saint Petersburg,2017,calibration,19,3,5,1,10,0,conflict,green,1,1.0,1,1
+Saint Petersburg,2018,calibration,5,2,1,1,1,0,conflict,white,1,16.0,1,1
+Saint Petersburg,2019,calibration,15,0,3,1,11,0,green,green,0,0.0,0,0
+Saint Petersburg,2020,calibration,9,0,2,0,7,0,too few,too few,1,2.0,1,1
+Saint Petersburg,2022,calibration,17,0,4,2,11,0,green,green,1,7.0,1,1
+Saint Petersburg,2023,calibration,12,3,0,3,6,0,white,white,1,25.0,1,1
+Tallinn,2008,calibration,9,0,0,0,9,0,too few,too few,0,0.0,1,0
+Tallinn,2009,calibration,14,8,0,0,6,0,white,white,1,43.0,1,1
+Tallinn,2010,calibration,20,4,0,0,16,0,white,white,1,56.0,1,1
+Tallinn,2011,calibration,20,14,1,0,5,0,conflict,white,1,1.0,0,0
+Tallinn,2012,calibration,6,1,0,0,5,0,too few,too few,1,20.0,1,1
+Tallinn,2013,calibration,8,1,0,0,7,0,too few,too few,0,0.0,0,0
+Tallinn,2014,calibration,18,0,11,0,7,0,green,green,1,6.0,1,1
+Tallinn,2015,calibration,9,1,1,1,6,0,conflict,conflict,0,0.0,0,0
+Tallinn,2016,calibration,3,0,0,0,3,0,too few,too few,0,0.0,0,0
+Tallinn,2018,calibration,5,0,5,0,0,0,green,green,0,0.0,1,1
+Tallinn,2019,calibration,7,0,3,0,4,0,green,green,0,0.0,0,1
+Tallinn,2020,calibration,20,3,13,0,4,0,conflict,green,0,0.0,1,1
+Tallinn,2021,calibration,11,5,0,0,6,0,white,white,1,17.0,1,1
+Tallinn,2025,calibration,3,3,0,0,0,0,white,white,1,5.0,1,1
+Vienna,2008,calibration,8,0,1,0,7,0,too few,too few,0,0.0,0,0
+Vienna,2009,calibration,9,0,0,0,9,0,too few,too few,0,0.0,1,0
+Vienna,2010,calibration,4,1,2,1,0,0,conflict,green,0,0.0,1,0
+Vienna,2024,calibration,15,0,0,0,15,0,too few,too few,0,0.0,0,0
+Vienna,2025,calibration,15,0,4,0,11,0,green,green,0,0.0,1,0
+Vilnius,2017,calibration,20,0,10,0,10,0,green,green,0,0.0,0,0
+Vilnius,2018,calibration,19,5,2,11,1,0,conflict,white,0,0.0,1,1
+Vilnius,2019,calibration,6,0,4,0,2,0,green,green,0,0.0,1,0
+Vilnius,2023,calibration,10,0,4,0,6,0,green,green,0,0.0,0,0
+Vilnius,2024,calibration,9,0,1,0,8,0,too few,too few,0,0.0,0,0
+Warsaw,2008,calibration,7,0,2,1,4,0,green,green,0,0.0,1,0
+Warsaw,2009,calibration,20,1,2,0,17,0,conflict,green,1,4.0,1,1
+Warsaw,2011,calibration,14,0,2,0,12,0,too few,too few,1,1.0,1,0
+Warsaw,2012,calibration,18,2,9,0,7,0,conflict,green,0,0.0,0,0
+Warsaw,2013,calibration,19,0,11,0,8,0,green,green,0,0.0,0,0
+Warsaw,2014,calibration,18,2,6,0,10,0,conflict,green,1,2.0,1,1
+Warsaw,2015,calibration,18,0,1,0,17,0,too few,too few,0,0.0,0,0
+Warsaw,2016,calibration,20,0,4,7,9,0,green,green,0,0.0,0,0
+Warsaw,2017,calibration,19,0,1,0,18,0,too few,too few,1,1.0,1,0
+Warsaw,2018,calibration,10,0,0,0,10,0,too few,too few,0,0.0,0,0
+Warsaw,2019,calibration,18,0,15,0,3,0,green,green,0,0.0,0,0
+Warsaw,2022,calibration,16,0,10,0,6,0,green,green,0,0.0,0,0
+Warsaw,2023,calibration,3,0,3,0,0,0,green,green,0,0.0,0,0
+Warsaw,2025,calibration,7,3,0,0,4,0,white,white,1,12.0,1,0
+Kyiv,2000,open,3,0,2,0,1,0,too few,too few,,,0,1
+Kyiv,2003,open,4,1,2,0,1,0,conflict,green,,,1,0
+Kyiv,2004,open,9,0,8,0,1,0,green,green,,,1,0
+Kyiv,2006,open,5,0,4,0,1,0,green,green,,,1,0
+Kyiv,2013,open,19,0,6,0,13,0,green,green,,,1,0
+Minsk,2011,open,10,1,0,0,9,0,too few,too few,,,0,0
+Minsk,2013,open,6,0,1,0,5,0,too few,too few,,,0,1
+Riga,2009,open,4,1,0,0,3,0,too few,too few,,,1,1
+Riga,2010,open,5,1,0,0,4,0,too few,too few,,,1,1
+Riga,2011,open,5,0,0,0,5,0,too few,too few,,,0,0
+Riga,2012,open,20,0,2,2,16,0,green,green,,,1,1
+Riga,2013,open,6,0,1,0,5,0,too few,too few,,,0,0
+Riga,2014,open,9,3,0,3,3,0,white,white,,,1,1
+Riga,2016,open,20,0,4,0,16,0,green,green,,,0,0
+Riga,2018,open,8,0,7,0,1,0,green,green,,,1,1
+Vienna,2011,open,12,0,3,0,9,0,green,green,,,0,0
+Vienna,2013,open,19,0,7,0,12,0,green,green,,,0,0
+Vienna,2016,open,20,0,3,0,17,0,green,green,,,0,0
+Vienna,2018,open,18,0,5,0,13,0,green,green,,,0,0
+Vienna,2019,open,20,0,11,0,9,0,green,green,,,0,0
+Vienna,2020,open,20,0,10,0,10,0,green,green,,,0,0
+Vienna,2021,open,18,0,10,0,8,0,green,green,,,0,0
+Vienna,2022,open,19,0,7,0,12,0,green,green,,,0,0
+Vienna,2023,open,20,0,10,0,10,0,green,green,,,0,0

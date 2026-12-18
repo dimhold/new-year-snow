@@ -1,0 +1,331 @@
+city,year,h10_code,h10,h10_3x3,station_white,era5land_white,ims_white,photo_label
+Minsk,2011,42,,,,0,0,green
+Brest,2011,42,,,0,0,0,green
+Grodno,2011,42,,,,0,0,
+Gomel,2011,42,,,,0,0,
+Mogilev,2011,42,,,,0,0,green
+Vitebsk,2011,42,,,,0,0,patchy
+Moscow,2011,42,,,1,1,1,white
+Saint Petersburg,2011,212,,,0,0,0,green
+Voronezh,2011,42,,,1,1,0,
+Rostov-on-Don,2011,42,,,0,0,0,
+Nizhny Novgorod,2011,42,,,1,1,1,
+Kaliningrad,2011,42,,,0,0,0,patchy
+Kazan,2011,42,,,1,1,1,
+Yekaterinburg,2011,212,,,1,1,1,
+Kyiv,2011,42,,,,0,0,green
+Vilnius,2011,42,,,,0,0,
+Riga,2011,212,,,,0,0,green
+Tallinn,2011,212,,,1,0,0,white
+Warsaw,2011,42,,,1,1,0,green
+Almaty,2011,,outside area,,,1,0,
+Astana,2011,,outside area,,,1,1,white
+Vienna,2011,42,,,,0,0,
+Minsk,2012,42,,,,1,1,white
+Brest,2012,0,white,white,1,1,1,
+Grodno,2012,42,,,,1,1,patchy
+Gomel,2012,0,white,white,,1,1,
+Mogilev,2012,42,,,,1,1,white
+Vitebsk,2012,42,,,,1,1,
+Moscow,2012,42,,,1,1,1,white
+Saint Petersburg,2012,212,,,1,1,1,white
+Voronezh,2012,42,,,0,1,0,
+Rostov-on-Don,2012,0,white,white,0,1,1,
+Nizhny Novgorod,2012,42,,,1,1,1,
+Kaliningrad,2012,42,,,0,1,1,green
+Kazan,2012,42,,,1,1,1,
+Yekaterinburg,2012,42,,,1,1,1,
+Kyiv,2012,0,white,white,,1,1,white
+Vilnius,2012,42,,,,1,1,
+Riga,2012,212,,,,1,1,green
+Tallinn,2012,212,,,1,1,1,patchy
+Warsaw,2012,42,,,0,0,0,green
+Almaty,2012,,outside area,,,1,1,
+Astana,2012,,outside area,,,1,1,white
+Vienna,2012,85,green,green,,0,1,green
+Minsk,2013,42,,,,0,1,green
+Brest,2013,42,,,0,0,0,green
+Grodno,2013,85,green,green,,0,0,green
+Gomel,2013,85,green,green,,1,0,
+Mogilev,2013,42,,,,0,1,
+Vitebsk,2013,42,,,,0,1,green
+Moscow,2013,42,,,1,1,1,green
+Saint Petersburg,2013,212,,,0,0,0,green
+Voronezh,2013,42,,,1,1,1,
+Rostov-on-Don,2013,42,,,0,0,1,
+Nizhny Novgorod,2013,42,,,1,1,1,
+Kaliningrad,2013,85,green,green,0,0,0,green
+Kazan,2013,42,,,1,1,1,
+Yekaterinburg,2013,212,,,1,1,1,
+Kyiv,2013,42,,,,1,0,green
+Vilnius,2013,85,green,green,,0,0,
+Riga,2013,212,,,,0,0,green
+Tallinn,2013,212,,,0,0,0,green
+Warsaw,2013,85,green,green,0,0,0,green
+Almaty,2013,,outside area,,,1,1,patchy
+Astana,2013,,outside area,,,1,1,white
+Vienna,2013,42,,,,0,0,green
+Minsk,2014,42,,,,1,1,white
+Brest,2014,0,white,white,1,1,1,patchy
+Grodno,2014,42,,,,1,1,patchy
+Gomel,2014,42,,,,1,0,green
+Mogilev,2014,42,,,,1,1,
+Vitebsk,2014,42,,,,1,1,
+Moscow,2014,42,,,1,1,1,white
+Saint Petersburg,2014,212,,,1,1,1,white
+Voronezh,2014,42,,white,1,1,1,
+Rostov-on-Don,2014,85,green,green,1,1,1,
+Nizhny Novgorod,2014,42,,,1,1,1,
+Kaliningrad,2014,42,,,1,1,1,white
+Kazan,2014,42,,white,1,1,1,
+Yekaterinburg,2014,212,,,1,1,1,
+Kyiv,2014,42,,green,,1,0,white
+Vilnius,2014,42,,,,1,1,white
+Riga,2014,212,,,,1,1,white
+Tallinn,2014,212,,,1,1,1,patchy
+Warsaw,2014,42,,,1,1,1,patchy
+Almaty,2014,,outside area,,,1,1,
+Astana,2014,,outside area,,,1,1,white
+Vienna,2014,42,,,,1,1,white
+Minsk,2015,42,,,,1,1,white
+Brest,2015,85,green,green,0,0,0,green
+Grodno,2015,42,,green,,0,0,patchy
+Gomel,2015,42,,,,1,1,white
+Mogilev,2015,42,,,,1,0,
+Vitebsk,2015,42,,,,0,0,green
+Moscow,2015,42,,,1,1,1,white
+Saint Petersburg,2015,212,,,1,0,1,white
+Voronezh,2015,42,,,0,1,1,
+Rostov-on-Don,2015,0,white,white,1,1,1,
+Nizhny Novgorod,2015,42,,,1,1,1,
+Kaliningrad,2015,42,,green,0,0,0,green
+Kazan,2015,0,white,white,1,1,1,
+Yekaterinburg,2015,212,,white,1,1,1,
+Kyiv,2015,42,,,,1,0,patchy
+Vilnius,2015,0,white,white,,1,1,white
+Riga,2015,212,,,,1,1,white
+Tallinn,2015,212,,,0,0,0,
+Warsaw,2015,85,green,green,0,0,0,green
+Almaty,2015,,outside area,,,1,1,white
+Astana,2015,,outside area,,,1,1,white
+Vienna,2015,85,green,green,,0,0,green
+Minsk,2016,42,,,,1,1,
+Brest,2016,42,,,0,1,0,green
+Grodno,2016,42,,,,1,0,green
+Gomel,2016,42,,,,1,1,patchy
+Mogilev,2016,42,,,,1,1,
+Vitebsk,2016,42,,,,1,1,green
+Moscow,2016,42,,,1,1,1,white
+Saint Petersburg,2016,212,,,0,1,0,green
+Voronezh,2016,42,,,1,1,1,
+Rostov-on-Don,2016,42,,,1,1,1,
+Nizhny Novgorod,2016,42,,,1,1,1,
+Kaliningrad,2016,42,,,0,0,0,green
+Kazan,2016,42,,,1,1,1,
+Yekaterinburg,2016,170,,,1,1,1,
+Kyiv,2016,42,,,,1,1,
+Vilnius,2016,42,,,0,1,0,green
+Riga,2016,212,,,,0,0,green
+Tallinn,2016,212,,,0,0,0,green
+Warsaw,2016,42,,,0,0,0,green
+Almaty,2016,,outside area,,,1,1,white
+Astana,2016,,outside area,,,1,1,white
+Vienna,2016,85,green,green,,0,0,green
+Minsk,2017,42,,,,0,0,green
+Brest,2017,42,,,1,0,0,white
+Grodno,2017,42,,,,0,0,green
+Gomel,2017,85,green,green,,0,0,green
+Mogilev,2017,85,green,green,,1,0,green
+Vitebsk,2017,42,,green,,1,0,green
+Moscow,2017,42,,,0,1,1,green
+Saint Petersburg,2017,212,,,1,1,1,conflict
+Voronezh,2017,42,,,0,0,0,
+Rostov-on-Don,2017,42,,,0,0,0,
+Nizhny Novgorod,2017,42,,,1,1,1,
+Kaliningrad,2017,42,,,1,1,0,white
+Kazan,2017,42,,,1,1,1,
+Yekaterinburg,2017,212,,white,1,1,1,
+Kyiv,2017,42,,green,,0,0,green
+Vilnius,2017,42,,,0,0,0,
+Riga,2017,212,,,,0,0,green
+Tallinn,2017,212,,,0,1,0,green
+Warsaw,2017,42,,,1,1,0,green
+Almaty,2017,,outside area,,,1,1,white
+Astana,2017,,outside area,,,1,1,white
+Vienna,2017,42,,green,,1,0,green
+Minsk,2018,,missing file,,,1,1,patchy
+Brest,2018,,missing file,,0,0,1,green
+Grodno,2018,,missing file,,,1,1,patchy
+Gomel,2018,,missing file,,,1,1,white
+Mogilev,2018,,missing file,,,1,1,white
+Vitebsk,2018,,missing file,,,1,1,white
+Moscow,2018,,missing file,,1,1,1,white
+Saint Petersburg,2018,,missing file,,1,1,1,white
+Voronezh,2018,,missing file,,1,1,1,
+Rostov-on-Don,2018,,missing file,,1,1,1,white
+Nizhny Novgorod,2018,,missing file,,1,1,1,
+Kaliningrad,2018,,missing file,,0,0,1,green
+Kazan,2018,,missing file,,1,1,1,
+Yekaterinburg,2018,,missing file,,1,1,1,
+Kyiv,2018,,missing file,,,1,1,
+Vilnius,2018,,missing file,,0,1,1,
+Riga,2018,,missing file,,,1,1,green
+Tallinn,2018,,missing file,,0,1,1,conflict
+Warsaw,2018,,missing file,,0,0,0,green
+Almaty,2018,,missing file,,,1,1,white
+Astana,2018,,missing file,,,1,1,white
+Vienna,2018,,missing file,,,0,0,green
+Minsk,2019,42,,,,1,1,green
+Brest,2019,42,,,0,1,0,green
+Grodno,2019,42,,,,0,0,green
+Gomel,2019,42,,,,1,1,green
+Mogilev,2019,42,,,,1,1,
+Vitebsk,2019,42,,,,1,1,patchy
+Moscow,2019,42,,,1,1,1,patchy
+Saint Petersburg,2019,212,,,0,0,0,green
+Voronezh,2019,42,,,0,1,1,
+Rostov-on-Don,2019,42,,,0,0,0,
+Nizhny Novgorod,2019,42,,,1,1,1,
+Kaliningrad,2019,42,,,0,0,0,green
+Kazan,2019,42,,,1,1,1,
+Yekaterinburg,2019,212,,,1,1,1,
+Kyiv,2019,42,,green,,1,1,
+Vilnius,2019,42,,,0,1,0,green
+Riga,2019,212,,,0,0,0,green
+Tallinn,2019,212,,,0,0,1,green
+Warsaw,2019,42,,,0,0,0,green
+Almaty,2019,,outside area,,,1,1,
+Astana,2019,,outside area,,,1,1,white
+Vienna,2019,85,green,green,,0,0,green
+Minsk,2020,42,,,,1,1,green
+Brest,2020,42,,,0,0,0,green
+Grodno,2020,42,,,,0,1,green
+Gomel,2020,42,,,,1,1,green
+Mogilev,2020,42,,,,1,1,green
+Vitebsk,2020,42,,,,1,1,
+Moscow,2020,42,,,1,1,1,
+Saint Petersburg,2020,212,,,1,1,1,green
+Voronezh,2020,42,,,1,1,1,
+Rostov-on-Don,2020,42,,green,0,1,0,
+Nizhny Novgorod,2020,42,,,1,1,1,
+Kaliningrad,2020,85,green,green,0,0,1,green
+Kazan,2020,42,,,1,1,1,
+Yekaterinburg,2020,170,,,1,1,1,
+Kyiv,2020,85,green,green,,0,0,
+Vilnius,2020,42,,,0,0,1,green
+Riga,2020,212,,,0,1,1,green
+Tallinn,2020,212,,,0,1,1,
+Warsaw,2020,42,,,0,0,0,green
+Almaty,2020,,outside area,,,1,1,patchy
+Astana,2020,,outside area,,,1,1,
+Vienna,2020,85,green,green,,0,0,
+Minsk,2021,42,,,,1,1,green
+Brest,2021,42,,,0,1,1,green
+Grodno,2021,42,,,,1,1,green
+Gomel,2021,42,,,,1,1,green
+Mogilev,2021,42,,,,1,1,
+Vitebsk,2021,42,,,,1,1,
+Moscow,2021,42,,,1,1,1,white
+Saint Petersburg,2021,212,,,1,1,1,white
+Voronezh,2021,42,,,1,1,1,
+Rostov-on-Don,2021,42,,,1,1,1,white
+Nizhny Novgorod,2021,42,,,1,1,1,
+Kaliningrad,2021,42,,,0,1,1,patchy
+Kazan,2021,42,,,1,1,1,
+Yekaterinburg,2021,212,,,1,1,1,
+Kyiv,2021,42,,,,1,1,green
+Vilnius,2021,42,,,1,1,1,
+Riga,2021,212,,,1,1,1,white
+Tallinn,2021,212,,,1,1,1,white
+Warsaw,2021,42,,,0,1,1,green
+Almaty,2021,,outside area,,,1,1,white
+Astana,2021,,outside area,,,1,1,white
+Vienna,2021,85,green,green,,0,0,green
+Minsk,2022,42,,,,1,1,green
+Brest,2022,42,,,0,0,0,green
+Grodno,2022,42,,,,0,0,
+Gomel,2022,42,,,,1,1,green
+Mogilev,2022,42,,,,1,1,green
+Vitebsk,2022,42,,,,1,1,patchy
+Moscow,2022,42,,,1,1,1,white
+Saint Petersburg,2022,212,,,1,1,1,patchy
+Voronezh,2022,42,,,1,1,1,
+Rostov-on-Don,2022,42,,,0,0,0,green
+Nizhny Novgorod,2022,42,,,1,1,1,
+Kaliningrad,2022,42,,,0,0,0,green
+Kazan,2022,42,,,1,1,1,
+Yekaterinburg,2022,212,,white,1,1,1,
+Kyiv,2022,42,,,,1,0,green
+Vilnius,2022,42,,,0,1,1,
+Riga,2022,212,,,0,1,0,
+Tallinn,2022,212,,,1,1,1,green
+Warsaw,2022,42,,,0,0,0,green
+Almaty,2022,,outside area,,,1,1,white
+Astana,2022,,outside area,,,1,1,white
+Vienna,2022,42,,,,0,0,green
+Minsk,2023,42,,,,0,0,patchy
+Brest,2023,42,,,0,0,0,green
+Grodno,2023,42,,,,0,0,
+Gomel,2023,42,,,,0,0,patchy
+Mogilev,2023,42,,,,0,0,green
+Vitebsk,2023,42,,,,1,0,green
+Moscow,2023,42,,,1,1,0,white
+Saint Petersburg,2023,212,,,1,1,1,white
+Voronezh,2023,42,,,1,1,0,
+Rostov-on-Don,2023,42,,,0,0,0,green
+Nizhny Novgorod,2023,42,,,1,1,1,
+Kaliningrad,2023,42,,,0,0,0,green
+Kazan,2023,42,,,1,1,1,
+Yekaterinburg,2023,212,,,1,1,1,
+Kyiv,2023,42,,green,,0,0,green
+Vilnius,2023,42,,,0,0,0,
+Riga,2023,212,,,0,0,0,white
+Tallinn,2023,212,,,1,1,1,white
+Warsaw,2023,42,,,0,0,0,green
+Almaty,2023,,outside area,,,1,1,patchy
+Astana,2023,,outside area,,,1,1,white
+Vienna,2023,42,,,,0,0,green
+Minsk,2024,170,,,,1,0,green
+Brest,2024,42,,,0,1,0,green
+Grodno,2024,42,,,,0,0,
+Gomel,2024,42,,,,1,0,green
+Mogilev,2024,42,,,,1,0,green
+Vitebsk,2024,42,,,,1,0,green
+Moscow,2024,42,,,1,1,1,white
+Saint Petersburg,2024,212,,,0,0,1,white
+Voronezh,2024,42,,,0,1,0,
+Rostov-on-Don,2024,42,,,0,0,0,green
+Nizhny Novgorod,2024,42,,,1,1,1,
+Kaliningrad,2024,42,,,0,0,0,green
+Kazan,2024,42,,,1,1,1,
+Yekaterinburg,2024,42,,,1,1,1,
+Kyiv,2024,42,,,,1,0,patchy
+Vilnius,2024,42,,,0,0,0,
+Riga,2024,212,,,0,1,0,green
+Tallinn,2024,212,,,0,0,0,green
+Warsaw,2024,42,,,0,0,0,green
+Almaty,2024,,outside area,,,1,1,white
+Astana,2024,,outside area,,,1,1,white
+Vienna,2024,42,,,0,0,0,patchy
+Minsk,2025,170,,,,1,1,white
+Brest,2025,85,green,white,1,1,0,white
+Grodno,2025,85,green,white,,1,1,white
+Gomel,2025,42,,,,1,1,white
+Mogilev,2025,42,,,,1,1,white
+Vitebsk,2025,42,,,,1,1,white
+Moscow,2025,42,,,1,1,1,white
+Saint Petersburg,2025,212,,,1,1,1,white
+Voronezh,2025,42,,,1,1,1,
+Rostov-on-Don,2025,0,white,white,1,1,1,white
+Nizhny Novgorod,2025,42,,,,1,1,
+Kaliningrad,2025,42,,,1,1,1,white
+Kazan,2025,42,,,1,1,1,
+Yekaterinburg,2025,212,,,1,1,1,
+Kyiv,2025,42,,,,1,1,white
+Vilnius,2025,42,,,1,1,1,
+Riga,2025,212,,,1,1,1,white
+Tallinn,2025,212,,,1,1,1,white
+Warsaw,2025,42,,,1,1,0,white
+Almaty,2025,,outside area,,,1,1,green
+Astana,2025,,outside area,,,1,1,white
+Vienna,2025,42,,,0,1,0,green

@@ -1,0 +1,56 @@
+source,city,shared_years,model_white_station_white,model_green_station_white,model_white_station_green,model_green_station_green,agreement
+era5_land,Almaty,51,48,0,3,0,0.941
+era5_land,Astana,50,50,0,0,0,1.0
+era5_land,Brest,75,38,1,16,20,0.773
+era5_land,Kaliningrad,75,34,1,15,25,0.787
+era5_land,Kazan,75,75,0,0,0,1.0
+era5_land,Kyiv,39,31,0,4,4,0.897
+era5_land,Minsk,49,42,0,4,3,0.918
+era5_land,Moscow,74,72,0,2,0,0.973
+era5_land,Nizhny Novgorod,75,75,0,0,0,1.0
+era5_land,Riga,66,39,0,14,13,0.788
+era5_land,Rostov-on-Don,59,23,0,12,24,0.797
+era5_land,Saint Petersburg,76,61,1,9,5,0.868
+era5_land,Tallinn,76,48,1,18,9,0.75
+era5_land,Vienna,63,19,1,23,20,0.619
+era5_land,Vilnius,53,35,1,11,6,0.774
+era5_land,Voronezh,76,63,0,11,2,0.855
+era5_land,Warsaw,75,32,1,15,27,0.787
+era5_land,Yekaterinburg,76,76,0,0,0,1.0
+era5_land,ALL,1183,861,7,157,158,0.861
+ims,Almaty,5,4,1,0,0,0.8
+ims,Astana,5,5,0,0,0,1.0
+ims,Brest,28,9,2,4,13,0.786
+ims,Kaliningrad,28,9,1,5,13,0.786
+ims,Kazan,28,28,0,0,0,1.0
+ims,Minsk,8,4,1,0,3,0.875
+ims,Moscow,28,26,1,1,0,0.929
+ims,Nizhny Novgorod,27,27,0,0,0,1.0
+ims,Riga,18,8,0,2,8,0.889
+ims,Rostov-on-Don,24,8,0,7,9,0.708
+ims,Saint Petersburg,28,20,0,4,4,0.857
+ims,Tallinn,23,10,1,3,9,0.826
+ims,Vienna,15,3,0,4,8,0.733
+ims,Vilnius,10,2,0,3,5,0.7
+ims,Voronezh,28,19,2,4,3,0.786
+ims,Warsaw,28,7,3,2,16,0.821
+ims,Yekaterinburg,28,28,0,0,0,1.0
+ims,ALL,359,217,12,39,91,0.858
+ims_jan1,Almaty,5,4,1,0,0,0.8
+ims_jan1,Astana,5,5,0,0,0,1.0
+ims_jan1,Brest,28,11,0,3,14,0.893
+ims_jan1,Kaliningrad,28,9,1,3,15,0.857
+ims_jan1,Kazan,28,28,0,0,0,1.0
+ims_jan1,Minsk,8,4,1,0,3,0.875
+ims_jan1,Moscow,28,26,1,0,1,0.964
+ims_jan1,Nizhny Novgorod,27,27,0,0,0,1.0
+ims_jan1,Riga,18,8,0,2,8,0.889
+ims_jan1,Rostov-on-Don,24,8,0,7,9,0.708
+ims_jan1,Saint Petersburg,28,20,0,3,5,0.893
+ims_jan1,Tallinn,23,9,2,4,8,0.739
+ims_jan1,Vienna,15,3,0,5,7,0.667
+ims_jan1,Vilnius,10,2,0,3,5,0.7
+ims_jan1,Voronezh,28,19,2,5,2,0.75
+ims_jan1,Warsaw,28,8,2,1,17,0.893
+ims_jan1,Yekaterinburg,28,28,0,0,0,1.0
+ims_jan1,ALL,359,219,10,36,94,0.872

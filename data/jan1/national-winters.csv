@@ -1,0 +1,3408 @@
+city,source,station,winter_from_nov,valid_days_nov_mar,days_ge_1cm
+Almaty,ecad,3289,1919,29,29
+Almaty,ecad,3289,1923,147,93
+Almaty,ecad,3289,1924,151,76
+Almaty,ecad,3289,1925,151,74
+Almaty,ecad,3289,1926,141,130
+Almaty,ecad,3289,1927,152,110
+Almaty,ecad,3289,1928,151,111
+Almaty,ecad,3289,1929,151,115
+Almaty,ecad,3289,1930,151,112
+Almaty,ecad,3289,1932,59,59
+Almaty,ecad,3289,1933,151,104
+Almaty,ecad,3289,1934,151,102
+Almaty,ecad,3289,1935,150,148
+Almaty,ecad,3289,1936,151,104
+Almaty,ecad,3289,1937,151,127
+Almaty,ecad,3289,1938,151,127
+Almaty,ecad,3289,1939,152,75
+Almaty,ecad,3289,1940,151,91
+Almaty,ecad,3289,1941,151,114
+Almaty,ecad,3289,1942,151,107
+Almaty,ecad,3289,1943,152,132
+Almaty,ecad,3289,1944,151,130
+Almaty,ecad,3289,1945,149,119
+Almaty,ecad,3289,1946,151,106
+Almaty,ecad,3289,1947,152,109
+Almaty,ecad,3289,1948,151,129
+Almaty,ecad,3289,1949,151,84
+Almaty,ecad,3289,1950,151,135
+Almaty,ecad,3289,1951,152,94
+Almaty,ecad,3289,1952,151,119
+Almaty,ecad,3289,1953,151,132
+Almaty,ecad,3289,1954,151,114
+Almaty,ecad,3289,1955,152,107
+Almaty,ecad,3289,1956,151,103
+Almaty,ecad,3289,1957,151,88
+Almaty,ecad,3289,1958,151,126
+Almaty,ecad,3289,1959,152,122
+Almaty,ecad,3289,1960,151,117
+Almaty,ecad,3289,1961,151,93
+Almaty,ecad,3289,1962,151,97
+Almaty,ecad,3289,1963,152,111
+Almaty,ecad,3289,1964,151,110
+Almaty,ecad,3289,1965,145,62
+Almaty,ecad,3289,1966,140,119
+Almaty,ecad,3289,1967,131,69
+Almaty,ecad,3289,1968,141,108
+Almaty,ecad,3289,1969,128,72
+Almaty,ecad,3289,1970,147,106
+Almaty,ecad,3289,1971,148,94
+Almaty,ecad,3289,1972,147,113
+Almaty,ecad,3289,1973,146,87
+Almaty,ecad,3289,1974,146,106
+Almaty,ecad,3289,1975,129,124
+Almaty,ecad,3289,1976,150,128
+Almaty,ecad,3289,1977,151,101
+Almaty,ecad,3289,1978,151,110
+Almaty,ecad,3289,1979,152,108
+Almaty,ecad,3289,1980,151,55
+Almaty,ecad,3289,1981,151,116
+Almaty,ecad,3289,1982,151,102
+Almaty,ecad,3289,1983,152,106
+Almaty,ecad,3289,1984,151,123
+Almaty,ecad,3289,1985,151,115
+Almaty,ecad,3289,1986,128,95
+Almaty,ecad,3289,1987,148,106
+Almaty,ecad,3289,1988,124,94
+Almaty,ecad,3289,1989,106,86
+Almaty,ecad,3289,1990,129,95
+Almaty,ecad,3289,1991,152,97
+Almaty,ecad,3289,1992,151,99
+Almaty,ecad,3289,1993,151,133
+Almaty,ecad,3289,1994,151,85
+Almaty,ecad,3289,1995,61,37
+Almaty,ecad,3289,2000,90,53
+Almaty,ecad,3289,2001,151,97
+Almaty,ecad,3289,2002,151,106
+Almaty,ecad,3289,2003,152,104
+Almaty,ecad,3289,2004,151,92
+Almaty,ecad,3289,2005,61,27
+Almaty,hsdsd,36870,1916,57,0
+Almaty,hsdsd,36870,1919,29,29
+Almaty,hsdsd,36870,1921,31,0
+Almaty,hsdsd,36870,1923,147,93
+Almaty,hsdsd,36870,1924,151,76
+Almaty,hsdsd,36870,1925,151,74
+Almaty,hsdsd,36870,1926,141,130
+Almaty,hsdsd,36870,1927,152,110
+Almaty,hsdsd,36870,1928,151,111
+Almaty,hsdsd,36870,1929,151,115
+Almaty,hsdsd,36870,1930,151,112
+Almaty,hsdsd,36870,1931,22,0
+Almaty,hsdsd,36870,1932,59,59
+Almaty,hsdsd,36870,1933,151,104
+Almaty,hsdsd,36870,1934,151,102
+Almaty,hsdsd,36870,1935,150,148
+Almaty,hsdsd,36870,1936,151,104
+Almaty,hsdsd,36870,1937,151,127
+Almaty,hsdsd,36870,1938,151,127
+Almaty,hsdsd,36870,1939,152,75
+Almaty,hsdsd,36870,1940,151,91
+Almaty,hsdsd,36870,1941,151,114
+Almaty,hsdsd,36870,1942,151,107
+Almaty,hsdsd,36870,1943,152,132
+Almaty,hsdsd,36870,1944,151,130
+Almaty,hsdsd,36870,1945,149,119
+Almaty,hsdsd,36870,1946,151,106
+Almaty,hsdsd,36870,1947,152,109
+Almaty,hsdsd,36870,1948,151,129
+Almaty,hsdsd,36870,1949,151,84
+Almaty,hsdsd,36870,1950,151,135
+Almaty,hsdsd,36870,1951,152,94
+Almaty,hsdsd,36870,1952,151,119
+Almaty,hsdsd,36870,1953,151,132
+Almaty,hsdsd,36870,1954,151,114
+Almaty,hsdsd,36870,1955,152,107
+Almaty,hsdsd,36870,1956,151,103
+Almaty,hsdsd,36870,1957,151,88
+Almaty,hsdsd,36870,1958,151,126
+Almaty,hsdsd,36870,1959,152,122
+Almaty,hsdsd,36870,1960,151,117
+Almaty,hsdsd,36870,1961,151,93
+Almaty,hsdsd,36870,1962,151,97
+Almaty,hsdsd,36870,1963,152,111
+Almaty,hsdsd,36870,1964,151,110
+Almaty,hsdsd,36870,1965,99,62
+Almaty,hsdsd,36870,1966,119,119
+Almaty,hsdsd,36870,1967,69,69
+Almaty,hsdsd,36870,1968,108,108
+Almaty,hsdsd,36870,1969,72,72
+Almaty,hsdsd,36870,1970,106,106
+Almaty,hsdsd,36870,1971,94,94
+Almaty,hsdsd,36870,1972,113,113
+Almaty,hsdsd,36870,1973,87,87
+Almaty,hsdsd,36870,1974,106,106
+Almaty,hsdsd,36870,1975,124,124
+Almaty,hsdsd,36870,1976,137,128
+Almaty,hsdsd,36870,1977,109,101
+Almaty,hsdsd,36870,1978,119,106
+Almaty,hsdsd,36870,1979,112,106
+Almaty,hsdsd,36870,1980,56,55
+Almaty,hsdsd,36870,1981,126,116
+Almaty,hsdsd,36870,1982,122,101
+Almaty,hsdsd,36870,1983,112,106
+Almaty,hsdsd,36870,1984,123,122
+Almaty,hsdsd,36870,1985,135,113
+Almaty,hsdsd,36870,1986,104,93
+Almaty,hsdsd,36870,1987,125,105
+Almaty,hsdsd,36870,1988,99,94
+Almaty,hsdsd,36870,1989,95,86
+Almaty,hsdsd,36870,1990,109,95
+Almaty,hsdsd,36870,1991,102,97
+Almaty,hsdsd,36870,1992,106,99
+Almaty,hsdsd,36870,1993,134,133
+Almaty,hsdsd,36870,1994,105,85
+Almaty,hsdsd,36870,1995,46,37
+Astana,ecad,3278,1900,151,136
+Astana,ecad,3278,1901,61,56
+Astana,ecad,3278,1902,151,151
+Astana,ecad,3278,1903,152,152
+Astana,ecad,3278,1904,151,144
+Astana,ecad,3278,1905,151,129
+Astana,ecad,3278,1906,151,141
+Astana,ecad,3278,1907,152,149
+Astana,ecad,3278,1908,151,151
+Astana,ecad,3278,1909,151,106
+Astana,ecad,3278,1910,151,131
+Astana,ecad,3278,1911,152,143
+Astana,ecad,3278,1912,151,143
+Astana,ecad,3278,1913,151,151
+Astana,ecad,3278,1914,110,90
+Astana,ecad,3278,1915,152,148
+Astana,ecad,3278,1916,5,5
+Astana,ecad,3278,1917,90,90
+Astana,ecad,3278,1918,151,151
+Astana,ecad,3278,1924,61,50
+Astana,ecad,3278,1928,90,90
+Astana,ecad,3278,1929,151,130
+Astana,ecad,3278,1930,61,47
+Astana,ecad,3278,1932,59,59
+Astana,ecad,3278,1933,123,112
+Astana,ecad,3278,1934,151,140
+Astana,ecad,3278,1935,151,136
+Astana,ecad,3278,1936,151,140
+Astana,ecad,3278,1937,151,145
+Astana,ecad,3278,1938,151,139
+Astana,ecad,3278,1939,152,152
+Astana,ecad,3278,1940,151,136
+Astana,ecad,3278,1941,151,146
+Astana,ecad,3278,1942,151,133
+Astana,ecad,3278,1943,152,124
+Astana,ecad,3278,1944,151,151
+Astana,ecad,3278,1945,150,146
+Astana,ecad,3278,1946,151,150
+Astana,ecad,3278,1947,152,133
+Astana,ecad,3278,1948,121,121
+Astana,ecad,3278,1949,151,142
+Astana,ecad,3278,1950,151,149
+Astana,ecad,3278,1951,152,141
+Astana,ecad,3278,1952,151,142
+Astana,ecad,3278,1953,151,151
+Astana,ecad,3278,1954,151,127
+Astana,ecad,3278,1955,61,43
+Astana,ecad,3278,1956,72,59
+Astana,ecad,3278,1957,150,136
+Astana,ecad,3278,1958,151,144
+Astana,ecad,3278,1959,147,138
+Astana,ecad,3278,1960,151,144
+Astana,ecad,3278,1961,151,136
+Astana,ecad,3278,1962,150,138
+Astana,ecad,3278,1963,152,142
+Astana,ecad,3278,1964,151,122
+Astana,ecad,3278,1965,151,143
+Astana,ecad,3278,1966,148,143
+Astana,ecad,3278,1967,146,102
+Astana,ecad,3278,1968,151,151
+Astana,ecad,3278,1969,140,126
+Astana,ecad,3278,1970,145,143
+Astana,ecad,3278,1971,150,134
+Astana,ecad,3278,1972,151,148
+Astana,ecad,3278,1973,136,134
+Astana,ecad,3278,1974,148,146
+Astana,ecad,3278,1975,152,152
+Astana,ecad,3278,1976,151,151
+Astana,ecad,3278,1977,151,115
+Astana,ecad,3278,1978,151,149
+Astana,ecad,3278,1979,152,143
+Astana,ecad,3278,1980,151,134
+Astana,ecad,3278,1981,151,136
+Astana,ecad,3278,1982,151,148
+Astana,ecad,3278,1983,152,140
+Astana,ecad,3278,1984,151,149
+Astana,ecad,3278,1985,151,151
+Astana,ecad,3278,1986,145,138
+Astana,ecad,3278,1987,152,152
+Astana,ecad,3278,1988,148,144
+Astana,ecad,3278,1989,151,147
+Astana,ecad,3278,1990,149,149
+Astana,ecad,3278,1991,139,136
+Astana,ecad,3278,1992,151,148
+Astana,ecad,3278,1993,151,146
+Astana,ecad,3278,1994,151,127
+Astana,ecad,3278,1995,61,42
+Astana,ecad,3278,2000,90,80
+Astana,ecad,3278,2001,151,111
+Astana,ecad,3278,2002,151,144
+Astana,ecad,3278,2003,152,132
+Astana,ecad,3278,2004,151,134
+Astana,ecad,3278,2005,61,49
+Astana,hsdsd,35188,1900,151,136
+Astana,hsdsd,35188,1901,61,56
+Astana,hsdsd,35188,1902,151,151
+Astana,hsdsd,35188,1903,152,152
+Astana,hsdsd,35188,1904,151,144
+Astana,hsdsd,35188,1905,151,129
+Astana,hsdsd,35188,1906,151,141
+Astana,hsdsd,35188,1907,152,149
+Astana,hsdsd,35188,1908,151,151
+Astana,hsdsd,35188,1909,151,106
+Astana,hsdsd,35188,1910,151,131
+Astana,hsdsd,35188,1911,152,143
+Astana,hsdsd,35188,1912,151,143
+Astana,hsdsd,35188,1913,151,151
+Astana,hsdsd,35188,1914,110,90
+Astana,hsdsd,35188,1915,152,148
+Astana,hsdsd,35188,1916,5,5
+Astana,hsdsd,35188,1917,90,90
+Astana,hsdsd,35188,1918,151,151
+Astana,hsdsd,35188,1924,61,50
+Astana,hsdsd,35188,1928,90,90
+Astana,hsdsd,35188,1929,151,130
+Astana,hsdsd,35188,1930,61,47
+Astana,hsdsd,35188,1932,59,59
+Astana,hsdsd,35188,1933,123,112
+Astana,hsdsd,35188,1934,151,140
+Astana,hsdsd,35188,1935,151,136
+Astana,hsdsd,35188,1936,151,140
+Astana,hsdsd,35188,1937,151,145
+Astana,hsdsd,35188,1938,151,139
+Astana,hsdsd,35188,1939,152,152
+Astana,hsdsd,35188,1940,151,136
+Astana,hsdsd,35188,1941,151,146
+Astana,hsdsd,35188,1942,151,133
+Astana,hsdsd,35188,1943,152,124
+Astana,hsdsd,35188,1944,151,151
+Astana,hsdsd,35188,1945,150,146
+Astana,hsdsd,35188,1946,151,150
+Astana,hsdsd,35188,1947,152,133
+Astana,hsdsd,35188,1948,121,121
+Astana,hsdsd,35188,1949,151,142
+Astana,hsdsd,35188,1950,151,149
+Astana,hsdsd,35188,1951,152,141
+Astana,hsdsd,35188,1952,151,142
+Astana,hsdsd,35188,1953,151,151
+Astana,hsdsd,35188,1954,151,127
+Astana,hsdsd,35188,1955,61,43
+Astana,hsdsd,35188,1956,72,59
+Astana,hsdsd,35188,1957,150,136
+Astana,hsdsd,35188,1958,151,144
+Astana,hsdsd,35188,1959,147,138
+Astana,hsdsd,35188,1960,151,144
+Astana,hsdsd,35188,1961,151,136
+Astana,hsdsd,35188,1962,150,138
+Astana,hsdsd,35188,1963,152,142
+Astana,hsdsd,35188,1964,151,122
+Astana,hsdsd,35188,1965,151,143
+Astana,hsdsd,35188,1966,143,143
+Astana,hsdsd,35188,1967,102,102
+Astana,hsdsd,35188,1968,151,151
+Astana,hsdsd,35188,1969,126,126
+Astana,hsdsd,35188,1970,143,143
+Astana,hsdsd,35188,1971,134,134
+Astana,hsdsd,35188,1972,148,148
+Astana,hsdsd,35188,1973,134,134
+Astana,hsdsd,35188,1974,146,146
+Astana,hsdsd,35188,1975,152,152
+Astana,hsdsd,35188,1976,151,151
+Astana,hsdsd,35188,1977,130,115
+Astana,hsdsd,35188,1978,149,149
+Astana,hsdsd,35188,1979,152,143
+Astana,hsdsd,35188,1980,144,132
+Astana,hsdsd,35188,1981,137,136
+Astana,hsdsd,35188,1982,151,148
+Astana,hsdsd,35188,1983,147,140
+Astana,hsdsd,35188,1984,118,118
+Astana,hsdsd,35188,1985,151,151
+Astana,hsdsd,35188,1986,145,138
+Astana,hsdsd,35188,1987,152,152
+Astana,hsdsd,35188,1988,148,139
+Astana,hsdsd,35188,1989,151,147
+Astana,hsdsd,35188,1990,149,149
+Astana,hsdsd,35188,1991,139,136
+Astana,hsdsd,35188,1992,151,148
+Astana,hsdsd,35188,1993,151,146
+Astana,hsdsd,35188,1994,132,127
+Astana,hsdsd,35188,1995,48,42
+Brest,ecad,653,1944,90,56
+Brest,ecad,653,1945,136,31
+Brest,ecad,653,1946,61,9
+Brest,ecad,653,1947,91,34
+Brest,ecad,653,1948,150,69
+Brest,ecad,653,1949,61,2
+Brest,ecad,653,1950,90,45
+Brest,ecad,653,1951,152,49
+Brest,ecad,653,1952,151,84
+Brest,ecad,653,1953,151,69
+Brest,ecad,653,1954,151,88
+Brest,ecad,653,1955,152,79
+Brest,ecad,653,1956,151,52
+Brest,ecad,653,1957,151,93
+Brest,ecad,653,1958,151,56
+Brest,ecad,653,1959,152,74
+Brest,ecad,653,1960,151,45
+Brest,ecad,653,1961,151,110
+Brest,ecad,653,1962,151,109
+Brest,ecad,653,1963,152,113
+Brest,ecad,653,1964,151,106
+Brest,ecad,653,1965,151,78
+Brest,ecad,653,1966,151,92
+Brest,ecad,653,1967,152,94
+Brest,ecad,653,1968,151,102
+Brest,ecad,653,1969,151,119
+Brest,ecad,653,1970,151,81
+Brest,ecad,653,1971,152,57
+Brest,ecad,653,1972,151,60
+Brest,ecad,653,1973,151,45
+Brest,ecad,653,1974,151,27
+Brest,ecad,653,1975,152,90
+Brest,ecad,653,1976,151,65
+Brest,ecad,653,1977,151,93
+Brest,ecad,653,1978,151,102
+Brest,ecad,653,1979,152,93
+Brest,ecad,653,1980,151,72
+Brest,ecad,653,1981,151,78
+Brest,ecad,653,1982,151,43
+Brest,ecad,653,1983,152,58
+Brest,ecad,653,1984,151,96
+Brest,ecad,653,1985,151,90
+Brest,ecad,653,1986,151,95
+Brest,ecad,653,1987,152,76
+Brest,ecad,653,1988,151,35
+Brest,ecad,653,1989,151,39
+Brest,ecad,653,1990,151,45
+Brest,ecad,653,1991,152,38
+Brest,ecad,653,1992,151,61
+Brest,ecad,653,1993,151,63
+Brest,ecad,653,1994,151,39
+Brest,ecad,653,1995,152,132
+Brest,ecad,653,1996,151,45
+Brest,ecad,653,1997,151,55
+Brest,ecad,653,1998,151,73
+Brest,ecad,653,1999,152,72
+Brest,ecad,653,2000,151,43
+Brest,ecad,653,2001,151,69
+Brest,ecad,653,2002,151,92
+Brest,ecad,653,2003,152,77
+Brest,ecad,653,2004,151,78
+Brest,ecad,653,2005,151,117
+Brest,ecad,653,2006,151,39
+Brest,ecad,653,2007,152,47
+Brest,ecad,653,2008,151,62
+Brest,ecad,653,2009,151,84
+Brest,ecad,653,2010,151,97
+Brest,ecad,653,2011,152,49
+Brest,ecad,653,2012,151,111
+Brest,ecad,653,2013,151,34
+Brest,ecad,653,2014,151,44
+Brest,ecad,653,2015,152,29
+Brest,ecad,653,2016,151,74
+Brest,ecad,653,2017,151,54
+Brest,ecad,653,2018,151,52
+Brest,ecad,653,2019,152,1
+Brest,ecad,653,2020,151,60
+Brest,ecad,653,2021,151,36
+Brest,ecad,653,2022,151,40
+Brest,ecad,653,2023,152,53
+Brest,ecad,653,2024,61,3
+Brest,ecad,653,2025,151,62
+Brest,hsdsd,33008,1944,90,56
+Brest,hsdsd,33008,1945,89,31
+Brest,hsdsd,33008,1946,71,9
+Brest,hsdsd,33008,1947,132,34
+Brest,hsdsd,33008,1948,150,69
+Brest,hsdsd,33008,1949,75,2
+Brest,hsdsd,33008,1950,90,45
+Brest,hsdsd,33008,1951,152,49
+Brest,hsdsd,33008,1952,151,84
+Brest,hsdsd,33008,1953,151,69
+Brest,hsdsd,33008,1954,151,88
+Brest,hsdsd,33008,1955,152,79
+Brest,hsdsd,33008,1956,151,52
+Brest,hsdsd,33008,1957,151,93
+Brest,hsdsd,33008,1958,151,56
+Brest,hsdsd,33008,1959,152,74
+Brest,hsdsd,33008,1960,151,45
+Brest,hsdsd,33008,1961,151,110
+Brest,hsdsd,33008,1962,151,109
+Brest,hsdsd,33008,1963,152,113
+Brest,hsdsd,33008,1964,151,106
+Brest,hsdsd,33008,1965,111,77
+Brest,hsdsd,33008,1966,90,90
+Brest,hsdsd,33008,1967,90,90
+Brest,hsdsd,33008,1968,102,102
+Brest,hsdsd,33008,1969,113,113
+Brest,hsdsd,33008,1970,80,80
+Brest,hsdsd,33008,1971,57,57
+Brest,hsdsd,33008,1972,52,52
+Brest,hsdsd,33008,1973,41,41
+Brest,hsdsd,33008,1974,26,26
+Brest,hsdsd,33008,1975,84,84
+Brest,hsdsd,33008,1976,73,64
+Brest,hsdsd,33008,1977,104,93
+Brest,hsdsd,33008,1978,107,101
+Brest,hsdsd,33008,1979,105,93
+Brest,hsdsd,33008,1980,85,72
+Brest,hsdsd,33008,1981,99,75
+Brest,hsdsd,33008,1982,54,43
+Brest,hsdsd,33008,1983,91,58
+Brest,hsdsd,33008,1984,106,95
+Brest,hsdsd,33008,1985,101,90
+Brest,hsdsd,33008,1986,98,93
+Brest,hsdsd,33008,1987,90,74
+Brest,hsdsd,33008,1988,45,35
+Brest,hsdsd,33008,1989,41,38
+Brest,hsdsd,33008,1990,68,45
+Brest,hsdsd,33008,1991,57,38
+Brest,hsdsd,33008,1992,67,61
+Brest,hsdsd,33008,1993,31,25
+Brest,hsdsd,33008,1994,41,27
+Brest,rihmi,33008,1950,89,44
+Brest,rihmi,33008,1951,152,49
+Brest,rihmi,33008,1952,151,84
+Brest,rihmi,33008,1953,151,69
+Brest,rihmi,33008,1954,150,87
+Brest,rihmi,33008,1955,152,79
+Brest,rihmi,33008,1956,151,52
+Brest,rihmi,33008,1957,151,93
+Brest,rihmi,33008,1958,151,56
+Brest,rihmi,33008,1959,152,74
+Brest,rihmi,33008,1960,151,45
+Brest,rihmi,33008,1961,150,109
+Brest,rihmi,33008,1962,151,109
+Brest,rihmi,33008,1963,152,113
+Brest,rihmi,33008,1964,151,106
+Brest,rihmi,33008,1965,150,77
+Brest,rihmi,33008,1966,145,90
+Brest,rihmi,33008,1967,131,90
+Brest,rihmi,33008,1968,143,102
+Brest,rihmi,33008,1969,143,113
+Brest,rihmi,33008,1970,144,80
+Brest,rihmi,33008,1971,138,57
+Brest,rihmi,33008,1972,128,50
+Brest,rihmi,33008,1973,112,41
+Brest,rihmi,33008,1974,132,26
+Brest,rihmi,33008,1975,131,84
+Brest,rihmi,33008,1976,140,63
+Brest,rihmi,33008,1977,151,93
+Brest,rihmi,33008,1978,149,100
+Brest,rihmi,33008,1979,152,93
+Brest,rihmi,33008,1980,151,72
+Brest,rihmi,33008,1981,151,78
+Brest,rihmi,33008,1982,151,43
+Brest,rihmi,33008,1983,152,58
+Brest,rihmi,33008,1984,151,96
+Brest,rihmi,33008,1985,151,90
+Brest,rihmi,33008,1986,142,95
+Brest,rihmi,33008,1987,90,76
+Brest,rihmi,33008,1988,65,35
+Brest,rihmi,33008,1989,114,37
+Brest,rihmi,33008,1990,151,45
+Brest,rihmi,33008,1991,152,38
+Brest,rihmi,33008,1992,151,61
+Brest,rihmi,33008,1993,151,73
+Brest,rihmi,33008,1994,151,39
+Brest,rihmi,33008,1995,100,91
+Brest,rihmi,33008,1996,151,40
+Brest,rihmi,33008,1997,151,59
+Brest,rihmi,33008,1998,151,92
+Brest,rihmi,33008,1999,152,73
+Brest,rihmi,33008,2000,151,43
+Brest,rihmi,33008,2001,151,69
+Brest,rihmi,33008,2002,151,92
+Brest,rihmi,33008,2003,151,76
+Brest,rihmi,33008,2004,150,77
+Brest,rihmi,33008,2005,151,117
+Brest,rihmi,33008,2006,151,39
+Brest,rihmi,33008,2007,152,48
+Brest,rihmi,33008,2008,151,64
+Brest,rihmi,33008,2009,151,80
+Brest,rihmi,33008,2010,151,96
+Brest,rihmi,33008,2011,152,50
+Brest,rihmi,33008,2012,151,109
+Brest,rihmi,33008,2013,151,33
+Brest,rihmi,33008,2014,151,42
+Brest,rihmi,33008,2015,152,29
+Brest,rihmi,33008,2016,151,73
+Brest,rihmi,33008,2017,150,50
+Brest,rihmi,33008,2018,151,48
+Brest,rihmi,33008,2019,152,2
+Brest,rihmi,33008,2020,149,58
+Brest,rihmi,33008,2021,151,39
+Brest,rihmi,33008,2022,151,41
+Brest,rihmi,33008,2023,152,54
+Brest,rihmi,33008,2024,151,11
+Brest,rihmi,33008,2025,61,4
+Kaliningrad,ecad,77,1946,14,4
+Kaliningrad,ecad,77,1947,38,6
+Kaliningrad,ecad,77,1948,149,46
+Kaliningrad,ecad,77,1949,151,34
+Kaliningrad,ecad,77,1950,151,51
+Kaliningrad,ecad,77,1951,152,52
+Kaliningrad,ecad,77,1952,151,80
+Kaliningrad,ecad,77,1953,151,62
+Kaliningrad,ecad,77,1954,151,82
+Kaliningrad,ecad,77,1955,152,91
+Kaliningrad,ecad,77,1956,151,36
+Kaliningrad,ecad,77,1957,151,81
+Kaliningrad,ecad,77,1958,151,46
+Kaliningrad,ecad,77,1959,152,97
+Kaliningrad,ecad,77,1960,151,16
+Kaliningrad,ecad,77,1961,151,83
+Kaliningrad,ecad,77,1962,151,102
+Kaliningrad,ecad,77,1963,152,79
+Kaliningrad,ecad,77,1964,151,73
+Kaliningrad,ecad,77,1965,146,86
+Kaliningrad,ecad,77,1966,137,65
+Kaliningrad,ecad,77,1967,141,87
+Kaliningrad,ecad,77,1968,141,77
+Kaliningrad,ecad,77,1969,148,122
+Kaliningrad,ecad,77,1970,147,69
+Kaliningrad,ecad,77,1971,147,47
+Kaliningrad,ecad,77,1972,147,25
+Kaliningrad,ecad,77,1973,139,63
+Kaliningrad,ecad,77,1974,140,15
+Kaliningrad,ecad,77,1975,138,76
+Kaliningrad,ecad,77,1976,151,82
+Kaliningrad,ecad,77,1977,151,78
+Kaliningrad,ecad,77,1978,151,98
+Kaliningrad,ecad,77,1979,152,98
+Kaliningrad,ecad,77,1980,151,77
+Kaliningrad,ecad,77,1981,151,97
+Kaliningrad,ecad,77,1982,151,38
+Kaliningrad,ecad,77,1983,125,89
+Kaliningrad,ecad,77,1984,95,91
+Kaliningrad,ecad,77,1985,100,99
+Kaliningrad,ecad,77,1986,100,100
+Kaliningrad,ecad,77,1987,86,74
+Kaliningrad,ecad,77,1988,44,35
+Kaliningrad,ecad,77,1989,91,35
+Kaliningrad,ecad,77,1990,48,39
+Kaliningrad,ecad,77,1991,42,37
+Kaliningrad,ecad,77,1992,48,46
+Kaliningrad,ecad,77,1993,105,88
+Kaliningrad,ecad,77,1994,60,50
+Kaliningrad,ecad,77,1995,113,113
+Kaliningrad,ecad,77,1996,64,54
+Kaliningrad,ecad,77,1997,55,50
+Kaliningrad,ecad,77,1998,89,89
+Kaliningrad,ecad,77,1999,119,57
+Kaliningrad,ecad,77,2000,151,53
+Kaliningrad,ecad,77,2001,151,60
+Kaliningrad,ecad,77,2002,151,86
+Kaliningrad,ecad,77,2003,152,56
+Kaliningrad,ecad,77,2004,151,76
+Kaliningrad,ecad,77,2005,151,117
+Kaliningrad,ecad,77,2006,151,30
+Kaliningrad,ecad,77,2007,152,44
+Kaliningrad,ecad,77,2008,61,6
+Kaliningrad,hsdsd,26702,1946,14,4
+Kaliningrad,hsdsd,26702,1947,38,6
+Kaliningrad,hsdsd,26702,1948,149,46
+Kaliningrad,hsdsd,26702,1949,151,34
+Kaliningrad,hsdsd,26702,1950,151,52
+Kaliningrad,hsdsd,26702,1951,152,52
+Kaliningrad,hsdsd,26702,1952,151,80
+Kaliningrad,hsdsd,26702,1953,151,62
+Kaliningrad,hsdsd,26702,1954,151,82
+Kaliningrad,hsdsd,26702,1955,152,91
+Kaliningrad,hsdsd,26702,1956,151,36
+Kaliningrad,hsdsd,26702,1957,151,81
+Kaliningrad,hsdsd,26702,1958,151,46
+Kaliningrad,hsdsd,26702,1959,152,97
+Kaliningrad,hsdsd,26702,1960,151,16
+Kaliningrad,hsdsd,26702,1961,151,83
+Kaliningrad,hsdsd,26702,1962,151,102
+Kaliningrad,hsdsd,26702,1963,152,79
+Kaliningrad,hsdsd,26702,1964,151,73
+Kaliningrad,hsdsd,26702,1965,115,86
+Kaliningrad,hsdsd,26702,1966,65,65
+Kaliningrad,hsdsd,26702,1967,87,87
+Kaliningrad,hsdsd,26702,1968,77,77
+Kaliningrad,hsdsd,26702,1969,122,122
+Kaliningrad,hsdsd,26702,1970,69,69
+Kaliningrad,hsdsd,26702,1971,47,47
+Kaliningrad,hsdsd,26702,1972,25,25
+Kaliningrad,hsdsd,26702,1973,63,63
+Kaliningrad,hsdsd,26702,1974,15,15
+Kaliningrad,hsdsd,26702,1975,76,76
+Kaliningrad,hsdsd,26702,1976,89,82
+Kaliningrad,hsdsd,26702,1977,86,67
+Kaliningrad,hsdsd,26702,1978,113,98
+Kaliningrad,hsdsd,26702,1979,103,96
+Kaliningrad,hsdsd,26702,1980,81,75
+Kaliningrad,hsdsd,26702,1981,100,94
+Kaliningrad,hsdsd,26702,1982,45,37
+Kaliningrad,hsdsd,26702,1983,105,80
+Kaliningrad,hsdsd,26702,1984,95,90
+Kaliningrad,hsdsd,26702,1985,100,95
+Kaliningrad,hsdsd,26702,1986,100,99
+Kaliningrad,hsdsd,26702,1987,86,70
+Kaliningrad,hsdsd,26702,1988,44,35
+Kaliningrad,hsdsd,26702,1989,38,32
+Kaliningrad,hsdsd,26702,1990,48,37
+Kaliningrad,hsdsd,26702,1991,42,37
+Kaliningrad,hsdsd,26702,1992,48,43
+Kaliningrad,hsdsd,26702,1993,105,87
+Kaliningrad,hsdsd,26702,1994,60,50
+Kaliningrad,hsdsd,26702,1995,22,22
+Kazan,ecad,391,1919,7,1
+Kazan,ecad,391,1925,90,90
+Kazan,ecad,391,1926,134,123
+Kazan,ecad,391,1927,91,91
+Kazan,ecad,391,1932,59,53
+Kazan,ecad,391,1933,151,144
+Kazan,ecad,391,1934,151,121
+Kazan,ecad,391,1935,149,134
+Kazan,ecad,391,1936,151,92
+Kazan,ecad,391,1937,151,124
+Kazan,ecad,391,1938,151,117
+Kazan,ecad,391,1939,152,137
+Kazan,ecad,391,1940,151,128
+Kazan,ecad,391,1941,151,144
+Kazan,ecad,391,1942,61,46
+Kazan,ecad,391,1943,123,112
+Kazan,ecad,391,1944,151,141
+Kazan,ecad,391,1945,151,146
+Kazan,ecad,391,1946,151,133
+Kazan,ecad,391,1947,152,140
+Kazan,ecad,391,1948,151,140
+Kazan,ecad,391,1949,151,127
+Kazan,ecad,391,1950,151,129
+Kazan,ecad,391,1951,152,147
+Kazan,ecad,391,1952,151,131
+Kazan,ecad,391,1953,151,136
+Kazan,ecad,391,1954,151,112
+Kazan,ecad,391,1955,152,138
+Kazan,ecad,391,1956,151,151
+Kazan,ecad,391,1957,151,131
+Kazan,ecad,391,1958,151,135
+Kazan,ecad,391,1959,152,144
+Kazan,ecad,391,1960,151,147
+Kazan,ecad,391,1961,151,135
+Kazan,ecad,391,1962,151,127
+Kazan,ecad,391,1963,152,135
+Kazan,ecad,391,1964,151,143
+Kazan,ecad,391,1965,151,141
+Kazan,ecad,391,1966,151,151
+Kazan,ecad,391,1967,152,138
+Kazan,ecad,391,1968,149,139
+Kazan,ecad,391,1969,144,133
+Kazan,ecad,391,1970,151,151
+Kazan,ecad,391,1971,140,122
+Kazan,ecad,391,1972,146,143
+Kazan,ecad,391,1973,151,151
+Kazan,ecad,391,1974,133,108
+Kazan,ecad,391,1975,141,141
+Kazan,ecad,391,1976,151,151
+Kazan,ecad,391,1977,151,125
+Kazan,ecad,391,1978,151,141
+Kazan,ecad,391,1979,8,0
+Kazan,ecad,391,1980,121,121
+Kazan,ecad,391,1981,151,141
+Kazan,ecad,391,1982,151,120
+Kazan,ecad,391,1983,152,142
+Kazan,ecad,391,1984,145,145
+Kazan,ecad,391,1985,151,151
+Kazan,ecad,391,1986,147,147
+Kazan,ecad,391,1987,147,147
+Kazan,ecad,391,1988,151,151
+Kazan,ecad,391,1989,149,149
+Kazan,ecad,391,1990,148,147
+Kazan,ecad,391,1991,152,147
+Kazan,ecad,391,1992,141,141
+Kazan,ecad,391,1993,151,151
+Kazan,ecad,391,1994,149,145
+Kazan,ecad,391,1995,141,139
+Kazan,ecad,391,1996,116,113
+Kazan,ecad,391,1997,151,149
+Kazan,ecad,391,1998,145,145
+Kazan,ecad,391,1999,146,141
+Kazan,ecad,391,2000,134,122
+Kazan,ecad,391,2001,151,138
+Kazan,ecad,391,2002,151,143
+Kazan,ecad,391,2003,152,136
+Kazan,ecad,391,2004,151,129
+Kazan,ecad,391,2005,151,125
+Kazan,ecad,391,2006,151,133
+Kazan,ecad,391,2007,152,146
+Kazan,ecad,391,2008,61,21
+Kazan,hsdsd,27595,1882,3,0
+Kazan,hsdsd,27595,1883,31,0
+Kazan,hsdsd,27595,1896,4,0
+Kazan,hsdsd,27595,1899,18,0
+Kazan,hsdsd,27595,1904,2,0
+Kazan,hsdsd,27595,1909,10,0
+Kazan,hsdsd,27595,1916,14,0
+Kazan,hsdsd,27595,1917,18,0
+Kazan,hsdsd,27595,1919,8,1
+Kazan,hsdsd,27595,1924,6,0
+Kazan,hsdsd,27595,1925,85,59
+Kazan,hsdsd,27595,1926,134,123
+Kazan,hsdsd,27595,1927,91,91
+Kazan,hsdsd,27595,1932,59,53
+Kazan,hsdsd,27595,1933,151,144
+Kazan,hsdsd,27595,1934,151,121
+Kazan,hsdsd,27595,1935,149,134
+Kazan,hsdsd,27595,1936,151,92
+Kazan,hsdsd,27595,1937,151,124
+Kazan,hsdsd,27595,1938,151,117
+Kazan,hsdsd,27595,1939,152,137
+Kazan,hsdsd,27595,1940,151,128
+Kazan,hsdsd,27595,1941,151,144
+Kazan,hsdsd,27595,1942,61,46
+Kazan,hsdsd,27595,1943,123,112
+Kazan,hsdsd,27595,1944,151,141
+Kazan,hsdsd,27595,1945,151,146
+Kazan,hsdsd,27595,1946,151,133
+Kazan,hsdsd,27595,1947,152,140
+Kazan,hsdsd,27595,1948,151,140
+Kazan,hsdsd,27595,1949,151,127
+Kazan,hsdsd,27595,1950,151,129
+Kazan,hsdsd,27595,1951,152,147
+Kazan,hsdsd,27595,1952,151,131
+Kazan,hsdsd,27595,1953,151,136
+Kazan,hsdsd,27595,1954,151,112
+Kazan,hsdsd,27595,1955,152,138
+Kazan,hsdsd,27595,1956,151,151
+Kazan,hsdsd,27595,1957,151,131
+Kazan,hsdsd,27595,1958,151,135
+Kazan,hsdsd,27595,1959,152,144
+Kazan,hsdsd,27595,1960,151,147
+Kazan,hsdsd,27595,1961,151,136
+Kazan,hsdsd,27595,1962,151,127
+Kazan,hsdsd,27595,1963,152,135
+Kazan,hsdsd,27595,1964,151,143
+Kazan,hsdsd,27595,1965,151,141
+Kazan,hsdsd,27595,1966,151,151
+Kazan,hsdsd,27595,1967,138,138
+Kazan,hsdsd,27595,1968,139,139
+Kazan,hsdsd,27595,1969,133,133
+Kazan,hsdsd,27595,1970,151,151
+Kazan,hsdsd,27595,1971,122,122
+Kazan,hsdsd,27595,1972,143,143
+Kazan,hsdsd,27595,1973,151,151
+Kazan,hsdsd,27595,1974,108,108
+Kazan,hsdsd,27595,1975,141,141
+Kazan,hsdsd,27595,1976,151,151
+Kazan,hsdsd,27595,1977,139,124
+Kazan,hsdsd,27595,1978,148,141
+Kazan,hsdsd,27595,1980,121,121
+Kazan,hsdsd,27595,1981,141,141
+Kazan,hsdsd,27595,1982,140,120
+Kazan,hsdsd,27595,1983,146,142
+Kazan,hsdsd,27595,1984,145,145
+Kazan,hsdsd,27595,1985,151,151
+Kazan,hsdsd,27595,1986,147,147
+Kazan,hsdsd,27595,1987,147,147
+Kazan,hsdsd,27595,1988,151,151
+Kazan,hsdsd,27595,1989,149,149
+Kazan,hsdsd,27595,1990,148,147
+Kazan,hsdsd,27595,1991,152,145
+Kazan,hsdsd,27595,1992,141,141
+Kazan,hsdsd,27595,1993,151,151
+Kazan,hsdsd,27595,1994,149,145
+Kazan,hsdsd,27595,1995,50,48
+Kazan,rihmi,27595,1949,90,90
+Kazan,rihmi,27595,1950,151,129
+Kazan,rihmi,27595,1951,152,147
+Kazan,rihmi,27595,1952,151,131
+Kazan,rihmi,27595,1953,151,138
+Kazan,rihmi,27595,1954,151,112
+Kazan,rihmi,27595,1955,152,144
+Kazan,rihmi,27595,1956,151,151
+Kazan,rihmi,27595,1957,151,140
+Kazan,rihmi,27595,1958,151,136
+Kazan,rihmi,27595,1959,152,144
+Kazan,rihmi,27595,1960,151,147
+Kazan,rihmi,27595,1961,151,136
+Kazan,rihmi,27595,1962,151,127
+Kazan,rihmi,27595,1963,152,135
+Kazan,rihmi,27595,1964,151,143
+Kazan,rihmi,27595,1965,151,141
+Kazan,rihmi,27595,1966,151,151
+Kazan,rihmi,27595,1967,152,138
+Kazan,rihmi,27595,1968,149,139
+Kazan,rihmi,27595,1969,145,134
+Kazan,rihmi,27595,1970,151,151
+Kazan,rihmi,27595,1971,140,122
+Kazan,rihmi,27595,1972,146,143
+Kazan,rihmi,27595,1973,151,151
+Kazan,rihmi,27595,1974,133,108
+Kazan,rihmi,27595,1975,141,141
+Kazan,rihmi,27595,1976,150,150
+Kazan,rihmi,27595,1977,150,124
+Kazan,rihmi,27595,1978,151,141
+Kazan,rihmi,27595,1980,121,121
+Kazan,rihmi,27595,1981,151,141
+Kazan,rihmi,27595,1982,150,119
+Kazan,rihmi,27595,1983,152,142
+Kazan,rihmi,27595,1984,151,145
+Kazan,rihmi,27595,1985,151,151
+Kazan,rihmi,27595,1986,151,147
+Kazan,rihmi,27595,1987,152,147
+Kazan,rihmi,27595,1988,151,151
+Kazan,rihmi,27595,1989,151,149
+Kazan,rihmi,27595,1990,151,147
+Kazan,rihmi,27595,1991,152,145
+Kazan,rihmi,27595,1992,151,141
+Kazan,rihmi,27595,1993,151,151
+Kazan,rihmi,27595,1994,150,144
+Kazan,rihmi,27595,1995,152,139
+Kazan,rihmi,27595,1996,151,113
+Kazan,rihmi,27595,1997,151,149
+Kazan,rihmi,27595,1998,149,143
+Kazan,rihmi,27595,1999,152,141
+Kazan,rihmi,27595,2000,151,122
+Kazan,rihmi,27595,2001,151,138
+Kazan,rihmi,27595,2002,151,143
+Kazan,rihmi,27595,2003,152,136
+Kazan,rihmi,27595,2004,151,129
+Kazan,rihmi,27595,2005,151,125
+Kazan,rihmi,27595,2006,148,130
+Kazan,rihmi,27595,2007,150,144
+Kazan,rihmi,27595,2008,149,109
+Kazan,rihmi,27595,2009,151,137
+Kazan,rihmi,27595,2010,151,130
+Kazan,rihmi,27595,2011,152,144
+Kazan,rihmi,27595,2012,151,132
+Kazan,rihmi,27595,2013,149,123
+Kazan,rihmi,27595,2014,151,127
+Kazan,rihmi,27595,2015,152,146
+Kazan,rihmi,27595,2016,151,151
+Kazan,rihmi,27595,2017,151,128
+Kazan,rihmi,27595,2018,151,132
+Kazan,rihmi,27595,2019,148,127
+Kazan,rihmi,27595,2020,151,142
+Kazan,rihmi,27595,2021,151,140
+Kazan,rihmi,27595,2022,148,126
+Kazan,rihmi,27595,2023,152,132
+Kazan,rihmi,27595,2024,150,124
+Kazan,rihmi,27595,2025,61,21
+Kyiv,ecad,252,1890,88,84
+Kyiv,ecad,252,1891,119,98
+Kyiv,ecad,252,1892,118,96
+Kyiv,ecad,252,1893,118,47
+Kyiv,ecad,252,1894,118,88
+Kyiv,ecad,252,1895,119,91
+Kyiv,ecad,252,1896,118,74
+Kyiv,ecad,252,1897,118,83
+Kyiv,ecad,252,1898,118,37
+Kyiv,ecad,252,1899,30,0
+Kyiv,ecad,252,1905,24,0
+Kyiv,ecad,252,1906,151,110
+Kyiv,ecad,252,1907,137,131
+Kyiv,ecad,252,1908,151,133
+Kyiv,ecad,252,1909,151,62
+Kyiv,ecad,252,1910,151,99
+Kyiv,ecad,252,1911,152,113
+Kyiv,ecad,252,1912,151,67
+Kyiv,ecad,252,1913,30,0
+Kyiv,ecad,252,1917,28,11
+Kyiv,ecad,252,1918,13,0
+Kyiv,ecad,252,1921,62,54
+Kyiv,ecad,252,1922,61,34
+Kyiv,ecad,252,1923,62,62
+Kyiv,ecad,252,1924,128,24
+Kyiv,ecad,252,1925,150,117
+Kyiv,ecad,252,1926,151,95
+Kyiv,ecad,252,1927,152,129
+Kyiv,ecad,252,1928,120,76
+Kyiv,ecad,252,1929,151,70
+Kyiv,ecad,252,1930,151,111
+Kyiv,ecad,252,1931,58,24
+Kyiv,ecad,252,1932,90,71
+Kyiv,ecad,252,1933,151,125
+Kyiv,ecad,252,1934,120,75
+Kyiv,ecad,252,1935,152,41
+Kyiv,ecad,252,1936,151,95
+Kyiv,ecad,252,1937,120,52
+Kyiv,ecad,252,1938,151,75
+Kyiv,ecad,252,1939,152,103
+Kyiv,ecad,252,1940,151,110
+Kyiv,ecad,252,1941,90,90
+Kyiv,ecad,252,1942,151,76
+Kyiv,ecad,252,1943,122,102
+Kyiv,ecad,252,1944,151,110
+Kyiv,ecad,252,1945,151,88
+Kyiv,ecad,252,1946,151,85
+Kyiv,ecad,252,1947,152,62
+Kyiv,ecad,252,1948,150,67
+Kyiv,ecad,252,1949,151,69
+Kyiv,ecad,252,1950,151,89
+Kyiv,ecad,252,1951,152,91
+Kyiv,ecad,252,1952,151,109
+Kyiv,ecad,252,1953,151,84
+Kyiv,ecad,252,1954,151,101
+Kyiv,ecad,252,1955,152,116
+Kyiv,ecad,252,1956,151,97
+Kyiv,ecad,252,1957,151,86
+Kyiv,ecad,252,1958,151,65
+Kyiv,ecad,252,1959,152,110
+Kyiv,ecad,252,1960,151,59
+Kyiv,ecad,252,1961,151,117
+Kyiv,ecad,252,1962,151,103
+Kyiv,ecad,252,1963,152,114
+Kyiv,ecad,252,1964,147,93
+Kyiv,ecad,252,1965,144,91
+Kyiv,ecad,252,1966,139,118
+Kyiv,ecad,252,1967,147,128
+Kyiv,ecad,252,1968,145,108
+Kyiv,ecad,252,1969,151,115
+Kyiv,ecad,252,1970,141,102
+Kyiv,ecad,252,1971,148,87
+Kyiv,ecad,252,1972,139,61
+Kyiv,ecad,252,1973,132,94
+Kyiv,ecad,252,1974,139,66
+Kyiv,ecad,252,1975,146,118
+Kyiv,ecad,252,1976,151,82
+Kyiv,ecad,252,1977,151,111
+Kyiv,ecad,252,1978,151,87
+Kyiv,ecad,252,1979,152,109
+Kyiv,ecad,252,1980,120,70
+Kyiv,ecad,252,1981,151,70
+Kyiv,ecad,252,1982,151,50
+Kyiv,ecad,252,1983,144,102
+Kyiv,ecad,252,1984,126,118
+Kyiv,ecad,252,1985,137,114
+Kyiv,ecad,252,1986,112,107
+Kyiv,ecad,252,1987,103,86
+Kyiv,ecad,252,1988,99,65
+Kyiv,ecad,252,1989,59,44
+Kyiv,ecad,252,1990,113,67
+Kyiv,ecad,252,1991,152,66
+Kyiv,ecad,252,1992,151,77
+Kyiv,ecad,252,1993,33,0
+Kyiv,ecad,252,1994,90,35
+Kyiv,ecad,252,1995,9,0
+Kyiv,hsdsd,33345,1888,90,90
+Kyiv,hsdsd,33345,1889,151,106
+Kyiv,hsdsd,33345,1890,151,127
+Kyiv,hsdsd,33345,1891,152,113
+Kyiv,hsdsd,33345,1892,151,129
+Kyiv,hsdsd,33345,1893,151,53
+Kyiv,hsdsd,33345,1894,151,114
+Kyiv,hsdsd,33345,1895,152,122
+Kyiv,hsdsd,33345,1896,151,100
+Kyiv,hsdsd,33345,1897,151,105
+Kyiv,hsdsd,33345,1898,151,41
+Kyiv,hsdsd,33345,1899,61,25
+Kyiv,hsdsd,33345,1900,61,0
+Kyiv,hsdsd,33345,1901,38,0
+Kyiv,hsdsd,33345,1902,16,0
+Kyiv,hsdsd,33345,1903,40,0
+Kyiv,hsdsd,33345,1904,10,0
+Kyiv,hsdsd,33345,1905,63,0
+Kyiv,hsdsd,33345,1906,151,110
+Kyiv,hsdsd,33345,1907,137,131
+Kyiv,hsdsd,33345,1908,151,133
+Kyiv,hsdsd,33345,1909,151,62
+Kyiv,hsdsd,33345,1910,151,99
+Kyiv,hsdsd,33345,1911,152,113
+Kyiv,hsdsd,33345,1912,151,67
+Kyiv,hsdsd,33345,1913,45,0
+Kyiv,hsdsd,33345,1915,11,0
+Kyiv,hsdsd,33345,1916,15,0
+Kyiv,hsdsd,33345,1917,43,11
+Kyiv,hsdsd,33345,1918,44,0
+Kyiv,hsdsd,33345,1919,91,63
+Kyiv,hsdsd,33345,1920,151,76
+Kyiv,hsdsd,33345,1921,123,108
+Kyiv,hsdsd,33345,1922,151,103
+Kyiv,hsdsd,33345,1923,86,62
+Kyiv,hsdsd,33345,1924,128,24
+Kyiv,hsdsd,33345,1925,150,117
+Kyiv,hsdsd,33345,1926,151,95
+Kyiv,hsdsd,33345,1927,152,129
+Kyiv,hsdsd,33345,1928,120,76
+Kyiv,hsdsd,33345,1929,151,70
+Kyiv,hsdsd,33345,1930,151,111
+Kyiv,hsdsd,33345,1931,149,115
+Kyiv,hsdsd,33345,1932,151,82
+Kyiv,hsdsd,33345,1933,142,116
+Kyiv,hsdsd,33345,1934,113,68
+Kyiv,hsdsd,33345,1935,152,41
+Kyiv,hsdsd,33345,1936,151,95
+Kyiv,hsdsd,33345,1937,120,52
+Kyiv,hsdsd,33345,1938,151,75
+Kyiv,hsdsd,33345,1939,152,103
+Kyiv,hsdsd,33345,1940,151,110
+Kyiv,hsdsd,33345,1941,90,90
+Kyiv,hsdsd,33345,1942,150,76
+Kyiv,hsdsd,33345,1943,122,102
+Kyiv,hsdsd,33345,1944,151,110
+Kyiv,hsdsd,33345,1945,151,88
+Kyiv,hsdsd,33345,1946,151,85
+Kyiv,hsdsd,33345,1947,152,62
+Kyiv,hsdsd,33345,1948,150,67
+Kyiv,hsdsd,33345,1949,151,69
+Kyiv,hsdsd,33345,1950,151,89
+Kyiv,hsdsd,33345,1951,152,91
+Kyiv,hsdsd,33345,1952,151,109
+Kyiv,hsdsd,33345,1953,151,84
+Kyiv,hsdsd,33345,1954,151,101
+Kyiv,hsdsd,33345,1955,152,116
+Kyiv,hsdsd,33345,1956,151,97
+Kyiv,hsdsd,33345,1957,151,86
+Kyiv,hsdsd,33345,1958,151,65
+Kyiv,hsdsd,33345,1959,152,110
+Kyiv,hsdsd,33345,1960,151,59
+Kyiv,hsdsd,33345,1961,151,117
+Kyiv,hsdsd,33345,1962,151,103
+Kyiv,hsdsd,33345,1963,152,114
+Kyiv,hsdsd,33345,1964,147,93
+Kyiv,hsdsd,33345,1965,119,91
+Kyiv,hsdsd,33345,1966,118,118
+Kyiv,hsdsd,33345,1967,128,128
+Kyiv,hsdsd,33345,1968,108,108
+Kyiv,hsdsd,33345,1969,115,115
+Kyiv,hsdsd,33345,1970,102,102
+Kyiv,hsdsd,33345,1971,86,86
+Kyiv,hsdsd,33345,1972,61,61
+Kyiv,hsdsd,33345,1973,94,94
+Kyiv,hsdsd,33345,1974,66,66
+Kyiv,hsdsd,33345,1975,118,118
+Kyiv,hsdsd,33345,1976,82,80
+Kyiv,hsdsd,33345,1977,116,111
+Kyiv,hsdsd,33345,1978,106,87
+Kyiv,hsdsd,33345,1979,116,109
+Kyiv,hsdsd,33345,1980,76,69
+Kyiv,hsdsd,33345,1981,112,70
+Kyiv,hsdsd,33345,1982,61,50
+Kyiv,hsdsd,33345,1983,121,102
+Kyiv,hsdsd,33345,1984,126,118
+Kyiv,hsdsd,33345,1985,137,114
+Kyiv,hsdsd,33345,1986,112,107
+Kyiv,hsdsd,33345,1987,103,84
+Kyiv,hsdsd,33345,1988,99,64
+Kyiv,hsdsd,33345,1989,59,44
+Kyiv,hsdsd,33345,1990,99,67
+Kyiv,hsdsd,33345,1991,92,66
+Kyiv,hsdsd,33345,1992,97,77
+Kyiv,hsdsd,33345,1994,46,35
+Minsk,ecad,399,1892,88,88
+Minsk,ecad,399,1893,116,58
+Minsk,ecad,399,1894,107,83
+Minsk,ecad,399,1895,80,54
+Minsk,ecad,399,1896,107,95
+Minsk,ecad,399,1897,118,94
+Minsk,ecad,399,1898,30,0
+Minsk,ecad,399,1899,120,101
+Minsk,ecad,399,1900,147,97
+Minsk,ecad,399,1901,2,2
+Minsk,ecad,399,1902,31,30
+Minsk,ecad,399,1903,95,53
+Minsk,ecad,399,1904,94,90
+Minsk,ecad,399,1905,151,30
+Minsk,ecad,399,1906,151,118
+Minsk,ecad,399,1907,147,117
+Minsk,ecad,399,1914,86,86
+Minsk,ecad,399,1915,60,60
+Minsk,ecad,399,1916,151,113
+Minsk,ecad,399,1922,151,109
+Minsk,ecad,399,1923,152,120
+Minsk,ecad,399,1924,106,47
+Minsk,ecad,399,1925,151,125
+Minsk,ecad,399,1926,151,105
+Minsk,ecad,399,1927,152,140
+Minsk,ecad,399,1928,146,107
+Minsk,ecad,399,1929,151,96
+Minsk,ecad,399,1931,62,62
+Minsk,ecad,399,1932,120,59
+Minsk,ecad,399,1933,61,27
+Minsk,ecad,399,1938,90,81
+Minsk,ecad,399,1939,151,112
+Minsk,ecad,399,1940,151,118
+Minsk,ecad,399,1944,150,92
+Minsk,ecad,399,1945,151,107
+Minsk,ecad,399,1946,151,106
+Minsk,ecad,399,1947,152,96
+Minsk,ecad,399,1948,151,100
+Minsk,ecad,399,1949,151,77
+Minsk,ecad,399,1950,151,105
+Minsk,ecad,399,1951,152,86
+Minsk,ecad,399,1952,151,132
+Minsk,ecad,399,1953,151,103
+Minsk,ecad,399,1954,151,131
+Minsk,ecad,399,1955,152,127
+Minsk,ecad,399,1956,151,119
+Minsk,ecad,399,1957,151,125
+Minsk,ecad,399,1958,151,92
+Minsk,ecad,399,1959,152,130
+Minsk,ecad,399,1960,151,67
+Minsk,ecad,399,1961,151,119
+Minsk,ecad,399,1962,151,116
+Minsk,ecad,399,1963,152,129
+Minsk,ecad,399,1964,151,111
+Minsk,ecad,399,1965,142,124
+Minsk,ecad,399,1966,134,106
+Minsk,ecad,399,1967,148,115
+Minsk,ecad,399,1968,149,149
+Minsk,ecad,399,1969,147,117
+Minsk,ecad,399,1970,143,118
+Minsk,ecad,399,1971,139,109
+Minsk,ecad,399,1972,141,85
+Minsk,ecad,399,1973,144,118
+Minsk,ecad,399,1974,135,70
+Minsk,ecad,399,1975,150,120
+Minsk,ecad,399,1976,147,102
+Minsk,ecad,399,1977,151,117
+Minsk,ecad,399,1978,151,117
+Minsk,ecad,399,1979,152,120
+Minsk,ecad,399,1980,151,113
+Minsk,ecad,399,1981,151,116
+Minsk,ecad,399,1982,151,77
+Minsk,ecad,399,1983,152,117
+Minsk,ecad,399,1984,151,114
+Minsk,ecad,399,1985,151,114
+Minsk,ecad,399,1986,151,110
+Minsk,ecad,399,1987,114,111
+Minsk,ecad,399,1988,91,77
+Minsk,ecad,399,1989,61,57
+Minsk,ecad,399,1990,121,96
+Minsk,ecad,399,1991,152,83
+Minsk,ecad,399,1992,151,105
+Minsk,ecad,399,1993,61,50
+Minsk,ecad,399,1994,90,40
+Minsk,ecad,399,1995,5,0
+Minsk,ecad,399,1999,91,82
+Minsk,ecad,399,2000,151,94
+Minsk,ecad,399,2001,151,99
+Minsk,ecad,399,2002,151,119
+Minsk,ecad,399,2003,152,102
+Minsk,ecad,399,2004,151,110
+Minsk,ecad,399,2005,151,132
+Minsk,ecad,399,2006,151,55
+Minsk,ecad,399,2007,61,27
+Minsk,hsdsd,26850,1892,103,90
+Minsk,hsdsd,26850,1893,118,58
+Minsk,hsdsd,26850,1894,135,107
+Minsk,hsdsd,26850,1895,112,82
+Minsk,hsdsd,26850,1896,137,125
+Minsk,hsdsd,26850,1897,151,127
+Minsk,hsdsd,26850,1898,57,0
+Minsk,hsdsd,26850,1899,151,129
+Minsk,hsdsd,26850,1900,147,97
+Minsk,hsdsd,26850,1901,2,2
+Minsk,hsdsd,26850,1902,30,30
+Minsk,hsdsd,26850,1903,95,53
+Minsk,hsdsd,26850,1904,94,50
+Minsk,hsdsd,26850,1905,151,30
+Minsk,hsdsd,26850,1906,151,118
+Minsk,hsdsd,26850,1907,147,117
+Minsk,hsdsd,26850,1914,86,86
+Minsk,hsdsd,26850,1915,60,60
+Minsk,hsdsd,26850,1916,151,113
+Minsk,hsdsd,26850,1922,151,109
+Minsk,hsdsd,26850,1923,152,120
+Minsk,hsdsd,26850,1924,106,47
+Minsk,hsdsd,26850,1925,151,125
+Minsk,hsdsd,26850,1926,151,105
+Minsk,hsdsd,26850,1927,152,140
+Minsk,hsdsd,26850,1928,146,107
+Minsk,hsdsd,26850,1929,151,96
+Minsk,hsdsd,26850,1931,92,62
+Minsk,hsdsd,26850,1932,120,60
+Minsk,hsdsd,26850,1933,61,27
+Minsk,hsdsd,26850,1934,61,7
+Minsk,hsdsd,26850,1938,90,81
+Minsk,hsdsd,26850,1939,151,112
+Minsk,hsdsd,26850,1940,151,118
+Minsk,hsdsd,26850,1944,150,92
+Minsk,hsdsd,26850,1945,151,107
+Minsk,hsdsd,26850,1946,151,106
+Minsk,hsdsd,26850,1947,152,96
+Minsk,hsdsd,26850,1948,151,100
+Minsk,hsdsd,26850,1949,151,77
+Minsk,hsdsd,26850,1950,151,105
+Minsk,hsdsd,26850,1951,152,86
+Minsk,hsdsd,26850,1952,151,132
+Minsk,hsdsd,26850,1953,151,103
+Minsk,hsdsd,26850,1954,151,131
+Minsk,hsdsd,26850,1955,152,127
+Minsk,hsdsd,26850,1956,151,119
+Minsk,hsdsd,26850,1957,151,125
+Minsk,hsdsd,26850,1958,151,92
+Minsk,hsdsd,26850,1959,152,130
+Minsk,hsdsd,26850,1960,151,67
+Minsk,hsdsd,26850,1961,151,119
+Minsk,hsdsd,26850,1962,151,116
+Minsk,hsdsd,26850,1963,152,129
+Minsk,hsdsd,26850,1964,151,111
+Minsk,hsdsd,26850,1965,137,124
+Minsk,hsdsd,26850,1966,106,106
+Minsk,hsdsd,26850,1967,115,115
+Minsk,hsdsd,26850,1968,149,149
+Minsk,hsdsd,26850,1969,117,117
+Minsk,hsdsd,26850,1970,118,118
+Minsk,hsdsd,26850,1971,110,109
+Minsk,hsdsd,26850,1972,85,85
+Minsk,hsdsd,26850,1973,117,117
+Minsk,hsdsd,26850,1974,70,70
+Minsk,hsdsd,26850,1975,120,120
+Minsk,hsdsd,26850,1976,109,101
+Minsk,hsdsd,26850,1977,122,117
+Minsk,hsdsd,26850,1978,119,117
+Minsk,hsdsd,26850,1979,130,120
+Minsk,hsdsd,26850,1980,122,112
+Minsk,hsdsd,26850,1981,139,116
+Minsk,hsdsd,26850,1982,95,75
+Minsk,hsdsd,26850,1983,126,117
+Minsk,hsdsd,26850,1984,112,108
+Minsk,hsdsd,26850,1985,124,114
+Minsk,hsdsd,26850,1986,111,110
+Minsk,hsdsd,26850,1987,114,110
+Minsk,hsdsd,26850,1988,91,77
+Minsk,hsdsd,26850,1989,61,57
+Minsk,hsdsd,26850,1990,106,96
+Minsk,hsdsd,26850,1991,93,83
+Minsk,hsdsd,26850,1992,119,104
+Minsk,hsdsd,26850,1993,51,50
+Minsk,hsdsd,26850,1994,55,40
+Moscow,ecad,87,1948,150,112
+Moscow,ecad,87,1949,151,119
+Moscow,ecad,87,1950,151,127
+Moscow,ecad,87,1951,7,0
+Moscow,ecad,87,1952,90,85
+Moscow,ecad,87,1953,151,108
+Moscow,ecad,87,1954,151,132
+Moscow,ecad,87,1955,150,133
+Moscow,ecad,87,1956,151,150
+Moscow,ecad,87,1957,151,131
+Moscow,ecad,87,1958,151,114
+Moscow,ecad,87,1959,152,137
+Moscow,ecad,87,1960,150,116
+Moscow,ecad,87,1961,143,127
+Moscow,ecad,87,1962,151,131
+Moscow,ecad,87,1963,152,130
+Moscow,ecad,87,1964,151,121
+Moscow,ecad,87,1965,151,140
+Moscow,ecad,87,1966,145,141
+Moscow,ecad,87,1967,149,135
+Moscow,ecad,87,1968,147,141
+Moscow,ecad,87,1969,142,124
+Moscow,ecad,87,1970,142,135
+Moscow,ecad,87,1971,143,129
+Moscow,ecad,87,1972,139,118
+Moscow,ecad,87,1973,145,144
+Moscow,ecad,87,1974,143,116
+Moscow,ecad,87,1975,149,134
+Moscow,ecad,87,1976,148,135
+Moscow,ecad,87,1977,151,129
+Moscow,ecad,87,1978,151,129
+Moscow,ecad,87,1979,152,136
+Moscow,ecad,87,1980,151,134
+Moscow,ecad,87,1981,151,140
+Moscow,ecad,87,1982,151,112
+Moscow,ecad,87,1983,152,135
+Moscow,ecad,87,1984,142,128
+Moscow,ecad,87,1985,140,134
+Moscow,ecad,87,1986,136,130
+Moscow,ecad,87,1987,149,143
+Moscow,ecad,87,1988,143,138
+Moscow,ecad,87,1989,128,125
+Moscow,ecad,87,1990,137,122
+Moscow,ecad,87,1991,129,124
+Moscow,ecad,87,1992,151,143
+Moscow,ecad,87,1993,151,144
+Moscow,ecad,87,1994,139,121
+Moscow,ecad,87,1995,152,148
+Moscow,ecad,87,1996,109,107
+Moscow,ecad,87,1997,141,139
+Moscow,ecad,87,1998,148,141
+Moscow,ecad,87,1999,147,146
+Moscow,ecad,87,2000,103,101
+Moscow,ecad,87,2001,151,113
+Moscow,ecad,87,2002,151,127
+Moscow,ecad,87,2003,152,123
+Moscow,ecad,87,2004,151,133
+Moscow,ecad,87,2005,151,133
+Moscow,ecad,87,2006,149,89
+Moscow,ecad,87,2007,152,131
+Moscow,ecad,87,2008,61,16
+Moscow,hsdsd,27612,1948,150,112
+Moscow,hsdsd,27612,1949,151,119
+Moscow,hsdsd,27612,1950,151,127
+Moscow,hsdsd,27612,1952,110,85
+Moscow,hsdsd,27612,1953,151,108
+Moscow,hsdsd,27612,1954,151,132
+Moscow,hsdsd,27612,1955,150,133
+Moscow,hsdsd,27612,1956,151,150
+Moscow,hsdsd,27612,1957,151,131
+Moscow,hsdsd,27612,1958,151,114
+Moscow,hsdsd,27612,1959,152,137
+Moscow,hsdsd,27612,1960,150,116
+Moscow,hsdsd,27612,1961,143,127
+Moscow,hsdsd,27612,1962,151,131
+Moscow,hsdsd,27612,1963,152,130
+Moscow,hsdsd,27612,1964,151,121
+Moscow,hsdsd,27612,1965,151,140
+Moscow,hsdsd,27612,1966,141,141
+Moscow,hsdsd,27612,1967,135,135
+Moscow,hsdsd,27612,1968,141,141
+Moscow,hsdsd,27612,1969,124,124
+Moscow,hsdsd,27612,1970,135,135
+Moscow,hsdsd,27612,1971,129,129
+Moscow,hsdsd,27612,1972,118,118
+Moscow,hsdsd,27612,1973,144,144
+Moscow,hsdsd,27612,1974,116,116
+Moscow,hsdsd,27612,1975,134,134
+Moscow,hsdsd,27612,1976,137,135
+Moscow,hsdsd,27612,1977,132,129
+Moscow,hsdsd,27612,1978,130,129
+Moscow,hsdsd,27612,1979,141,136
+Moscow,hsdsd,27612,1980,140,134
+Moscow,hsdsd,27612,1981,144,140
+Moscow,hsdsd,27612,1982,122,112
+Moscow,hsdsd,27612,1983,141,135
+Moscow,hsdsd,27612,1984,142,128
+Moscow,hsdsd,27612,1985,140,134
+Moscow,hsdsd,27612,1986,136,130
+Moscow,hsdsd,27612,1987,149,143
+Moscow,hsdsd,27612,1988,143,138
+Moscow,hsdsd,27612,1989,128,124
+Moscow,hsdsd,27612,1990,137,122
+Moscow,hsdsd,27612,1991,129,124
+Moscow,hsdsd,27612,1992,151,143
+Moscow,hsdsd,27612,1993,151,142
+Moscow,hsdsd,27612,1994,139,121
+Moscow,hsdsd,27612,1995,61,57
+Moscow,rihmi,27612,1949,90,90
+Moscow,rihmi,27612,1950,151,129
+Moscow,rihmi,27612,1952,110,85
+Moscow,rihmi,27612,1953,151,109
+Moscow,rihmi,27612,1954,151,135
+Moscow,rihmi,27612,1955,150,133
+Moscow,rihmi,27612,1956,151,151
+Moscow,rihmi,27612,1957,151,135
+Moscow,rihmi,27612,1958,151,114
+Moscow,rihmi,27612,1959,152,137
+Moscow,rihmi,27612,1960,148,114
+Moscow,rihmi,27612,1961,143,127
+Moscow,rihmi,27612,1962,151,131
+Moscow,rihmi,27612,1963,152,130
+Moscow,rihmi,27612,1964,151,121
+Moscow,rihmi,27612,1965,151,140
+Moscow,rihmi,27612,1966,145,141
+Moscow,rihmi,27612,1967,147,133
+Moscow,rihmi,27612,1968,147,141
+Moscow,rihmi,27612,1969,142,124
+Moscow,rihmi,27612,1970,142,135
+Moscow,rihmi,27612,1971,143,129
+Moscow,rihmi,27612,1972,138,117
+Moscow,rihmi,27612,1973,144,143
+Moscow,rihmi,27612,1974,143,116
+Moscow,rihmi,27612,1975,149,134
+Moscow,rihmi,27612,1976,148,135
+Moscow,rihmi,27612,1977,151,129
+Moscow,rihmi,27612,1978,151,129
+Moscow,rihmi,27612,1979,152,136
+Moscow,rihmi,27612,1980,148,131
+Moscow,rihmi,27612,1981,150,139
+Moscow,rihmi,27612,1982,150,111
+Moscow,rihmi,27612,1983,151,134
+Moscow,rihmi,27612,1984,151,128
+Moscow,rihmi,27612,1985,151,134
+Moscow,rihmi,27612,1986,151,130
+Moscow,rihmi,27612,1987,152,143
+Moscow,rihmi,27612,1988,151,138
+Moscow,rihmi,27612,1989,148,121
+Moscow,rihmi,27612,1990,151,122
+Moscow,rihmi,27612,1991,149,121
+Moscow,rihmi,27612,1992,151,143
+Moscow,rihmi,27612,1993,151,142
+Moscow,rihmi,27612,1994,151,121
+Moscow,rihmi,27612,1995,152,148
+Moscow,rihmi,27612,1996,150,106
+Moscow,rihmi,27612,1997,151,139
+Moscow,rihmi,27612,1998,146,136
+Moscow,rihmi,27612,1999,152,146
+Moscow,rihmi,27612,2000,150,126
+Moscow,rihmi,27612,2001,151,113
+Moscow,rihmi,27612,2002,151,127
+Moscow,rihmi,27612,2003,150,121
+Moscow,rihmi,27612,2004,151,133
+Moscow,rihmi,27612,2005,151,133
+Moscow,rihmi,27612,2006,149,89
+Moscow,rihmi,27612,2007,151,130
+Moscow,rihmi,27612,2008,151,106
+Moscow,rihmi,27612,2009,147,116
+Moscow,rihmi,27612,2010,151,128
+Moscow,rihmi,27612,2011,152,114
+Moscow,rihmi,27612,2012,151,127
+Moscow,rihmi,27612,2013,150,97
+Moscow,rihmi,27612,2014,148,116
+Moscow,rihmi,27612,2015,152,120
+Moscow,rihmi,27612,2016,151,143
+Moscow,rihmi,27612,2017,151,120
+Moscow,rihmi,27612,2018,149,127
+Moscow,rihmi,27612,2019,152,67
+Moscow,rihmi,27612,2020,150,126
+Moscow,rihmi,27612,2021,150,125
+Moscow,rihmi,27612,2022,145,127
+Moscow,rihmi,27612,2023,149,128
+Moscow,rihmi,27612,2024,151,81
+Moscow,rihmi,27612,2025,61,19
+Nizhny Novgorod,ecad,3224,1897,88,88
+Nizhny Novgorod,ecad,3224,1898,118,109
+Nizhny Novgorod,ecad,3224,1899,120,105
+Nizhny Novgorod,ecad,3224,1900,151,131
+Nizhny Novgorod,ecad,3224,1901,151,145
+Nizhny Novgorod,ecad,3224,1902,151,147
+Nizhny Novgorod,ecad,3224,1903,152,148
+Nizhny Novgorod,ecad,3224,1904,121,121
+Nizhny Novgorod,ecad,3224,1905,120,116
+Nizhny Novgorod,ecad,3224,1906,151,142
+Nizhny Novgorod,ecad,3224,1907,152,152
+Nizhny Novgorod,ecad,3224,1908,151,150
+Nizhny Novgorod,ecad,3224,1909,151,137
+Nizhny Novgorod,ecad,3224,1910,151,125
+Nizhny Novgorod,ecad,3224,1911,152,130
+Nizhny Novgorod,ecad,3224,1912,151,148
+Nizhny Novgorod,ecad,3224,1913,151,129
+Nizhny Novgorod,ecad,3224,1914,151,147
+Nizhny Novgorod,ecad,3224,1915,152,152
+Nizhny Novgorod,ecad,3224,1916,102,90
+Nizhny Novgorod,ecad,3224,1917,108,90
+Nizhny Novgorod,ecad,3224,1918,105,90
+Nizhny Novgorod,ecad,3224,1922,151,144
+Nizhny Novgorod,ecad,3224,1923,152,130
+Nizhny Novgorod,ecad,3224,1924,150,129
+Nizhny Novgorod,ecad,3224,1925,151,140
+Nizhny Novgorod,ecad,3224,1926,151,127
+Nizhny Novgorod,ecad,3224,1927,152,145
+Nizhny Novgorod,ecad,3224,1928,121,121
+Nizhny Novgorod,ecad,3224,1929,49,28
+Nizhny Novgorod,ecad,3224,1930,63,51
+Nizhny Novgorod,ecad,3224,1931,51,31
+Nizhny Novgorod,ecad,3224,1932,90,90
+Nizhny Novgorod,ecad,3224,1933,151,140
+Nizhny Novgorod,ecad,3224,1934,151,126
+Nizhny Novgorod,ecad,3224,1935,152,141
+Nizhny Novgorod,ecad,3224,1936,150,129
+Nizhny Novgorod,ecad,3224,1937,151,137
+Nizhny Novgorod,ecad,3224,1938,151,123
+Nizhny Novgorod,ecad,3224,1939,152,133
+Nizhny Novgorod,ecad,3224,1940,151,134
+Nizhny Novgorod,ecad,3224,1941,151,144
+Nizhny Novgorod,ecad,3224,1942,151,134
+Nizhny Novgorod,ecad,3224,1943,152,144
+Nizhny Novgorod,ecad,3224,1944,151,139
+Nizhny Novgorod,ecad,3224,1945,151,151
+Nizhny Novgorod,ecad,3224,1946,151,141
+Nizhny Novgorod,ecad,3224,1947,152,138
+Nizhny Novgorod,ecad,3224,1948,151,139
+Nizhny Novgorod,ecad,3224,1949,151,133
+Nizhny Novgorod,ecad,3224,1950,151,111
+Nizhny Novgorod,ecad,3224,1951,152,147
+Nizhny Novgorod,ecad,3224,1952,151,126
+Nizhny Novgorod,ecad,3224,1953,151,135
+Nizhny Novgorod,ecad,3224,1954,151,111
+Nizhny Novgorod,ecad,3224,1955,149,149
+Nizhny Novgorod,ecad,3224,1956,151,149
+Nizhny Novgorod,ecad,3224,1957,151,131
+Nizhny Novgorod,ecad,3224,1958,151,130
+Nizhny Novgorod,ecad,3224,1959,152,138
+Nizhny Novgorod,ecad,3224,1960,151,151
+Nizhny Novgorod,ecad,3224,1961,151,137
+Nizhny Novgorod,ecad,3224,1962,151,128
+Nizhny Novgorod,ecad,3224,1963,152,138
+Nizhny Novgorod,ecad,3224,1964,151,127
+Nizhny Novgorod,ecad,3224,1965,151,145
+Nizhny Novgorod,ecad,3224,1966,151,151
+Nizhny Novgorod,ecad,3224,1967,150,134
+Nizhny Novgorod,ecad,3224,1968,148,142
+Nizhny Novgorod,ecad,3224,1969,148,137
+Nizhny Novgorod,ecad,3224,1970,150,150
+Nizhny Novgorod,ecad,3224,1971,140,134
+Nizhny Novgorod,ecad,3224,1972,146,141
+Nizhny Novgorod,ecad,3224,1973,151,151
+Nizhny Novgorod,ecad,3224,1974,140,127
+Nizhny Novgorod,ecad,3224,1975,149,141
+Nizhny Novgorod,ecad,3224,1976,151,61
+Nizhny Novgorod,ecad,3224,1977,151,0
+Nizhny Novgorod,ecad,3224,1978,151,15
+Nizhny Novgorod,ecad,3224,1979,152,0
+Nizhny Novgorod,ecad,3224,1980,151,0
+Nizhny Novgorod,ecad,3224,1981,151,0
+Nizhny Novgorod,ecad,3224,1982,151,0
+Nizhny Novgorod,ecad,3224,1983,152,0
+Nizhny Novgorod,ecad,3224,1984,151,0
+Nizhny Novgorod,ecad,3224,1985,151,0
+Nizhny Novgorod,ecad,3224,1986,151,0
+Nizhny Novgorod,ecad,3224,1987,152,0
+Nizhny Novgorod,ecad,3224,1988,151,0
+Nizhny Novgorod,ecad,3224,1989,151,0
+Nizhny Novgorod,ecad,3224,1990,151,0
+Nizhny Novgorod,ecad,3224,1991,152,0
+Nizhny Novgorod,ecad,3224,1992,151,0
+Nizhny Novgorod,ecad,3224,1993,151,0
+Nizhny Novgorod,ecad,3224,1994,151,0
+Nizhny Novgorod,ecad,3224,1995,61,0
+Nizhny Novgorod,ecad,3224,2000,90,0
+Nizhny Novgorod,ecad,3224,2001,151,0
+Nizhny Novgorod,ecad,3224,2002,151,0
+Nizhny Novgorod,ecad,3224,2003,152,0
+Nizhny Novgorod,ecad,3224,2004,151,137
+Nizhny Novgorod,ecad,3224,2005,151,128
+Nizhny Novgorod,ecad,3224,2006,151,112
+Nizhny Novgorod,ecad,3224,2007,152,137
+Nizhny Novgorod,ecad,3224,2008,61,18
+Nizhny Novgorod,hsdsd,27553,1883,1,0
+Nizhny Novgorod,hsdsd,27553,1894,8,0
+Nizhny Novgorod,hsdsd,27553,1895,20,0
+Nizhny Novgorod,hsdsd,27553,1896,4,0
+Nizhny Novgorod,hsdsd,27553,1897,92,90
+Nizhny Novgorod,hsdsd,27553,1898,151,136
+Nizhny Novgorod,hsdsd,27553,1899,151,136
+Nizhny Novgorod,hsdsd,27553,1900,151,131
+Nizhny Novgorod,hsdsd,27553,1901,151,145
+Nizhny Novgorod,hsdsd,27553,1902,151,147
+Nizhny Novgorod,hsdsd,27553,1903,152,148
+Nizhny Novgorod,hsdsd,27553,1904,121,121
+Nizhny Novgorod,hsdsd,27553,1905,120,116
+Nizhny Novgorod,hsdsd,27553,1906,151,142
+Nizhny Novgorod,hsdsd,27553,1907,152,152
+Nizhny Novgorod,hsdsd,27553,1908,151,150
+Nizhny Novgorod,hsdsd,27553,1909,151,137
+Nizhny Novgorod,hsdsd,27553,1910,151,125
+Nizhny Novgorod,hsdsd,27553,1911,152,130
+Nizhny Novgorod,hsdsd,27553,1912,151,148
+Nizhny Novgorod,hsdsd,27553,1913,151,129
+Nizhny Novgorod,hsdsd,27553,1914,151,147
+Nizhny Novgorod,hsdsd,27553,1915,152,152
+Nizhny Novgorod,hsdsd,27553,1916,102,90
+Nizhny Novgorod,hsdsd,27553,1917,98,90
+Nizhny Novgorod,hsdsd,27553,1918,105,90
+Nizhny Novgorod,hsdsd,27553,1922,151,144
+Nizhny Novgorod,hsdsd,27553,1923,152,130
+Nizhny Novgorod,hsdsd,27553,1924,150,129
+Nizhny Novgorod,hsdsd,27553,1925,151,140
+Nizhny Novgorod,hsdsd,27553,1926,151,127
+Nizhny Novgorod,hsdsd,27553,1927,152,145
+Nizhny Novgorod,hsdsd,27553,1928,121,121
+Nizhny Novgorod,hsdsd,27553,1929,36,28
+Nizhny Novgorod,hsdsd,27553,1930,51,51
+Nizhny Novgorod,hsdsd,27553,1931,32,31
+Nizhny Novgorod,hsdsd,27553,1932,90,90
+Nizhny Novgorod,hsdsd,27553,1933,151,140
+Nizhny Novgorod,hsdsd,27553,1934,151,126
+Nizhny Novgorod,hsdsd,27553,1935,152,141
+Nizhny Novgorod,hsdsd,27553,1936,150,129
+Nizhny Novgorod,hsdsd,27553,1937,151,137
+Nizhny Novgorod,hsdsd,27553,1938,151,123
+Nizhny Novgorod,hsdsd,27553,1939,152,133
+Nizhny Novgorod,hsdsd,27553,1940,151,134
+Nizhny Novgorod,hsdsd,27553,1941,151,144
+Nizhny Novgorod,hsdsd,27553,1942,151,134
+Nizhny Novgorod,hsdsd,27553,1943,152,144
+Nizhny Novgorod,hsdsd,27553,1944,151,139
+Nizhny Novgorod,hsdsd,27553,1945,151,151
+Nizhny Novgorod,hsdsd,27553,1946,151,141
+Nizhny Novgorod,hsdsd,27553,1947,152,138
+Nizhny Novgorod,hsdsd,27553,1948,151,139
+Nizhny Novgorod,hsdsd,27553,1949,151,133
+Nizhny Novgorod,hsdsd,27553,1950,151,111
+Nizhny Novgorod,hsdsd,27553,1951,152,147
+Nizhny Novgorod,hsdsd,27553,1952,151,126
+Nizhny Novgorod,hsdsd,27553,1953,151,135
+Nizhny Novgorod,hsdsd,27553,1954,151,111
+Nizhny Novgorod,hsdsd,27553,1955,149,149
+Nizhny Novgorod,hsdsd,27553,1956,151,149
+Nizhny Novgorod,hsdsd,27553,1957,151,131
+Nizhny Novgorod,hsdsd,27553,1958,151,130
+Nizhny Novgorod,hsdsd,27553,1959,152,138
+Nizhny Novgorod,hsdsd,27553,1960,151,151
+Nizhny Novgorod,hsdsd,27553,1961,151,137
+Nizhny Novgorod,hsdsd,27553,1962,151,128
+Nizhny Novgorod,hsdsd,27553,1963,152,138
+Nizhny Novgorod,hsdsd,27553,1964,151,127
+Nizhny Novgorod,hsdsd,27553,1965,151,145
+Nizhny Novgorod,hsdsd,27553,1966,151,151
+Nizhny Novgorod,hsdsd,27553,1967,134,134
+Nizhny Novgorod,hsdsd,27553,1968,142,142
+Nizhny Novgorod,hsdsd,27553,1969,137,137
+Nizhny Novgorod,hsdsd,27553,1970,150,150
+Nizhny Novgorod,hsdsd,27553,1971,134,134
+Nizhny Novgorod,hsdsd,27553,1972,142,142
+Nizhny Novgorod,hsdsd,27553,1973,151,151
+Nizhny Novgorod,hsdsd,27553,1974,127,127
+Nizhny Novgorod,hsdsd,27553,1975,141,141
+Nizhny Novgorod,hsdsd,27553,1976,151,151
+Nizhny Novgorod,hsdsd,27553,1977,132,127
+Nizhny Novgorod,hsdsd,27553,1978,139,136
+Nizhny Novgorod,hsdsd,27553,1979,152,142
+Nizhny Novgorod,hsdsd,27553,1980,147,145
+Nizhny Novgorod,hsdsd,27553,1981,145,144
+Nizhny Novgorod,hsdsd,27553,1982,134,116
+Nizhny Novgorod,hsdsd,27553,1983,142,137
+Nizhny Novgorod,hsdsd,27553,1984,141,138
+Nizhny Novgorod,hsdsd,27553,1985,149,146
+Nizhny Novgorod,hsdsd,27553,1986,150,145
+Nizhny Novgorod,hsdsd,27553,1987,147,147
+Nizhny Novgorod,hsdsd,27553,1988,151,151
+Nizhny Novgorod,hsdsd,27553,1989,137,130
+Nizhny Novgorod,hsdsd,27553,1990,148,146
+Nizhny Novgorod,hsdsd,27553,1991,149,142
+Nizhny Novgorod,hsdsd,27553,1992,149,146
+Nizhny Novgorod,hsdsd,27553,1993,151,151
+Nizhny Novgorod,hsdsd,27553,1994,150,150
+Nizhny Novgorod,hsdsd,27553,1995,52,48
+Nizhny Novgorod,rihmi,27459,1949,90,90
+Nizhny Novgorod,rihmi,27459,1950,151,112
+Nizhny Novgorod,rihmi,27459,1951,152,147
+Nizhny Novgorod,rihmi,27459,1952,151,126
+Nizhny Novgorod,rihmi,27459,1953,151,135
+Nizhny Novgorod,rihmi,27459,1954,151,111
+Nizhny Novgorod,rihmi,27459,1955,149,149
+Nizhny Novgorod,rihmi,27459,1956,151,150
+Nizhny Novgorod,rihmi,27459,1957,151,132
+Nizhny Novgorod,rihmi,27459,1958,151,130
+Nizhny Novgorod,rihmi,27459,1959,152,138
+Nizhny Novgorod,rihmi,27459,1960,151,151
+Nizhny Novgorod,rihmi,27459,1961,151,137
+Nizhny Novgorod,rihmi,27459,1962,151,128
+Nizhny Novgorod,rihmi,27459,1963,152,138
+Nizhny Novgorod,rihmi,27459,1964,151,127
+Nizhny Novgorod,rihmi,27459,1965,151,145
+Nizhny Novgorod,rihmi,27459,1966,151,151
+Nizhny Novgorod,rihmi,27459,1967,148,132
+Nizhny Novgorod,rihmi,27459,1968,148,142
+Nizhny Novgorod,rihmi,27459,1969,148,137
+Nizhny Novgorod,rihmi,27459,1970,150,150
+Nizhny Novgorod,rihmi,27459,1971,140,134
+Nizhny Novgorod,rihmi,27459,1972,145,141
+Nizhny Novgorod,rihmi,27459,1973,151,151
+Nizhny Novgorod,rihmi,27459,1974,140,127
+Nizhny Novgorod,rihmi,27459,1975,149,141
+Nizhny Novgorod,rihmi,27459,1976,151,151
+Nizhny Novgorod,rihmi,27459,1977,151,127
+Nizhny Novgorod,rihmi,27459,1978,151,136
+Nizhny Novgorod,rihmi,27459,1979,152,142
+Nizhny Novgorod,rihmi,27459,1980,150,144
+Nizhny Novgorod,rihmi,27459,1981,151,144
+Nizhny Novgorod,rihmi,27459,1982,149,114
+Nizhny Novgorod,rihmi,27459,1983,152,137
+Nizhny Novgorod,rihmi,27459,1984,151,138
+Nizhny Novgorod,rihmi,27459,1985,150,145
+Nizhny Novgorod,rihmi,27459,1986,151,145
+Nizhny Novgorod,rihmi,27459,1987,152,147
+Nizhny Novgorod,rihmi,27459,1988,151,151
+Nizhny Novgorod,rihmi,27459,1989,149,128
+Nizhny Novgorod,rihmi,27459,1990,151,146
+Nizhny Novgorod,rihmi,27459,1991,151,141
+Nizhny Novgorod,rihmi,27459,1992,151,146
+Nizhny Novgorod,rihmi,27459,1993,151,151
+Nizhny Novgorod,rihmi,27459,1994,151,150
+Nizhny Novgorod,rihmi,27459,1995,152,139
+Nizhny Novgorod,rihmi,27459,1996,150,114
+Nizhny Novgorod,rihmi,27459,1997,151,142
+Nizhny Novgorod,rihmi,27459,1998,147,141
+Nizhny Novgorod,rihmi,27459,1999,152,141
+Nizhny Novgorod,rihmi,27459,2000,151,136
+Nizhny Novgorod,rihmi,27459,2001,150,138
+Nizhny Novgorod,rihmi,27459,2002,151,143
+Nizhny Novgorod,rihmi,27459,2003,152,134
+Nizhny Novgorod,rihmi,27459,2004,151,137
+Nizhny Novgorod,rihmi,27459,2005,151,130
+Nizhny Novgorod,rihmi,27459,2006,147,123
+Nizhny Novgorod,rihmi,27459,2007,150,144
+Nizhny Novgorod,rihmi,27459,2008,151,109
+Nizhny Novgorod,rihmi,27459,2009,150,136
+Nizhny Novgorod,rihmi,27459,2010,151,130
+Nizhny Novgorod,rihmi,27459,2011,152,144
+Nizhny Novgorod,rihmi,27459,2012,151,126
+Nizhny Novgorod,rihmi,27459,2013,149,116
+Nizhny Novgorod,rihmi,27459,2014,151,119
+Nizhny Novgorod,rihmi,27459,2015,152,141
+Nizhny Novgorod,rihmi,27459,2016,151,151
+Nizhny Novgorod,rihmi,27459,2017,151,135
+Nizhny Novgorod,rihmi,27459,2018,150,133
+Nizhny Novgorod,rihmi,27459,2019,149,111
+Nizhny Novgorod,rihmi,27459,2020,151,142
+Nizhny Novgorod,rihmi,27459,2021,151,139
+Nizhny Novgorod,rihmi,27459,2022,146,133
+Nizhny Novgorod,rihmi,27459,2023,148,129
+Nizhny Novgorod,rihmi,27459,2024,150,118
+Nizhny Novgorod,rihmi,27459,2025,30,6
+Riga,ecad,446,1924,151,0
+Riga,ecad,446,1925,151,0
+Riga,ecad,446,1926,151,0
+Riga,ecad,446,1927,152,0
+Riga,ecad,446,1928,151,0
+Riga,ecad,446,1929,151,0
+Riga,ecad,446,1930,151,106
+Riga,ecad,446,1931,152,81
+Riga,ecad,446,1932,151,28
+Riga,ecad,446,1933,151,83
+Riga,ecad,446,1934,151,0
+Riga,ecad,446,1935,152,9
+Riga,ecad,446,1936,151,66
+Riga,ecad,446,1937,151,82
+Riga,ecad,446,1938,151,51
+Riga,ecad,446,1939,152,107
+Riga,ecad,446,1940,151,90
+Riga,ecad,446,1941,151,130
+Riga,ecad,446,1942,151,90
+Riga,ecad,446,1943,152,72
+Riga,ecad,446,1944,151,75
+Riga,ecad,446,1945,151,94
+Riga,ecad,446,1946,151,76
+Riga,ecad,446,1947,152,90
+Riga,ecad,446,1948,151,84
+Riga,ecad,446,1949,151,72
+Riga,ecad,446,1950,151,112
+Riga,ecad,446,1951,152,86
+Riga,ecad,446,1952,151,123
+Riga,ecad,446,1953,151,79
+Riga,ecad,446,1954,151,112
+Riga,ecad,446,1955,152,110
+Riga,ecad,446,1956,151,85
+Riga,ecad,446,1957,151,105
+Riga,ecad,446,1958,151,63
+Riga,ecad,446,1959,152,91
+Riga,ecad,446,1960,151,44
+Riga,ecad,446,1961,151,92
+Riga,ecad,446,1962,151,113
+Riga,ecad,446,1963,152,106
+Riga,ecad,446,1964,151,102
+Riga,ecad,446,1965,151,108
+Riga,ecad,446,1966,151,88
+Riga,ecad,446,1967,152,111
+Riga,ecad,446,1968,151,117
+Riga,ecad,446,1969,151,130
+Riga,ecad,446,1970,151,106
+Riga,ecad,446,1971,152,60
+Riga,ecad,446,1972,151,37
+Riga,ecad,446,1973,151,61
+Riga,ecad,446,1974,151,39
+Riga,ecad,446,1975,152,88
+Riga,ecad,446,1976,151,99
+Riga,ecad,446,1977,151,94
+Riga,ecad,446,1978,151,103
+Riga,ecad,446,1979,152,104
+Riga,ecad,446,1980,151,108
+Riga,ecad,446,1981,151,107
+Riga,ecad,446,1982,151,70
+Riga,ecad,446,1983,152,109
+Riga,ecad,446,1984,151,109
+Riga,ecad,446,1985,151,88
+Riga,ecad,446,1986,151,106
+Riga,ecad,446,1987,152,76
+Riga,ecad,446,1988,151,56
+Riga,ecad,446,1989,151,39
+Riga,ecad,446,1990,151,55
+Riga,ecad,446,1991,152,41
+Riga,ecad,446,1992,151,57
+Riga,ecad,446,1993,151,109
+Riga,ecad,446,1994,151,63
+Riga,ecad,446,1995,152,121
+Riga,ecad,446,1996,151,77
+Riga,ecad,446,1997,151,90
+Riga,ecad,446,1998,151,123
+Riga,ecad,446,1999,152,93
+Riga,ecad,446,2000,151,72
+Riga,ecad,446,2001,151,91
+Riga,ecad,446,2002,151,112
+Riga,ecad,446,2003,152,72
+Riga,ecad,446,2004,151,104
+Riga,ecad,446,2005,151,119
+Riga,ecad,446,2006,151,48
+Riga,ecad,446,2007,152,29
+Riga,ecad,446,2008,61,20
+Riga,ecad,446,2019,151,3
+Riga,ecad,446,2020,151,58
+Riga,ecad,446,2021,151,65
+Riga,ecad,446,2022,151,75
+Riga,ecad,446,2023,152,57
+Riga,ecad,446,2024,151,20
+Riga,ecad,446,2025,151,67
+Riga,hsdsd,26422,1942,90,60
+Riga,hsdsd,26422,1943,149,67
+Riga,hsdsd,26422,1944,151,66
+Riga,hsdsd,26422,1945,151,93
+Riga,hsdsd,26422,1946,151,71
+Riga,hsdsd,26422,1947,152,102
+Riga,hsdsd,26422,1948,147,76
+Riga,hsdsd,26422,1949,151,70
+Riga,hsdsd,26422,1950,151,112
+Riga,hsdsd,26422,1951,152,85
+Riga,hsdsd,26422,1952,151,121
+Riga,hsdsd,26422,1953,151,76
+Riga,hsdsd,26422,1954,151,110
+Riga,hsdsd,26422,1955,152,102
+Riga,hsdsd,26422,1956,151,75
+Riga,hsdsd,26422,1957,151,100
+Riga,hsdsd,26422,1958,151,61
+Riga,hsdsd,26422,1959,151,91
+Riga,hsdsd,26422,1960,151,44
+Riga,hsdsd,26422,1961,151,92
+Riga,hsdsd,26422,1962,151,113
+Riga,hsdsd,26422,1963,152,106
+Riga,hsdsd,26422,1964,151,102
+Riga,hsdsd,26422,1965,127,108
+Riga,hsdsd,26422,1966,88,88
+Riga,hsdsd,26422,1967,111,111
+Riga,hsdsd,26422,1968,117,117
+Riga,hsdsd,26422,1969,130,130
+Riga,hsdsd,26422,1970,106,106
+Riga,hsdsd,26422,1971,59,59
+Riga,hsdsd,26422,1972,38,38
+Riga,hsdsd,26422,1973,30,30
+Riga,hsdsd,26422,1974,38,38
+Riga,hsdsd,26422,1975,88,88
+Riga,hsdsd,26422,1976,99,99
+Riga,hsdsd,26422,1977,98,94
+Riga,hsdsd,26422,1978,110,103
+Riga,hsdsd,26422,1979,112,104
+Riga,hsdsd,26422,1980,115,108
+Riga,hsdsd,26422,1981,113,107
+Riga,hsdsd,26422,1982,83,70
+Riga,hsdsd,26422,1983,123,109
+Riga,hsdsd,26422,1984,109,109
+Riga,hsdsd,26422,1985,97,88
+Riga,hsdsd,26422,1986,107,106
+Riga,hsdsd,26422,1987,93,76
+Riga,hsdsd,26422,1988,79,56
+Riga,hsdsd,26422,1989,48,39
+Riga,hsdsd,26422,1990,68,55
+Riga,hsdsd,26422,1991,43,39
+Rostov-on-Don,ecad,403,1911,22,1
+Rostov-on-Don,ecad,403,1922,76,62
+Rostov-on-Don,ecad,403,1923,151,18
+Rostov-on-Don,ecad,403,1924,150,8
+Rostov-on-Don,ecad,403,1925,151,58
+Rostov-on-Don,ecad,403,1926,151,69
+Rostov-on-Don,ecad,403,1928,90,43
+Rostov-on-Don,ecad,403,1929,105,46
+Rostov-on-Don,ecad,403,1930,101,47
+Rostov-on-Don,ecad,403,1931,91,73
+Rostov-on-Don,ecad,403,1932,150,88
+Rostov-on-Don,ecad,403,1933,145,92
+Rostov-on-Don,ecad,403,1934,120,51
+Rostov-on-Don,ecad,403,1935,89,17
+Rostov-on-Don,ecad,403,1936,151,67
+Rostov-on-Don,ecad,403,1937,151,61
+Rostov-on-Don,ecad,403,1938,151,57
+Rostov-on-Don,ecad,403,1939,151,92
+Rostov-on-Don,ecad,403,1940,151,47
+Rostov-on-Don,ecad,403,1941,90,77
+Rostov-on-Don,ecad,403,1943,83,35
+Rostov-on-Don,ecad,403,1944,151,45
+Rostov-on-Don,ecad,403,1945,151,79
+Rostov-on-Don,ecad,403,1946,92,1
+Rostov-on-Don,ecad,403,1947,152,35
+Rostov-on-Don,ecad,403,1948,151,99
+Rostov-on-Don,ecad,403,1949,151,52
+Rostov-on-Don,ecad,403,1950,151,11
+Rostov-on-Don,ecad,403,1951,140,34
+Rostov-on-Don,ecad,403,1952,151,56
+Rostov-on-Don,ecad,403,1953,151,104
+Rostov-on-Don,ecad,403,1954,151,25
+Rostov-on-Don,ecad,403,1955,152,68
+Rostov-on-Don,ecad,403,1956,151,71
+Rostov-on-Don,ecad,403,1957,151,45
+Rostov-on-Don,ecad,403,1958,151,57
+Rostov-on-Don,ecad,403,1959,151,64
+Rostov-on-Don,ecad,403,1960,151,28
+Rostov-on-Don,ecad,403,1961,151,64
+Rostov-on-Don,ecad,403,1962,151,49
+Rostov-on-Don,ecad,403,1963,151,106
+Rostov-on-Don,ecad,403,1964,151,53
+Rostov-on-Don,ecad,403,1965,142,18
+Rostov-on-Don,ecad,403,1966,145,90
+Rostov-on-Don,ecad,403,1967,144,77
+Rostov-on-Don,ecad,403,1968,148,72
+Rostov-on-Don,ecad,403,1969,144,38
+Rostov-on-Don,ecad,403,1970,143,77
+Rostov-on-Don,ecad,403,1971,125,42
+Rostov-on-Don,ecad,403,1972,136,32
+Rostov-on-Don,ecad,403,1973,146,36
+Rostov-on-Don,ecad,403,1974,142,24
+Rostov-on-Don,ecad,403,1975,132,86
+Rostov-on-Don,ecad,403,1976,146,37
+Rostov-on-Don,ecad,403,1977,151,58
+Rostov-on-Don,ecad,403,1978,151,39
+Rostov-on-Don,ecad,403,1979,152,84
+Rostov-on-Don,ecad,403,1980,151,25
+Rostov-on-Don,ecad,403,1981,151,77
+Rostov-on-Don,ecad,403,1982,151,33
+Rostov-on-Don,ecad,403,1983,152,43
+Rostov-on-Don,ecad,403,1984,151,86
+Rostov-on-Don,ecad,403,1985,151,45
+Rostov-on-Don,ecad,403,1986,151,107
+Rostov-on-Don,ecad,403,1987,152,70
+Rostov-on-Don,ecad,403,1988,8,0
+Rostov-on-Don,ecad,403,1992,151,0
+Rostov-on-Don,ecad,403,1993,151,0
+Rostov-on-Don,ecad,403,1994,151,0
+Rostov-on-Don,ecad,403,1995,152,0
+Rostov-on-Don,ecad,403,1996,151,86
+Rostov-on-Don,ecad,403,1997,151,69
+Rostov-on-Don,ecad,403,1998,151,58
+Rostov-on-Don,ecad,403,1999,152,45
+Rostov-on-Don,ecad,403,2000,151,42
+Rostov-on-Don,ecad,403,2001,151,56
+Rostov-on-Don,ecad,403,2002,151,73
+Rostov-on-Don,ecad,403,2003,152,49
+Rostov-on-Don,ecad,403,2004,151,70
+Rostov-on-Don,ecad,403,2005,151,75
+Rostov-on-Don,ecad,403,2006,151,0
+Rostov-on-Don,ecad,403,2007,152,0
+Rostov-on-Don,ecad,403,2008,61,0
+Rostov-on-Don,hsdsd,34731,1895,6,0
+Rostov-on-Don,hsdsd,34731,1900,79,0
+Rostov-on-Don,hsdsd,34731,1901,140,0
+Rostov-on-Don,hsdsd,34731,1902,48,0
+Rostov-on-Don,hsdsd,34731,1903,6,0
+Rostov-on-Don,hsdsd,34731,1911,22,1
+Rostov-on-Don,hsdsd,34731,1919,72,11
+Rostov-on-Don,hsdsd,34731,1920,100,7
+Rostov-on-Don,hsdsd,34731,1921,114,4
+Rostov-on-Don,hsdsd,34731,1922,132,62
+Rostov-on-Don,hsdsd,34731,1923,150,18
+Rostov-on-Don,hsdsd,34731,1924,150,8
+Rostov-on-Don,hsdsd,34731,1925,151,58
+Rostov-on-Don,hsdsd,34731,1926,151,69
+Rostov-on-Don,hsdsd,34731,1928,151,43
+Rostov-on-Don,hsdsd,34731,1929,105,46
+Rostov-on-Don,hsdsd,34731,1930,101,47
+Rostov-on-Don,hsdsd,34731,1931,91,73
+Rostov-on-Don,hsdsd,34731,1932,150,88
+Rostov-on-Don,hsdsd,34731,1933,145,92
+Rostov-on-Don,hsdsd,34731,1934,120,51
+Rostov-on-Don,hsdsd,34731,1935,88,17
+Rostov-on-Don,hsdsd,34731,1936,148,67
+Rostov-on-Don,hsdsd,34731,1937,151,61
+Rostov-on-Don,hsdsd,34731,1938,151,57
+Rostov-on-Don,hsdsd,34731,1939,151,92
+Rostov-on-Don,hsdsd,34731,1940,151,47
+Rostov-on-Don,hsdsd,34731,1941,88,77
+Rostov-on-Don,hsdsd,34731,1942,31,0
+Rostov-on-Don,hsdsd,34731,1943,83,35
+Rostov-on-Don,hsdsd,34731,1944,151,45
+Rostov-on-Don,hsdsd,34731,1945,151,79
+Rostov-on-Don,hsdsd,34731,1946,92,1
+Rostov-on-Don,hsdsd,34731,1947,152,35
+Rostov-on-Don,hsdsd,34731,1948,151,99
+Rostov-on-Don,hsdsd,34731,1949,151,52
+Rostov-on-Don,hsdsd,34731,1950,151,11
+Rostov-on-Don,hsdsd,34731,1951,140,34
+Rostov-on-Don,hsdsd,34731,1952,151,56
+Rostov-on-Don,hsdsd,34731,1953,151,104
+Rostov-on-Don,hsdsd,34731,1954,151,25
+Rostov-on-Don,hsdsd,34731,1955,152,68
+Rostov-on-Don,hsdsd,34731,1956,151,71
+Rostov-on-Don,hsdsd,34731,1957,151,45
+Rostov-on-Don,hsdsd,34731,1958,151,57
+Rostov-on-Don,hsdsd,34731,1959,151,64
+Rostov-on-Don,hsdsd,34731,1960,151,28
+Rostov-on-Don,hsdsd,34731,1961,151,64
+Rostov-on-Don,hsdsd,34731,1962,151,49
+Rostov-on-Don,hsdsd,34731,1963,151,106
+Rostov-on-Don,hsdsd,34731,1964,151,53
+Rostov-on-Don,hsdsd,34731,1965,70,18
+Rostov-on-Don,hsdsd,34731,1966,90,90
+Rostov-on-Don,hsdsd,34731,1967,77,77
+Rostov-on-Don,hsdsd,34731,1968,72,72
+Rostov-on-Don,hsdsd,34731,1969,38,38
+Rostov-on-Don,hsdsd,34731,1970,77,77
+Rostov-on-Don,hsdsd,34731,1971,42,42
+Rostov-on-Don,hsdsd,34731,1972,32,32
+Rostov-on-Don,hsdsd,34731,1973,36,36
+Rostov-on-Don,hsdsd,34731,1974,24,24
+Rostov-on-Don,hsdsd,34731,1975,86,86
+Rostov-on-Don,hsdsd,34731,1976,38,37
+Rostov-on-Don,hsdsd,34731,1977,67,58
+Rostov-on-Don,hsdsd,34731,1978,54,39
+Rostov-on-Don,hsdsd,34731,1979,98,84
+Rostov-on-Don,hsdsd,34731,1980,34,25
+Rostov-on-Don,hsdsd,34731,1981,89,77
+Rostov-on-Don,hsdsd,34731,1982,53,33
+Rostov-on-Don,hsdsd,34731,1983,47,43
+Rostov-on-Don,hsdsd,34731,1984,100,86
+Rostov-on-Don,hsdsd,34731,1985,57,44
+Rostov-on-Don,hsdsd,34731,1986,109,107
+Rostov-on-Don,hsdsd,34731,1987,82,70
+Saint Petersburg,ecad,85,1889,88,61
+Saint Petersburg,ecad,85,1890,118,101
+Saint Petersburg,ecad,85,1891,119,110
+Saint Petersburg,ecad,85,1892,118,100
+Saint Petersburg,ecad,85,1893,118,97
+Saint Petersburg,ecad,85,1894,118,92
+Saint Petersburg,ecad,85,1895,119,93
+Saint Petersburg,ecad,85,1896,118,106
+Saint Petersburg,ecad,85,1897,118,100
+Saint Petersburg,ecad,85,1898,118,92
+Saint Petersburg,ecad,85,1899,120,99
+Saint Petersburg,ecad,85,1902,151,117
+Saint Petersburg,ecad,85,1903,151,113
+Saint Petersburg,ecad,85,1904,151,133
+Saint Petersburg,ecad,85,1905,151,112
+Saint Petersburg,ecad,85,1906,151,127
+Saint Petersburg,ecad,85,1907,152,125
+Saint Petersburg,ecad,85,1908,151,131
+Saint Petersburg,ecad,85,1909,151,125
+Saint Petersburg,ecad,85,1910,151,138
+Saint Petersburg,ecad,85,1911,152,101
+Saint Petersburg,ecad,85,1912,151,108
+Saint Petersburg,ecad,85,1913,151,102
+Saint Petersburg,ecad,85,1914,151,114
+Saint Petersburg,ecad,85,1915,152,146
+Saint Petersburg,ecad,85,1916,151,106
+Saint Petersburg,ecad,85,1917,151,130
+Saint Petersburg,ecad,85,1918,151,115
+Saint Petersburg,ecad,85,1919,152,138
+Saint Petersburg,ecad,85,1920,151,121
+Saint Petersburg,ecad,85,1923,91,91
+Saint Petersburg,ecad,85,1924,151,82
+Saint Petersburg,ecad,85,1925,151,150
+Saint Petersburg,ecad,85,1926,151,122
+Saint Petersburg,ecad,85,1927,61,54
+Saint Petersburg,ecad,85,1933,59,59
+Saint Petersburg,ecad,85,1934,90,77
+Saint Petersburg,ecad,85,1935,152,107
+Saint Petersburg,ecad,85,1936,151,96
+Saint Petersburg,ecad,85,1937,151,117
+Saint Petersburg,ecad,85,1938,151,98
+Saint Petersburg,ecad,85,1939,152,134
+Saint Petersburg,ecad,85,1940,151,131
+Saint Petersburg,ecad,85,1941,151,151
+Saint Petersburg,ecad,85,1942,151,130
+Saint Petersburg,ecad,85,1943,152,125
+Saint Petersburg,ecad,85,1944,151,121
+Saint Petersburg,ecad,85,1945,151,129
+Saint Petersburg,ecad,85,1946,151,121
+Saint Petersburg,ecad,85,1947,152,144
+Saint Petersburg,ecad,85,1948,151,89
+Saint Petersburg,ecad,85,1949,151,101
+Saint Petersburg,ecad,85,1950,151,114
+Saint Petersburg,ecad,85,1951,152,107
+Saint Petersburg,ecad,85,1952,151,139
+Saint Petersburg,ecad,85,1953,151,107
+Saint Petersburg,ecad,85,1954,151,123
+Saint Petersburg,ecad,85,1955,152,142
+Saint Petersburg,ecad,85,1956,151,131
+Saint Petersburg,ecad,85,1957,151,121
+Saint Petersburg,ecad,85,1958,151,116
+Saint Petersburg,ecad,85,1959,152,134
+Saint Petersburg,ecad,85,1960,151,117
+Saint Petersburg,ecad,85,1961,151,128
+Saint Petersburg,ecad,85,1962,151,119
+Saint Petersburg,ecad,85,1963,152,132
+Saint Petersburg,ecad,85,1964,151,126
+Saint Petersburg,ecad,85,1965,151,141
+Saint Petersburg,ecad,85,1966,134,99
+Saint Petersburg,ecad,85,1967,148,120
+Saint Petersburg,ecad,85,1968,139,126
+Saint Petersburg,ecad,85,1969,151,132
+Saint Petersburg,ecad,85,1970,114,105
+Saint Petersburg,ecad,85,1971,134,118
+Saint Petersburg,ecad,85,1972,139,92
+Saint Petersburg,ecad,85,1973,133,118
+Saint Petersburg,ecad,85,1974,117,77
+Saint Petersburg,ecad,85,1975,149,136
+Saint Petersburg,ecad,85,1976,142,110
+Saint Petersburg,ecad,85,1977,151,125
+Saint Petersburg,ecad,85,1978,151,120
+Saint Petersburg,ecad,85,1979,152,120
+Saint Petersburg,ecad,85,1980,151,145
+Saint Petersburg,ecad,85,1981,151,137
+Saint Petersburg,ecad,85,1982,151,83
+Saint Petersburg,ecad,85,1983,152,137
+Saint Petersburg,ecad,85,1984,134,114
+Saint Petersburg,ecad,85,1985,136,128
+Saint Petersburg,ecad,85,1986,122,119
+Saint Petersburg,ecad,85,1987,142,108
+Saint Petersburg,ecad,85,1988,118,96
+Saint Petersburg,ecad,85,1989,106,88
+Saint Petersburg,ecad,85,1990,134,120
+Saint Petersburg,ecad,85,1991,110,87
+Saint Petersburg,ecad,85,1992,133,116
+Saint Petersburg,ecad,85,1993,146,114
+Saint Petersburg,ecad,85,1994,118,96
+Saint Petersburg,ecad,85,1995,150,146
+Saint Petersburg,ecad,85,1996,104,92
+Saint Petersburg,ecad,85,1997,134,128
+Saint Petersburg,ecad,85,1998,146,128
+Saint Petersburg,ecad,85,1999,133,102
+Saint Petersburg,ecad,85,2000,151,99
+Saint Petersburg,ecad,85,2001,151,125
+Saint Petersburg,ecad,85,2002,151,142
+Saint Petersburg,ecad,85,2003,152,124
+Saint Petersburg,ecad,85,2004,151,110
+Saint Petersburg,ecad,85,2005,151,122
+Saint Petersburg,ecad,85,2006,151,72
+Saint Petersburg,ecad,85,2007,152,78
+Saint Petersburg,ecad,85,2008,61,35
+Saint Petersburg,hsdsd,26063,1889,90,62
+Saint Petersburg,hsdsd,26063,1890,151,129
+Saint Petersburg,hsdsd,26063,1891,152,136
+Saint Petersburg,hsdsd,26063,1892,151,132
+Saint Petersburg,hsdsd,26063,1893,151,129
+Saint Petersburg,hsdsd,26063,1894,151,116
+Saint Petersburg,hsdsd,26063,1895,152,125
+Saint Petersburg,hsdsd,26063,1896,151,139
+Saint Petersburg,hsdsd,26063,1897,151,133
+Saint Petersburg,hsdsd,26063,1898,151,112
+Saint Petersburg,hsdsd,26063,1899,151,130
+Saint Petersburg,hsdsd,26063,1902,151,117
+Saint Petersburg,hsdsd,26063,1903,151,113
+Saint Petersburg,hsdsd,26063,1904,151,133
+Saint Petersburg,hsdsd,26063,1905,151,112
+Saint Petersburg,hsdsd,26063,1906,151,127
+Saint Petersburg,hsdsd,26063,1907,152,125
+Saint Petersburg,hsdsd,26063,1908,151,131
+Saint Petersburg,hsdsd,26063,1909,151,125
+Saint Petersburg,hsdsd,26063,1910,151,138
+Saint Petersburg,hsdsd,26063,1911,152,101
+Saint Petersburg,hsdsd,26063,1912,151,108
+Saint Petersburg,hsdsd,26063,1913,151,102
+Saint Petersburg,hsdsd,26063,1914,151,114
+Saint Petersburg,hsdsd,26063,1915,152,146
+Saint Petersburg,hsdsd,26063,1916,151,106
+Saint Petersburg,hsdsd,26063,1917,151,130
+Saint Petersburg,hsdsd,26063,1918,151,115
+Saint Petersburg,hsdsd,26063,1919,152,138
+Saint Petersburg,hsdsd,26063,1920,151,121
+Saint Petersburg,hsdsd,26063,1923,91,91
+Saint Petersburg,hsdsd,26063,1924,151,82
+Saint Petersburg,hsdsd,26063,1925,151,150
+Saint Petersburg,hsdsd,26063,1926,151,121
+Saint Petersburg,hsdsd,26063,1927,61,54
+Saint Petersburg,hsdsd,26063,1930,11,0
+Saint Petersburg,hsdsd,26063,1933,59,59
+Saint Petersburg,hsdsd,26063,1934,90,77
+Saint Petersburg,hsdsd,26063,1935,152,107
+Saint Petersburg,hsdsd,26063,1936,151,96
+Saint Petersburg,hsdsd,26063,1937,151,117
+Saint Petersburg,hsdsd,26063,1938,151,98
+Saint Petersburg,hsdsd,26063,1939,152,134
+Saint Petersburg,hsdsd,26063,1940,151,131
+Saint Petersburg,hsdsd,26063,1941,151,151
+Saint Petersburg,hsdsd,26063,1942,151,130
+Saint Petersburg,hsdsd,26063,1943,152,125
+Saint Petersburg,hsdsd,26063,1944,151,121
+Saint Petersburg,hsdsd,26063,1945,151,129
+Saint Petersburg,hsdsd,26063,1946,151,121
+Saint Petersburg,hsdsd,26063,1947,152,144
+Saint Petersburg,hsdsd,26063,1948,151,89
+Saint Petersburg,hsdsd,26063,1949,151,101
+Saint Petersburg,hsdsd,26063,1950,151,114
+Saint Petersburg,hsdsd,26063,1951,152,107
+Saint Petersburg,hsdsd,26063,1952,151,139
+Saint Petersburg,hsdsd,26063,1953,151,107
+Saint Petersburg,hsdsd,26063,1954,151,123
+Saint Petersburg,hsdsd,26063,1955,152,142
+Saint Petersburg,hsdsd,26063,1956,151,131
+Saint Petersburg,hsdsd,26063,1957,151,121
+Saint Petersburg,hsdsd,26063,1958,151,116
+Saint Petersburg,hsdsd,26063,1959,152,134
+Saint Petersburg,hsdsd,26063,1960,151,117
+Saint Petersburg,hsdsd,26063,1961,151,128
+Saint Petersburg,hsdsd,26063,1962,151,119
+Saint Petersburg,hsdsd,26063,1963,152,132
+Saint Petersburg,hsdsd,26063,1964,151,126
+Saint Petersburg,hsdsd,26063,1965,151,141
+Saint Petersburg,hsdsd,26063,1966,99,99
+Saint Petersburg,hsdsd,26063,1967,120,120
+Saint Petersburg,hsdsd,26063,1968,126,126
+Saint Petersburg,hsdsd,26063,1969,132,132
+Saint Petersburg,hsdsd,26063,1970,105,105
+Saint Petersburg,hsdsd,26063,1971,119,118
+Saint Petersburg,hsdsd,26063,1972,92,92
+Saint Petersburg,hsdsd,26063,1973,119,118
+Saint Petersburg,hsdsd,26063,1974,77,77
+Saint Petersburg,hsdsd,26063,1975,136,136
+Saint Petersburg,hsdsd,26063,1976,119,110
+Saint Petersburg,hsdsd,26063,1977,128,125
+Saint Petersburg,hsdsd,26063,1978,128,120
+Saint Petersburg,hsdsd,26063,1979,133,118
+Saint Petersburg,hsdsd,26063,1980,148,145
+Saint Petersburg,hsdsd,26063,1981,147,137
+Saint Petersburg,hsdsd,26063,1982,108,83
+Saint Petersburg,hsdsd,26063,1983,142,137
+Saint Petersburg,hsdsd,26063,1984,134,114
+Saint Petersburg,hsdsd,26063,1985,136,128
+Saint Petersburg,hsdsd,26063,1986,122,119
+Saint Petersburg,hsdsd,26063,1987,142,108
+Saint Petersburg,hsdsd,26063,1988,118,96
+Saint Petersburg,hsdsd,26063,1989,106,88
+Saint Petersburg,hsdsd,26063,1990,134,120
+Saint Petersburg,hsdsd,26063,1991,110,87
+Saint Petersburg,hsdsd,26063,1992,133,116
+Saint Petersburg,hsdsd,26063,1993,146,113
+Saint Petersburg,hsdsd,26063,1994,118,96
+Saint Petersburg,hsdsd,26063,1995,59,55
+Saint Petersburg,rihmi,26063,1949,90,83
+Saint Petersburg,rihmi,26063,1950,150,113
+Saint Petersburg,rihmi,26063,1951,152,109
+Saint Petersburg,rihmi,26063,1952,151,139
+Saint Petersburg,rihmi,26063,1953,150,111
+Saint Petersburg,rihmi,26063,1954,151,127
+Saint Petersburg,rihmi,26063,1955,152,143
+Saint Petersburg,rihmi,26063,1956,151,139
+Saint Petersburg,rihmi,26063,1957,151,121
+Saint Petersburg,rihmi,26063,1958,151,116
+Saint Petersburg,rihmi,26063,1959,152,134
+Saint Petersburg,rihmi,26063,1960,151,117
+Saint Petersburg,rihmi,26063,1961,151,128
+Saint Petersburg,rihmi,26063,1962,151,119
+Saint Petersburg,rihmi,26063,1963,152,132
+Saint Petersburg,rihmi,26063,1964,151,126
+Saint Petersburg,rihmi,26063,1965,151,141
+Saint Petersburg,rihmi,26063,1966,134,99
+Saint Petersburg,rihmi,26063,1967,148,120
+Saint Petersburg,rihmi,26063,1968,138,125
+Saint Petersburg,rihmi,26063,1969,151,132
+Saint Petersburg,rihmi,26063,1970,114,105
+Saint Petersburg,rihmi,26063,1971,134,118
+Saint Petersburg,rihmi,26063,1972,138,91
+Saint Petersburg,rihmi,26063,1973,133,118
+Saint Petersburg,rihmi,26063,1974,117,77
+Saint Petersburg,rihmi,26063,1975,149,136
+Saint Petersburg,rihmi,26063,1976,137,110
+Saint Petersburg,rihmi,26063,1977,149,123
+Saint Petersburg,rihmi,26063,1978,151,120
+Saint Petersburg,rihmi,26063,1979,152,118
+Saint Petersburg,rihmi,26063,1980,150,144
+Saint Petersburg,rihmi,26063,1981,151,137
+Saint Petersburg,rihmi,26063,1982,151,83
+Saint Petersburg,rihmi,26063,1983,151,136
+Saint Petersburg,rihmi,26063,1984,151,114
+Saint Petersburg,rihmi,26063,1985,151,128
+Saint Petersburg,rihmi,26063,1986,151,119
+Saint Petersburg,rihmi,26063,1987,152,108
+Saint Petersburg,rihmi,26063,1988,151,96
+Saint Petersburg,rihmi,26063,1989,151,88
+Saint Petersburg,rihmi,26063,1990,151,120
+Saint Petersburg,rihmi,26063,1991,152,87
+Saint Petersburg,rihmi,26063,1992,151,116
+Saint Petersburg,rihmi,26063,1993,151,113
+Saint Petersburg,rihmi,26063,1994,151,96
+Saint Petersburg,rihmi,26063,1995,152,146
+Saint Petersburg,rihmi,26063,1996,151,92
+Saint Petersburg,rihmi,26063,1997,151,126
+Saint Petersburg,rihmi,26063,1998,149,126
+Saint Petersburg,rihmi,26063,1999,152,102
+Saint Petersburg,rihmi,26063,2000,151,99
+Saint Petersburg,rihmi,26063,2001,151,125
+Saint Petersburg,rihmi,26063,2002,151,142
+Saint Petersburg,rihmi,26063,2003,152,124
+Saint Petersburg,rihmi,26063,2004,151,110
+Saint Petersburg,rihmi,26063,2005,151,122
+Saint Petersburg,rihmi,26063,2006,151,72
+Saint Petersburg,rihmi,26063,2007,150,76
+Saint Petersburg,rihmi,26063,2008,150,119
+Saint Petersburg,rihmi,26063,2009,150,118
+Saint Petersburg,rihmi,26063,2010,151,131
+Saint Petersburg,rihmi,26063,2011,152,88
+Saint Petersburg,rihmi,26063,2012,151,125
+Saint Petersburg,rihmi,26063,2013,151,47
+Saint Petersburg,rihmi,26063,2014,151,76
+Saint Petersburg,rihmi,26063,2015,152,72
+Saint Petersburg,rihmi,26063,2016,151,109
+Saint Petersburg,rihmi,26063,2017,151,117
+Saint Petersburg,rihmi,26063,2018,151,114
+Saint Petersburg,rihmi,26063,2019,152,21
+Saint Petersburg,rihmi,26063,2020,150,101
+Saint Petersburg,rihmi,26063,2021,151,118
+Saint Petersburg,rihmi,26063,2022,151,109
+Saint Petersburg,rihmi,26063,2023,152,108
+Saint Petersburg,rihmi,26063,2024,151,88
+Saint Petersburg,rihmi,26063,2025,61,25
+Tallinn,ecad,11363,1940,90,90
+Tallinn,ecad,11363,1941,61,0
+Tallinn,ecad,11363,1943,89,58
+Tallinn,ecad,11363,1944,147,44
+Tallinn,ecad,11363,1945,151,31
+Tallinn,ecad,11363,1946,151,99
+Tallinn,ecad,11363,1947,152,88
+Tallinn,ecad,11363,1948,151,43
+Tallinn,ecad,11363,1949,151,92
+Tallinn,ecad,11363,1950,151,109
+Tallinn,ecad,11363,1951,152,99
+Tallinn,ecad,11363,1952,151,117
+Tallinn,ecad,11363,1953,151,85
+Tallinn,ecad,11363,1954,151,115
+Tallinn,ecad,11363,1955,152,132
+Tallinn,ecad,11363,1956,151,96
+Tallinn,ecad,11363,1957,151,108
+Tallinn,ecad,11363,1958,151,100
+Tallinn,ecad,11363,1959,152,122
+Tallinn,ecad,11363,1960,151,47
+Tallinn,ecad,11363,1961,151,107
+Tallinn,ecad,11363,1962,151,112
+Tallinn,ecad,11363,1963,152,79
+Tallinn,ecad,11363,1964,151,118
+Tallinn,ecad,11363,1965,151,140
+Tallinn,ecad,11363,1966,151,96
+Tallinn,ecad,11363,1967,152,115
+Tallinn,ecad,11363,1968,151,104
+Tallinn,ecad,11363,1969,151,132
+Tallinn,ecad,11363,1970,151,104
+Tallinn,ecad,11363,1971,152,74
+Tallinn,ecad,11363,1972,151,66
+Tallinn,ecad,11363,1973,151,88
+Tallinn,ecad,11363,1974,151,60
+Tallinn,ecad,11363,1975,152,124
+Tallinn,ecad,11363,1976,151,122
+Tallinn,ecad,11363,1977,151,124
+Tallinn,ecad,11363,1978,151,124
+Tallinn,ecad,11363,1979,152,124
+Tallinn,ecad,11363,1980,151,103
+Tallinn,ecad,11363,1981,151,113
+Tallinn,ecad,11363,1982,151,71
+Tallinn,ecad,11363,1983,152,111
+Tallinn,ecad,11363,1984,151,96
+Tallinn,ecad,11363,1985,151,109
+Tallinn,ecad,11363,1986,151,107
+Tallinn,ecad,11363,1987,152,87
+Tallinn,ecad,11363,1988,151,70
+Tallinn,ecad,11363,1989,151,56
+Tallinn,ecad,11363,1990,151,69
+Tallinn,ecad,11363,1991,152,42
+Tallinn,ecad,11363,1992,151,47
+Tallinn,ecad,11363,1993,151,120
+Tallinn,ecad,11363,1994,151,50
+Tallinn,ecad,11363,1995,152,126
+Tallinn,ecad,11363,1996,151,77
+Tallinn,ecad,11363,1997,151,97
+Tallinn,ecad,11363,1998,151,116
+Tallinn,ecad,11363,1999,152,82
+Tallinn,ecad,11363,2000,151,74
+Tallinn,ecad,11363,2001,151,92
+Tallinn,ecad,11363,2002,151,115
+Tallinn,ecad,11363,2003,152,98
+Tallinn,ecad,11363,2004,151,109
+Tallinn,ecad,11363,2005,151,102
+Tallinn,ecad,11363,2006,151,66
+Tallinn,ecad,11363,2007,152,46
+Tallinn,ecad,11363,2008,151,90
+Tallinn,ecad,11363,2009,151,120
+Tallinn,ecad,11363,2010,151,135
+Tallinn,ecad,11363,2011,152,86
+Tallinn,ecad,11363,2012,151,125
+Tallinn,ecad,11363,2013,151,49
+Tallinn,ecad,11363,2014,151,69
+Tallinn,ecad,11363,2015,152,77
+Tallinn,ecad,11363,2016,151,86
+Tallinn,ecad,11363,2017,151,93
+Tallinn,ecad,11363,2018,151,94
+Tallinn,ecad,11363,2019,152,16
+Tallinn,ecad,11363,2020,151,76
+Tallinn,ecad,11363,2021,151,105
+Tallinn,ecad,11363,2022,151,97
+Tallinn,ecad,11363,2023,152,98
+Tallinn,ecad,11363,2024,151,73
+Tallinn,ecad,11363,2025,151,72
+Tallinn,hsdsd,26038,1935,90,0
+Tallinn,hsdsd,26038,1936,137,0
+Tallinn,hsdsd,26038,1937,150,0
+Tallinn,hsdsd,26038,1938,102,17
+Tallinn,hsdsd,26038,1939,88,31
+Tallinn,hsdsd,26038,1940,134,88
+Tallinn,hsdsd,26038,1941,150,0
+Tallinn,hsdsd,26038,1942,148,0
+Tallinn,hsdsd,26038,1943,150,58
+Tallinn,hsdsd,26038,1944,147,24
+Tallinn,hsdsd,26038,1945,92,31
+Tallinn,hsdsd,26038,1946,151,120
+Tallinn,hsdsd,26038,1947,152,77
+Tallinn,hsdsd,26038,1948,149,41
+Tallinn,hsdsd,26038,1949,151,92
+Tallinn,hsdsd,26038,1950,151,108
+Tallinn,hsdsd,26038,1951,152,93
+Tallinn,hsdsd,26038,1952,151,110
+Tallinn,hsdsd,26038,1953,151,74
+Tallinn,hsdsd,26038,1954,151,114
+Tallinn,hsdsd,26038,1955,152,132
+Tallinn,hsdsd,26038,1956,151,82
+Tallinn,hsdsd,26038,1957,151,108
+Tallinn,hsdsd,26038,1958,151,98
+Tallinn,hsdsd,26038,1959,151,122
+Tallinn,hsdsd,26038,1960,151,47
+Tallinn,hsdsd,26038,1961,151,107
+Tallinn,hsdsd,26038,1962,151,112
+Tallinn,hsdsd,26038,1963,152,79
+Tallinn,hsdsd,26038,1964,151,118
+Tallinn,hsdsd,26038,1965,151,140
+Tallinn,hsdsd,26038,1966,96,96
+Tallinn,hsdsd,26038,1967,116,115
+Tallinn,hsdsd,26038,1968,104,104
+Tallinn,hsdsd,26038,1969,132,132
+Tallinn,hsdsd,26038,1970,104,104
+Tallinn,hsdsd,26038,1971,74,74
+Tallinn,hsdsd,26038,1972,67,66
+Tallinn,hsdsd,26038,1973,89,89
+Tallinn,hsdsd,26038,1974,61,61
+Tallinn,hsdsd,26038,1975,124,124
+Tallinn,hsdsd,26038,1976,123,122
+Tallinn,hsdsd,26038,1977,126,124
+Tallinn,hsdsd,26038,1978,126,124
+Tallinn,hsdsd,26038,1979,126,124
+Tallinn,hsdsd,26038,1980,106,103
+Tallinn,hsdsd,26038,1981,118,113
+Tallinn,hsdsd,26038,1982,96,71
+Tallinn,hsdsd,26038,1983,121,111
+Tallinn,hsdsd,26038,1984,118,96
+Tallinn,hsdsd,26038,1985,138,109
+Tallinn,hsdsd,26038,1986,113,107
+Tallinn,hsdsd,26038,1987,112,87
+Tallinn,hsdsd,26038,1988,95,70
+Tallinn,hsdsd,26038,1989,81,56
+Tallinn,hsdsd,26038,1990,102,69
+Tallinn,hsdsd,26038,1991,21,14
+Vienna,ecad,16,1915,79,0
+Vienna,ecad,16,1916,77,0
+Vienna,ecad,16,1917,84,0
+Vienna,ecad,16,1918,105,0
+Vienna,ecad,16,1919,112,0
+Vienna,ecad,16,1920,40,0
+Vienna,ecad,16,1928,151,72
+Vienna,ecad,16,1929,151,29
+Vienna,ecad,16,1930,151,64
+Vienna,ecad,16,1931,152,24
+Vienna,ecad,16,1932,151,77
+Vienna,ecad,16,1933,151,61
+Vienna,ecad,16,1934,151,53
+Vienna,ecad,16,1935,152,14
+Vienna,ecad,16,1936,151,30
+Vienna,ecad,16,1937,151,30
+Vienna,ecad,16,1938,151,35
+Vienna,ecad,16,1939,152,107
+Vienna,ecad,16,1940,151,68
+Vienna,ecad,16,1941,151,83
+Vienna,ecad,16,1942,151,40
+Vienna,ecad,16,1943,152,48
+Vienna,ecad,16,1944,151,51
+Vienna,ecad,16,1945,151,41
+Vienna,ecad,16,1946,151,68
+Vienna,ecad,16,1947,152,39
+Vienna,ecad,16,1948,151,31
+Vienna,ecad,16,1949,151,33
+Vienna,ecad,16,1950,151,20
+Vienna,ecad,16,1951,152,44
+Vienna,ecad,16,1952,151,55
+Vienna,ecad,16,1953,151,53
+Vienna,ecad,16,1954,151,66
+Vienna,ecad,16,1955,152,43
+Vienna,ecad,16,1956,151,32
+Vienna,ecad,16,1957,151,47
+Vienna,ecad,16,1958,151,19
+Vienna,ecad,16,1959,152,31
+Vienna,ecad,16,1960,151,19
+Vienna,ecad,16,1961,151,34
+Vienna,ecad,16,1962,151,98
+Vienna,ecad,16,1963,152,74
+Vienna,ecad,16,1964,151,83
+Vienna,ecad,16,1965,151,38
+Vienna,ecad,16,1966,151,29
+Vienna,ecad,16,1967,152,31
+Vienna,ecad,16,1968,151,72
+Vienna,ecad,16,1969,151,98
+Vienna,ecad,16,1970,151,58
+Vienna,ecad,16,1971,152,31
+Vienna,ecad,16,1972,151,29
+Vienna,ecad,16,1973,151,19
+Vienna,ecad,16,1974,151,3
+Vienna,ecad,16,1975,152,39
+Vienna,ecad,16,1976,151,40
+Vienna,ecad,16,1977,151,37
+Vienna,ecad,16,1978,151,53
+Vienna,ecad,16,1979,152,43
+Vienna,ecad,16,1980,151,60
+Vienna,ecad,16,1981,151,52
+Vienna,ecad,16,1982,151,28
+Vienna,ecad,16,1983,152,41
+Vienna,ecad,16,1984,151,65
+Vienna,ecad,16,1985,151,76
+Vienna,ecad,16,1986,151,78
+Vienna,ecad,16,1987,152,17
+Vienna,ecad,16,1988,151,9
+Vienna,ecad,16,1989,151,7
+Vienna,ecad,16,1990,151,33
+Vienna,ecad,16,1991,152,28
+Vienna,ecad,16,1992,151,32
+Vienna,ecad,16,1993,151,26
+Vienna,ecad,16,1994,151,33
+Vienna,ecad,16,1995,152,85
+Vienna,ecad,16,1996,151,59
+Vienna,ecad,16,1997,151,21
+Vienna,ecad,16,1998,151,29
+Vienna,ecad,16,1999,152,45
+Vienna,ecad,16,2000,151,12
+Vienna,ecad,16,2001,151,16
+Vienna,ecad,16,2002,151,36
+Vienna,ecad,16,2003,152,52
+Vienna,ecad,16,2004,151,52
+Vienna,ecad,16,2005,151,86
+Vienna,ecad,16,2006,151,7
+Vienna,ecad,16,2007,152,16
+Vienna,ecad,16,2008,151,25
+Vienna,ecad,16,2009,151,59
+Vienna,ecad,16,2010,61,26
+Vienna,ecad,16,2022,15,13
+Vienna,ecad,16,2023,21,20
+Vienna,ecad,16,2024,151,0
+Vienna,ecad,16,2025,151,22
+Vilnius,ecad,202,1901,151,119
+Vilnius,ecad,202,1902,92,44
+Vilnius,ecad,202,1903,152,97
+Vilnius,ecad,202,1904,59,42
+Vilnius,ecad,202,1905,151,92
+Vilnius,ecad,202,1906,151,104
+Vilnius,ecad,202,1907,152,122
+Vilnius,ecad,202,1908,151,122
+Vilnius,ecad,202,1909,151,88
+Vilnius,ecad,202,1910,151,111
+Vilnius,ecad,202,1911,61,8
+Vilnius,ecad,202,1912,1,1
+Vilnius,ecad,202,1913,151,81
+Vilnius,ecad,202,1917,90,70
+Vilnius,ecad,202,1918,146,102
+Vilnius,ecad,202,1920,90,66
+Vilnius,ecad,202,1921,151,127
+Vilnius,ecad,202,1922,151,99
+Vilnius,ecad,202,1923,152,119
+Vilnius,ecad,202,1924,151,52
+Vilnius,ecad,202,1925,61,39
+Vilnius,ecad,202,1928,90,89
+Vilnius,ecad,202,1929,61,14
+Vilnius,ecad,202,1930,90,90
+Vilnius,ecad,202,1931,61,26
+Vilnius,ecad,202,1933,90,72
+Vilnius,ecad,202,1934,151,66
+Vilnius,ecad,202,1935,147,90
+Vilnius,ecad,202,1936,150,66
+Vilnius,ecad,202,1937,151,101
+Vilnius,ecad,202,1938,151,75
+Vilnius,ecad,202,1939,152,102
+Vilnius,ecad,202,1940,151,118
+Vilnius,ecad,202,1941,90,90
+Vilnius,ecad,202,1942,151,80
+Vilnius,ecad,202,1943,61,28
+Vilnius,ecad,202,1944,90,71
+Vilnius,ecad,202,1945,151,93
+Vilnius,ecad,202,1946,151,81
+Vilnius,ecad,202,1947,121,72
+Vilnius,ecad,202,1948,151,103
+Vilnius,ecad,202,1949,151,69
+Vilnius,ecad,202,1950,151,113
+Vilnius,ecad,202,1951,152,77
+Vilnius,ecad,202,1952,151,131
+Vilnius,ecad,202,1953,151,75
+Vilnius,ecad,202,1954,151,106
+Vilnius,ecad,202,1955,152,118
+Vilnius,ecad,202,1956,151,99
+Vilnius,ecad,202,1957,151,124
+Vilnius,ecad,202,1958,151,80
+Vilnius,ecad,202,1959,152,114
+Vilnius,ecad,202,1960,151,54
+Vilnius,ecad,202,1961,151,107
+Vilnius,ecad,202,1962,151,110
+Vilnius,ecad,202,1963,152,129
+Vilnius,ecad,202,1964,151,123
+Vilnius,ecad,202,1965,144,121
+Vilnius,ecad,202,1966,137,101
+Vilnius,ecad,202,1967,151,116
+Vilnius,ecad,202,1968,150,130
+Vilnius,ecad,202,1969,151,124
+Vilnius,ecad,202,1970,149,116
+Vilnius,ecad,202,1971,152,110
+Vilnius,ecad,202,1972,146,59
+Vilnius,ecad,202,1973,123,57
+Vilnius,ecad,202,1974,150,60
+Vilnius,ecad,202,1975,149,117
+Vilnius,ecad,202,1976,151,102
+Vilnius,ecad,202,1977,151,114
+Vilnius,ecad,202,1978,151,118
+Vilnius,ecad,202,1979,152,109
+Vilnius,ecad,202,1980,151,104
+Vilnius,ecad,202,1981,151,127
+Vilnius,ecad,202,1982,151,68
+Vilnius,ecad,202,1983,148,107
+Vilnius,ecad,202,1984,111,108
+Vilnius,ecad,202,1985,127,104
+Vilnius,ecad,202,1986,107,106
+Vilnius,ecad,202,1987,109,102
+Vilnius,ecad,202,1988,64,58
+Vilnius,ecad,202,1989,63,39
+Vilnius,ecad,202,1990,97,93
+Vilnius,ecad,202,1991,100,60
+Vilnius,ecad,202,1992,151,71
+Vilnius,ecad,202,1993,61,26
+Vilnius,hsdsd,26730,1897,17,0
+Vilnius,hsdsd,26730,1901,151,119
+Vilnius,hsdsd,26730,1902,92,44
+Vilnius,hsdsd,26730,1903,152,97
+Vilnius,hsdsd,26730,1904,59,42
+Vilnius,hsdsd,26730,1905,151,92
+Vilnius,hsdsd,26730,1906,151,104
+Vilnius,hsdsd,26730,1907,152,122
+Vilnius,hsdsd,26730,1908,151,122
+Vilnius,hsdsd,26730,1909,149,88
+Vilnius,hsdsd,26730,1910,151,111
+Vilnius,hsdsd,26730,1911,92,12
+Vilnius,hsdsd,26730,1912,31,9
+Vilnius,hsdsd,26730,1913,151,81
+Vilnius,hsdsd,26730,1917,90,70
+Vilnius,hsdsd,26730,1918,146,102
+Vilnius,hsdsd,26730,1920,90,66
+Vilnius,hsdsd,26730,1921,151,127
+Vilnius,hsdsd,26730,1922,151,99
+Vilnius,hsdsd,26730,1923,152,119
+Vilnius,hsdsd,26730,1924,151,52
+Vilnius,hsdsd,26730,1925,150,99
+Vilnius,hsdsd,26730,1926,151,93
+Vilnius,hsdsd,26730,1927,152,133
+Vilnius,hsdsd,26730,1928,151,111
+Vilnius,hsdsd,26730,1929,151,69
+Vilnius,hsdsd,26730,1930,151,116
+Vilnius,hsdsd,26730,1931,152,90
+Vilnius,hsdsd,26730,1932,151,81
+Vilnius,hsdsd,26730,1933,151,119
+Vilnius,hsdsd,26730,1934,151,66
+Vilnius,hsdsd,26730,1935,147,90
+Vilnius,hsdsd,26730,1936,150,66
+Vilnius,hsdsd,26730,1937,151,101
+Vilnius,hsdsd,26730,1938,151,75
+Vilnius,hsdsd,26730,1939,152,102
+Vilnius,hsdsd,26730,1940,151,118
+Vilnius,hsdsd,26730,1941,90,90
+Vilnius,hsdsd,26730,1942,151,80
+Vilnius,hsdsd,26730,1943,61,28
+Vilnius,hsdsd,26730,1944,90,71
+Vilnius,hsdsd,26730,1945,151,93
+Vilnius,hsdsd,26730,1946,151,81
+Vilnius,hsdsd,26730,1947,121,72
+Vilnius,hsdsd,26730,1948,151,103
+Vilnius,hsdsd,26730,1949,151,69
+Vilnius,hsdsd,26730,1950,151,113
+Vilnius,hsdsd,26730,1951,152,77
+Vilnius,hsdsd,26730,1952,151,131
+Vilnius,hsdsd,26730,1953,151,75
+Vilnius,hsdsd,26730,1954,151,106
+Vilnius,hsdsd,26730,1955,152,118
+Vilnius,hsdsd,26730,1956,151,99
+Vilnius,hsdsd,26730,1957,151,124
+Vilnius,hsdsd,26730,1958,151,80
+Vilnius,hsdsd,26730,1959,152,114
+Vilnius,hsdsd,26730,1960,151,54
+Vilnius,hsdsd,26730,1961,151,107
+Vilnius,hsdsd,26730,1962,151,110
+Vilnius,hsdsd,26730,1963,152,129
+Vilnius,hsdsd,26730,1964,151,123
+Vilnius,hsdsd,26730,1965,134,121
+Vilnius,hsdsd,26730,1966,101,101
+Vilnius,hsdsd,26730,1967,116,116
+Vilnius,hsdsd,26730,1968,130,130
+Vilnius,hsdsd,26730,1969,124,124
+Vilnius,hsdsd,26730,1970,116,116
+Vilnius,hsdsd,26730,1971,110,110
+Vilnius,hsdsd,26730,1972,59,59
+Vilnius,hsdsd,26730,1973,57,57
+Vilnius,hsdsd,26730,1974,60,60
+Vilnius,hsdsd,26730,1975,117,117
+Vilnius,hsdsd,26730,1976,108,100
+Vilnius,hsdsd,26730,1977,123,114
+Vilnius,hsdsd,26730,1978,118,117
+Vilnius,hsdsd,26730,1979,117,109
+Vilnius,hsdsd,26730,1980,126,104
+Vilnius,hsdsd,26730,1981,130,126
+Vilnius,hsdsd,26730,1982,75,68
+Vilnius,hsdsd,26730,1983,129,109
+Vilnius,hsdsd,26730,1984,115,113
+Vilnius,hsdsd,26730,1985,130,109
+Vilnius,hsdsd,26730,1986,107,106
+Vilnius,hsdsd,26730,1987,114,94
+Vilnius,hsdsd,26730,1988,72,47
+Vilnius,hsdsd,26730,1989,52,43
+Vilnius,hsdsd,26730,1990,98,84
+Vilnius,hsdsd,26730,1991,82,63
+Vilnius,hsdsd,26730,1992,94,71
+Vilnius,hsdsd,26730,1993,41,26
+Voronezh,ecad,1282,1920,85,69
+Voronezh,ecad,1282,1921,146,133
+Voronezh,ecad,1282,1922,151,128
+Voronezh,ecad,1282,1923,152,128
+Voronezh,ecad,1282,1924,131,113
+Voronezh,ecad,1282,1925,20,17
+Voronezh,ecad,1282,1926,9,3
+Voronezh,ecad,1282,1930,149,129
+Voronezh,ecad,1282,1931,135,110
+Voronezh,ecad,1282,1932,151,100
+Voronezh,ecad,1282,1933,151,113
+Voronezh,ecad,1282,1934,151,111
+Voronezh,ecad,1282,1935,92,53
+Voronezh,ecad,1282,1936,151,104
+Voronezh,ecad,1282,1937,151,103
+Voronezh,ecad,1282,1938,151,111
+Voronezh,ecad,1282,1939,152,115
+Voronezh,ecad,1282,1940,151,122
+Voronezh,ecad,1282,1941,134,126
+Voronezh,ecad,1282,1943,152,106
+Voronezh,ecad,1282,1944,151,128
+Voronezh,ecad,1282,1945,151,123
+Voronezh,ecad,1282,1946,151,103
+Voronezh,ecad,1282,1947,152,121
+Voronezh,ecad,1282,1948,151,113
+Voronezh,ecad,1282,1949,150,87
+Voronezh,ecad,1282,1950,151,118
+Voronezh,ecad,1282,1951,152,125
+Voronezh,ecad,1282,1952,151,104
+Voronezh,ecad,1282,1953,151,113
+Voronezh,ecad,1282,1954,151,76
+Voronezh,ecad,1282,1955,152,127
+Voronezh,ecad,1282,1956,151,112
+Voronezh,ecad,1282,1957,151,132
+Voronezh,ecad,1282,1958,151,111
+Voronezh,ecad,1282,1959,152,115
+Voronezh,ecad,1282,1960,151,99
+Voronezh,ecad,1282,1961,151,120
+Voronezh,ecad,1282,1962,151,116
+Voronezh,ecad,1282,1963,152,126
+Voronezh,ecad,1282,1964,151,94
+Voronezh,ecad,1282,1965,151,114
+Voronezh,ecad,1282,1966,149,132
+Voronezh,ecad,1282,1967,150,132
+Voronezh,ecad,1282,1968,137,90
+Voronezh,ecad,1282,1969,151,113
+Voronezh,ecad,1282,1970,136,80
+Voronezh,ecad,1282,1971,147,104
+Voronezh,ecad,1282,1972,142,111
+Voronezh,ecad,1282,1973,140,122
+Voronezh,ecad,1282,1974,143,110
+Voronezh,ecad,1282,1975,149,128
+Voronezh,ecad,1282,1976,146,100
+Voronezh,ecad,1282,1977,151,119
+Voronezh,ecad,1282,1978,151,119
+Voronezh,ecad,1282,1979,152,118
+Voronezh,ecad,1282,1980,151,96
+Voronezh,ecad,1282,1981,151,107
+Voronezh,ecad,1282,1982,151,87
+Voronezh,ecad,1282,1983,152,91
+Voronezh,ecad,1282,1984,132,128
+Voronezh,ecad,1282,1985,136,118
+Voronezh,ecad,1282,1986,124,110
+Voronezh,ecad,1282,1987,139,134
+Voronezh,ecad,1282,1988,120,114
+Voronezh,ecad,1282,1989,97,85
+Voronezh,ecad,1282,1990,117,105
+Voronezh,ecad,1282,1991,124,120
+Voronezh,ecad,1282,1992,123,101
+Voronezh,ecad,1282,1993,150,135
+Voronezh,ecad,1282,1994,118,109
+Voronezh,ecad,1282,1995,144,143
+Voronezh,ecad,1282,1996,96,95
+Voronezh,ecad,1282,1997,122,121
+Voronezh,ecad,1282,1998,142,138
+Voronezh,ecad,1282,1999,130,129
+Voronezh,ecad,1282,2000,118,95
+Voronezh,ecad,1282,2001,151,100
+Voronezh,ecad,1282,2002,151,124
+Voronezh,ecad,1282,2003,152,111
+Voronezh,ecad,1282,2004,151,108
+Voronezh,ecad,1282,2005,151,118
+Voronezh,ecad,1282,2006,151,64
+Voronezh,ecad,1282,2007,152,112
+Voronezh,ecad,1282,2008,61,9
+Voronezh,hsdsd,34122,1919,1,0
+Voronezh,hsdsd,34122,1920,85,69
+Voronezh,hsdsd,34122,1921,146,133
+Voronezh,hsdsd,34122,1922,151,128
+Voronezh,hsdsd,34122,1923,151,127
+Voronezh,hsdsd,34122,1924,131,113
+Voronezh,hsdsd,34122,1925,20,17
+Voronezh,hsdsd,34122,1926,9,3
+Voronezh,hsdsd,34122,1930,149,129
+Voronezh,hsdsd,34122,1931,135,110
+Voronezh,hsdsd,34122,1932,151,100
+Voronezh,hsdsd,34122,1933,151,113
+Voronezh,hsdsd,34122,1934,151,111
+Voronezh,hsdsd,34122,1935,92,53
+Voronezh,hsdsd,34122,1936,151,104
+Voronezh,hsdsd,34122,1937,151,103
+Voronezh,hsdsd,34122,1938,151,111
+Voronezh,hsdsd,34122,1939,152,115
+Voronezh,hsdsd,34122,1940,151,122
+Voronezh,hsdsd,34122,1941,134,126
+Voronezh,hsdsd,34122,1943,152,106
+Voronezh,hsdsd,34122,1944,151,128
+Voronezh,hsdsd,34122,1945,151,123
+Voronezh,hsdsd,34122,1946,151,103
+Voronezh,hsdsd,34122,1947,152,121
+Voronezh,hsdsd,34122,1948,151,113
+Voronezh,hsdsd,34122,1949,150,87
+Voronezh,hsdsd,34122,1950,151,118
+Voronezh,hsdsd,34122,1951,152,125
+Voronezh,hsdsd,34122,1952,151,104
+Voronezh,hsdsd,34122,1953,151,113
+Voronezh,hsdsd,34122,1954,151,76
+Voronezh,hsdsd,34122,1955,152,127
+Voronezh,hsdsd,34122,1956,151,112
+Voronezh,hsdsd,34122,1957,151,132
+Voronezh,hsdsd,34122,1958,151,111
+Voronezh,hsdsd,34122,1959,152,115
+Voronezh,hsdsd,34122,1960,151,99
+Voronezh,hsdsd,34122,1961,151,120
+Voronezh,hsdsd,34122,1962,151,116
+Voronezh,hsdsd,34122,1963,152,126
+Voronezh,hsdsd,34122,1964,151,94
+Voronezh,hsdsd,34122,1965,134,114
+Voronezh,hsdsd,34122,1966,132,132
+Voronezh,hsdsd,34122,1967,132,132
+Voronezh,hsdsd,34122,1968,90,90
+Voronezh,hsdsd,34122,1969,113,113
+Voronezh,hsdsd,34122,1970,80,80
+Voronezh,hsdsd,34122,1971,104,104
+Voronezh,hsdsd,34122,1972,111,111
+Voronezh,hsdsd,34122,1973,122,122
+Voronezh,hsdsd,34122,1974,110,110
+Voronezh,hsdsd,34122,1975,128,128
+Voronezh,hsdsd,34122,1976,109,100
+Voronezh,hsdsd,34122,1977,127,119
+Voronezh,hsdsd,34122,1978,124,119
+Voronezh,hsdsd,34122,1979,121,118
+Voronezh,hsdsd,34122,1980,126,96
+Voronezh,hsdsd,34122,1981,129,107
+Voronezh,hsdsd,34122,1982,102,87
+Voronezh,hsdsd,34122,1983,121,91
+Voronezh,hsdsd,34122,1984,132,128
+Voronezh,hsdsd,34122,1985,136,118
+Voronezh,hsdsd,34122,1986,124,110
+Voronezh,hsdsd,34122,1987,139,134
+Voronezh,hsdsd,34122,1988,120,114
+Voronezh,hsdsd,34122,1989,97,85
+Voronezh,hsdsd,34122,1990,117,105
+Voronezh,hsdsd,34122,1991,124,120
+Voronezh,hsdsd,34122,1992,123,100
+Voronezh,hsdsd,34122,1993,60,45
+Voronezh,hsdsd,34122,1994,118,105
+Voronezh,hsdsd,34122,1995,53,52
+Voronezh,rihmi,34123,1949,90,75
+Voronezh,rihmi,34123,1950,151,118
+Voronezh,rihmi,34123,1951,152,129
+Voronezh,rihmi,34123,1952,151,104
+Voronezh,rihmi,34123,1953,151,113
+Voronezh,rihmi,34123,1954,151,76
+Voronezh,rihmi,34123,1955,152,130
+Voronezh,rihmi,34123,1956,151,112
+Voronezh,rihmi,34123,1957,151,132
+Voronezh,rihmi,34123,1958,151,111
+Voronezh,rihmi,34123,1959,152,126
+Voronezh,rihmi,34123,1960,151,99
+Voronezh,rihmi,34123,1961,151,120
+Voronezh,rihmi,34123,1962,151,116
+Voronezh,rihmi,34123,1963,152,126
+Voronezh,rihmi,34123,1964,150,93
+Voronezh,rihmi,34123,1965,151,114
+Voronezh,rihmi,34123,1966,149,132
+Voronezh,rihmi,34123,1967,150,132
+Voronezh,rihmi,34123,1968,137,90
+Voronezh,rihmi,34123,1969,151,113
+Voronezh,rihmi,34123,1970,135,79
+Voronezh,rihmi,34123,1971,147,104
+Voronezh,rihmi,34123,1972,142,111
+Voronezh,rihmi,34123,1973,140,122
+Voronezh,rihmi,34123,1974,143,110
+Voronezh,rihmi,34123,1975,149,128
+Voronezh,rihmi,34123,1976,146,100
+Voronezh,rihmi,34123,1977,151,119
+Voronezh,rihmi,34123,1978,151,119
+Voronezh,rihmi,34123,1979,152,118
+Voronezh,rihmi,34123,1980,151,96
+Voronezh,rihmi,34123,1981,151,107
+Voronezh,rihmi,34123,1982,151,87
+Voronezh,rihmi,34123,1983,152,91
+Voronezh,rihmi,34123,1984,151,128
+Voronezh,rihmi,34123,1985,151,118
+Voronezh,rihmi,34123,1986,151,110
+Voronezh,rihmi,34123,1987,152,134
+Voronezh,rihmi,34123,1988,151,114
+Voronezh,rihmi,34123,1989,150,84
+Voronezh,rihmi,34123,1990,151,105
+Voronezh,rihmi,34123,1991,151,119
+Voronezh,rihmi,34123,1992,151,100
+Voronezh,rihmi,34123,1993,151,135
+Voronezh,rihmi,34123,1994,151,105
+Voronezh,rihmi,34123,1995,152,143
+Voronezh,rihmi,34123,1996,151,95
+Voronezh,rihmi,34123,1997,150,120
+Voronezh,rihmi,34123,1998,151,137
+Voronezh,rihmi,34123,1999,152,129
+Voronezh,rihmi,34123,2000,151,95
+Voronezh,rihmi,34123,2001,151,100
+Voronezh,rihmi,34123,2002,151,124
+Voronezh,rihmi,34123,2003,151,110
+Voronezh,rihmi,34123,2004,151,108
+Voronezh,rihmi,34123,2005,150,117
+Voronezh,rihmi,34123,2006,151,64
+Voronezh,rihmi,34123,2007,152,112
+Voronezh,rihmi,34123,2008,149,97
+Voronezh,rihmi,34123,2009,149,106
+Voronezh,rihmi,34123,2010,150,123
+Voronezh,rihmi,34123,2011,151,116
+Voronezh,rihmi,34123,2012,151,104
+Voronezh,rihmi,34123,2013,151,101
+Voronezh,rihmi,34123,2014,150,98
+Voronezh,rihmi,34123,2015,152,77
+Voronezh,rihmi,34123,2016,149,122
+Voronezh,rihmi,34123,2017,151,105
+Voronezh,rihmi,34123,2018,150,117
+Voronezh,rihmi,34123,2019,152,53
+Voronezh,rihmi,34123,2020,151,114
+Voronezh,rihmi,34123,2021,149,104
+Voronezh,rihmi,34123,2022,151,96
+Voronezh,rihmi,34123,2023,150,125
+Voronezh,rihmi,34123,2024,150,54
+Voronezh,rihmi,34123,2025,61,11
+Warsaw,ecad,209,1950,90,40
+Warsaw,ecad,209,1951,152,37
+Warsaw,ecad,209,1952,151,82
+Warsaw,ecad,209,1953,151,64
+Warsaw,ecad,209,1954,151,81
+Warsaw,ecad,209,1955,152,75
+Warsaw,ecad,209,1956,151,35
+Warsaw,ecad,209,1957,151,82
+Warsaw,ecad,209,1958,151,46
+Warsaw,ecad,209,1959,152,66
+Warsaw,ecad,209,1960,151,26
+Warsaw,ecad,209,1961,151,69
+Warsaw,ecad,209,1962,151,88
+Warsaw,ecad,209,1963,152,69
+Warsaw,ecad,209,1964,151,76
+Warsaw,ecad,209,1965,151,78
+Warsaw,ecad,209,1966,151,65
+Warsaw,ecad,209,1967,152,66
+Warsaw,ecad,209,1968,151,80
+Warsaw,ecad,209,1969,151,119
+Warsaw,ecad,209,1970,151,62
+Warsaw,ecad,209,1971,152,40
+Warsaw,ecad,209,1972,151,41
+Warsaw,ecad,209,1973,151,36
+Warsaw,ecad,209,1974,151,17
+Warsaw,ecad,209,1975,152,58
+Warsaw,ecad,209,1976,151,63
+Warsaw,ecad,209,1977,151,68
+Warsaw,ecad,209,1978,151,90
+Warsaw,ecad,209,1979,152,55
+Warsaw,ecad,209,1980,151,65
+Warsaw,ecad,209,1981,151,66
+Warsaw,ecad,209,1982,151,37
+Warsaw,ecad,209,1983,152,52
+Warsaw,ecad,209,1984,151,67
+Warsaw,ecad,209,1985,151,77
+Warsaw,ecad,209,1986,151,77
+Warsaw,ecad,209,1987,152,36
+Warsaw,ecad,209,1988,151,14
+Warsaw,ecad,209,1989,151,22
+Warsaw,ecad,209,1990,151,43
+Warsaw,ecad,209,1991,152,26
+Warsaw,ecad,209,1992,151,51
+Warsaw,ecad,209,1993,151,38
+Warsaw,ecad,209,1994,151,24
+Warsaw,ecad,209,1995,152,82
+Warsaw,ecad,209,1996,151,36
+Warsaw,ecad,209,1997,151,23
+Warsaw,ecad,209,1998,151,68
+Warsaw,ecad,209,1999,152,40
+Warsaw,ecad,209,2000,151,31
+Warsaw,ecad,209,2001,151,67
+Warsaw,ecad,209,2002,151,81
+Warsaw,ecad,209,2003,152,61
+Warsaw,ecad,209,2004,151,60
+Warsaw,ecad,209,2005,151,111
+Warsaw,ecad,209,2006,151,21
+Warsaw,ecad,209,2007,152,16
+Warsaw,ecad,209,2008,151,49
+Warsaw,ecad,209,2009,151,80
+Warsaw,ecad,209,2010,151,77
+Warsaw,ecad,209,2011,152,42
+Warsaw,ecad,209,2012,151,87
+Warsaw,ecad,209,2013,151,26
+Warsaw,ecad,209,2014,151,27
+Warsaw,ecad,209,2015,152,26
+Warsaw,ecad,209,2016,151,59
+Warsaw,ecad,209,2017,151,47
+Warsaw,ecad,209,2018,151,32
+Warsaw,ecad,209,2019,152,0
+Warsaw,ecad,209,2020,151,36
+Warsaw,ecad,209,2021,151,33
+Warsaw,ecad,209,2022,151,31
+Warsaw,ecad,209,2023,152,31
+Warsaw,ecad,209,2024,151,19
+Warsaw,ecad,209,2025,151,57
+Warsaw,imgw,352200375,1965,90,47
+Warsaw,imgw,352200375,1966,151,65
+Warsaw,imgw,352200375,1967,152,66
+Warsaw,imgw,352200375,1968,151,80
+Warsaw,imgw,352200375,1969,151,119
+Warsaw,imgw,352200375,1970,151,62
+Warsaw,imgw,352200375,1971,152,40
+Warsaw,imgw,352200375,1972,151,41
+Warsaw,imgw,352200375,1973,151,36
+Warsaw,imgw,352200375,1974,151,17
+Warsaw,imgw,352200375,1975,152,58
+Warsaw,imgw,352200375,1976,151,63
+Warsaw,imgw,352200375,1977,151,68
+Warsaw,imgw,352200375,1978,151,90
+Warsaw,imgw,352200375,1979,152,55
+Warsaw,imgw,352200375,1980,151,65
+Warsaw,imgw,352200375,1981,151,66
+Warsaw,imgw,352200375,1982,151,37
+Warsaw,imgw,352200375,1983,152,52
+Warsaw,imgw,352200375,1984,151,67
+Warsaw,imgw,352200375,1985,151,77
+Warsaw,imgw,352200375,1986,151,77
+Warsaw,imgw,352200375,1987,152,36
+Warsaw,imgw,352200375,1988,151,14
+Warsaw,imgw,352200375,1989,151,22
+Warsaw,imgw,352200375,1990,151,43
+Warsaw,imgw,352200375,1991,152,26
+Warsaw,imgw,352200375,1992,151,51
+Warsaw,imgw,352200375,1993,151,38
+Warsaw,imgw,352200375,1994,151,24
+Warsaw,imgw,352200375,1995,152,82
+Warsaw,imgw,352200375,1996,151,36
+Warsaw,imgw,352200375,1997,151,23
+Warsaw,imgw,352200375,1998,151,68
+Warsaw,imgw,352200375,1999,152,40
+Warsaw,imgw,352200375,2000,151,31
+Warsaw,imgw,352200375,2001,151,67
+Warsaw,imgw,352200375,2002,151,81
+Warsaw,imgw,352200375,2003,152,61
+Warsaw,imgw,352200375,2004,151,60
+Warsaw,imgw,352200375,2005,151,111
+Warsaw,imgw,352200375,2006,151,21
+Warsaw,imgw,352200375,2007,152,16
+Warsaw,imgw,352200375,2008,151,49
+Warsaw,imgw,352200375,2009,151,80
+Warsaw,imgw,352200375,2010,151,77
+Warsaw,imgw,352200375,2011,152,42
+Warsaw,imgw,352200375,2012,151,87
+Warsaw,imgw,352200375,2013,151,26
+Warsaw,imgw,352200375,2014,151,27
+Warsaw,imgw,352200375,2015,152,26
+Warsaw,imgw,352200375,2016,151,59
+Warsaw,imgw,352200375,2017,151,47
+Warsaw,imgw,352200375,2018,151,32
+Warsaw,imgw,352200375,2019,152,0
+Warsaw,imgw,352200375,2020,151,36
+Warsaw,imgw,352200375,2021,151,33
+Warsaw,imgw,352200375,2022,151,31
+Warsaw,imgw,352200375,2023,152,31
+Warsaw,imgw,352200375,2024,151,19
+Warsaw,imgw,352200375,2025,61,3
+Yekaterinburg,ecad,405,1890,115,113
+Yekaterinburg,ecad,405,1891,117,117
+Yekaterinburg,ecad,405,1892,118,108
+Yekaterinburg,ecad,405,1893,118,102
+Yekaterinburg,ecad,405,1894,118,116
+Yekaterinburg,ecad,405,1895,119,116
+Yekaterinburg,ecad,405,1896,111,94
+Yekaterinburg,ecad,405,1897,118,36
+Yekaterinburg,ecad,405,1898,118,92
+Yekaterinburg,ecad,405,1899,120,113
+Yekaterinburg,ecad,405,1900,151,135
+Yekaterinburg,ecad,405,1901,151,145
+Yekaterinburg,ecad,405,1902,151,140
+Yekaterinburg,ecad,405,1903,152,151
+Yekaterinburg,ecad,405,1904,151,147
+Yekaterinburg,ecad,405,1905,151,146
+Yekaterinburg,ecad,405,1906,151,144
+Yekaterinburg,ecad,405,1907,152,152
+Yekaterinburg,ecad,405,1908,151,151
+Yekaterinburg,ecad,405,1909,151,138
+Yekaterinburg,ecad,405,1910,151,140
+Yekaterinburg,ecad,405,1911,152,142
+Yekaterinburg,ecad,405,1912,151,151
+Yekaterinburg,ecad,405,1913,151,151
+Yekaterinburg,ecad,405,1914,151,150
+Yekaterinburg,ecad,405,1915,152,149
+Yekaterinburg,ecad,405,1916,151,137
+Yekaterinburg,ecad,405,1917,151,129
+Yekaterinburg,ecad,405,1918,151,145
+Yekaterinburg,ecad,405,1919,152,152
+Yekaterinburg,ecad,405,1920,151,151
+Yekaterinburg,ecad,405,1921,151,140
+Yekaterinburg,ecad,405,1922,151,151
+Yekaterinburg,ecad,405,1923,152,132
+Yekaterinburg,ecad,405,1924,151,143
+Yekaterinburg,ecad,405,1925,151,147
+Yekaterinburg,ecad,405,1926,151,149
+Yekaterinburg,ecad,405,1927,152,147
+Yekaterinburg,ecad,405,1928,151,143
+Yekaterinburg,ecad,405,1929,151,133
+Yekaterinburg,ecad,405,1930,110,89
+Yekaterinburg,ecad,405,1931,45,45
+Yekaterinburg,ecad,405,1932,151,142
+Yekaterinburg,ecad,405,1933,151,137
+Yekaterinburg,ecad,405,1934,151,128
+Yekaterinburg,ecad,405,1935,151,123
+Yekaterinburg,ecad,405,1936,150,132
+Yekaterinburg,ecad,405,1937,61,22
+Yekaterinburg,ecad,405,1938,46,46
+Yekaterinburg,ecad,405,1939,152,142
+Yekaterinburg,ecad,405,1940,151,146
+Yekaterinburg,ecad,405,1941,151,143
+Yekaterinburg,ecad,405,1942,151,130
+Yekaterinburg,ecad,405,1943,152,152
+Yekaterinburg,ecad,405,1944,151,138
+Yekaterinburg,ecad,405,1945,151,142
+Yekaterinburg,ecad,405,1946,151,137
+Yekaterinburg,ecad,405,1947,152,144
+Yekaterinburg,ecad,405,1948,151,138
+Yekaterinburg,ecad,405,1949,151,145
+Yekaterinburg,ecad,405,1950,151,149
+Yekaterinburg,ecad,405,1951,152,152
+Yekaterinburg,ecad,405,1952,151,151
+Yekaterinburg,ecad,405,1953,151,151
+Yekaterinburg,ecad,405,1954,151,136
+Yekaterinburg,ecad,405,1955,152,146
+Yekaterinburg,ecad,405,1956,151,151
+Yekaterinburg,ecad,405,1957,151,138
+Yekaterinburg,ecad,405,1958,151,149
+Yekaterinburg,ecad,405,1959,152,145
+Yekaterinburg,ecad,405,1960,151,148
+Yekaterinburg,ecad,405,1961,151,143
+Yekaterinburg,ecad,405,1962,151,146
+Yekaterinburg,ecad,405,1963,152,147
+Yekaterinburg,ecad,405,1964,151,150
+Yekaterinburg,ecad,405,1965,150,143
+Yekaterinburg,ecad,405,1966,151,151
+Yekaterinburg,ecad,405,1967,149,128
+Yekaterinburg,ecad,405,1968,151,151
+Yekaterinburg,ecad,405,1969,151,151
+Yekaterinburg,ecad,405,1970,151,151
+Yekaterinburg,ecad,405,1971,146,136
+Yekaterinburg,ecad,405,1972,151,151
+Yekaterinburg,ecad,405,1973,151,151
+Yekaterinburg,ecad,405,1974,148,147
+Yekaterinburg,ecad,405,1975,152,152
+Yekaterinburg,ecad,405,1976,151,151
+Yekaterinburg,ecad,405,1977,121,115
+Yekaterinburg,ecad,405,1978,151,151
+Yekaterinburg,ecad,405,1979,152,152
+Yekaterinburg,ecad,405,1980,151,146
+Yekaterinburg,ecad,405,1981,151,140
+Yekaterinburg,ecad,405,1982,151,147
+Yekaterinburg,ecad,405,1983,152,134
+Yekaterinburg,ecad,405,1984,151,146
+Yekaterinburg,ecad,405,1985,151,151
+Yekaterinburg,ecad,405,1986,146,146
+Yekaterinburg,ecad,405,1987,152,138
+Yekaterinburg,ecad,405,1988,151,146
+Yekaterinburg,ecad,405,1989,151,151
+Yekaterinburg,ecad,405,1990,151,150
+Yekaterinburg,ecad,405,1991,152,142
+Yekaterinburg,ecad,405,1992,151,150
+Yekaterinburg,ecad,405,1993,151,151
+Yekaterinburg,ecad,405,1994,149,142
+Yekaterinburg,ecad,405,1995,146,142
+Yekaterinburg,ecad,405,1996,151,141
+Yekaterinburg,ecad,405,1997,151,146
+Yekaterinburg,ecad,405,1998,149,149
+Yekaterinburg,ecad,405,1999,148,147
+Yekaterinburg,ecad,405,2000,140,136
+Yekaterinburg,ecad,405,2001,151,151
+Yekaterinburg,ecad,405,2002,151,149
+Yekaterinburg,ecad,405,2003,152,147
+Yekaterinburg,ecad,405,2004,151,141
+Yekaterinburg,ecad,405,2005,151,129
+Yekaterinburg,ecad,405,2006,151,143
+Yekaterinburg,ecad,405,2007,152,147
+Yekaterinburg,ecad,405,2008,61,41
+Yekaterinburg,hsdsd,28440,1890,148,146
+Yekaterinburg,hsdsd,28440,1891,150,150
+Yekaterinburg,hsdsd,28440,1892,151,141
+Yekaterinburg,hsdsd,28440,1893,151,135
+Yekaterinburg,hsdsd,28440,1894,151,149
+Yekaterinburg,hsdsd,28440,1895,152,149
+Yekaterinburg,hsdsd,28440,1896,143,110
+Yekaterinburg,hsdsd,28440,1897,151,68
+Yekaterinburg,hsdsd,28440,1898,151,104
+Yekaterinburg,hsdsd,28440,1899,151,144
+Yekaterinburg,hsdsd,28440,1900,151,135
+Yekaterinburg,hsdsd,28440,1901,151,145
+Yekaterinburg,hsdsd,28440,1902,151,140
+Yekaterinburg,hsdsd,28440,1903,152,151
+Yekaterinburg,hsdsd,28440,1904,151,147
+Yekaterinburg,hsdsd,28440,1905,151,146
+Yekaterinburg,hsdsd,28440,1906,151,144
+Yekaterinburg,hsdsd,28440,1907,152,152
+Yekaterinburg,hsdsd,28440,1908,151,151
+Yekaterinburg,hsdsd,28440,1909,151,138
+Yekaterinburg,hsdsd,28440,1910,151,140
+Yekaterinburg,hsdsd,28440,1911,152,142
+Yekaterinburg,hsdsd,28440,1912,151,151
+Yekaterinburg,hsdsd,28440,1913,151,151
+Yekaterinburg,hsdsd,28440,1914,151,150
+Yekaterinburg,hsdsd,28440,1915,152,149
+Yekaterinburg,hsdsd,28440,1916,151,137
+Yekaterinburg,hsdsd,28440,1917,151,129
+Yekaterinburg,hsdsd,28440,1918,151,145
+Yekaterinburg,hsdsd,28440,1919,152,152
+Yekaterinburg,hsdsd,28440,1920,151,151
+Yekaterinburg,hsdsd,28440,1921,151,140
+Yekaterinburg,hsdsd,28440,1922,151,151
+Yekaterinburg,hsdsd,28440,1923,152,132
+Yekaterinburg,hsdsd,28440,1924,151,143
+Yekaterinburg,hsdsd,28440,1925,151,147
+Yekaterinburg,hsdsd,28440,1926,151,149
+Yekaterinburg,hsdsd,28440,1927,152,147
+Yekaterinburg,hsdsd,28440,1928,151,143
+Yekaterinburg,hsdsd,28440,1929,151,133
+Yekaterinburg,hsdsd,28440,1930,110,89
+Yekaterinburg,hsdsd,28440,1931,45,45
+Yekaterinburg,hsdsd,28440,1932,151,142
+Yekaterinburg,hsdsd,28440,1933,151,137
+Yekaterinburg,hsdsd,28440,1934,151,128
+Yekaterinburg,hsdsd,28440,1935,151,123
+Yekaterinburg,hsdsd,28440,1936,150,132
+Yekaterinburg,hsdsd,28440,1937,61,22
+Yekaterinburg,hsdsd,28440,1938,46,46
+Yekaterinburg,hsdsd,28440,1939,152,142
+Yekaterinburg,hsdsd,28440,1940,151,146
+Yekaterinburg,hsdsd,28440,1941,151,143
+Yekaterinburg,hsdsd,28440,1942,151,130
+Yekaterinburg,hsdsd,28440,1943,152,152
+Yekaterinburg,hsdsd,28440,1944,151,138
+Yekaterinburg,hsdsd,28440,1945,151,142
+Yekaterinburg,hsdsd,28440,1946,151,137
+Yekaterinburg,hsdsd,28440,1947,152,144
+Yekaterinburg,hsdsd,28440,1948,151,138
+Yekaterinburg,hsdsd,28440,1949,151,145
+Yekaterinburg,hsdsd,28440,1950,151,149
+Yekaterinburg,hsdsd,28440,1951,152,152
+Yekaterinburg,hsdsd,28440,1952,151,151
+Yekaterinburg,hsdsd,28440,1953,151,151
+Yekaterinburg,hsdsd,28440,1954,151,136
+Yekaterinburg,hsdsd,28440,1955,152,146
+Yekaterinburg,hsdsd,28440,1956,151,151
+Yekaterinburg,hsdsd,28440,1957,151,138
+Yekaterinburg,hsdsd,28440,1958,151,149
+Yekaterinburg,hsdsd,28440,1959,152,145
+Yekaterinburg,hsdsd,28440,1960,151,148
+Yekaterinburg,hsdsd,28440,1961,151,143
+Yekaterinburg,hsdsd,28440,1962,151,146
+Yekaterinburg,hsdsd,28440,1963,152,147
+Yekaterinburg,hsdsd,28440,1964,151,150
+Yekaterinburg,hsdsd,28440,1965,150,143
+Yekaterinburg,hsdsd,28440,1966,151,151
+Yekaterinburg,hsdsd,28440,1967,128,128
+Yekaterinburg,hsdsd,28440,1968,151,151
+Yekaterinburg,hsdsd,28440,1969,151,151
+Yekaterinburg,hsdsd,28440,1970,151,151
+Yekaterinburg,hsdsd,28440,1971,136,136
+Yekaterinburg,hsdsd,28440,1972,151,151
+Yekaterinburg,hsdsd,28440,1973,151,151
+Yekaterinburg,hsdsd,28440,1974,147,147
+Yekaterinburg,hsdsd,28440,1975,152,152
+Yekaterinburg,hsdsd,28440,1976,151,151
+Yekaterinburg,hsdsd,28440,1977,120,115
+Yekaterinburg,hsdsd,28440,1978,151,151
+Yekaterinburg,hsdsd,28440,1979,152,152
+Yekaterinburg,hsdsd,28440,1980,147,146
+Yekaterinburg,hsdsd,28440,1981,141,140
+Yekaterinburg,hsdsd,28440,1982,151,147
+Yekaterinburg,hsdsd,28440,1983,149,133
+Yekaterinburg,hsdsd,28440,1984,151,146
+Yekaterinburg,hsdsd,28440,1985,151,151
+Yekaterinburg,hsdsd,28440,1986,146,146
+Yekaterinburg,hsdsd,28440,1987,152,138
+Yekaterinburg,hsdsd,28440,1988,151,146
+Yekaterinburg,hsdsd,28440,1989,151,151
+Yekaterinburg,hsdsd,28440,1990,151,150
+Yekaterinburg,hsdsd,28440,1991,152,142
+Yekaterinburg,hsdsd,28440,1992,151,150
+Yekaterinburg,hsdsd,28440,1993,151,151
+Yekaterinburg,hsdsd,28440,1994,149,142
+Yekaterinburg,hsdsd,28440,1995,55,51
+Yekaterinburg,rihmi,28440,1949,90,89
+Yekaterinburg,rihmi,28440,1950,150,148
+Yekaterinburg,rihmi,28440,1951,152,152
+Yekaterinburg,rihmi,28440,1952,151,151
+Yekaterinburg,rihmi,28440,1953,150,150
+Yekaterinburg,rihmi,28440,1954,150,138
+Yekaterinburg,rihmi,28440,1955,152,146
+Yekaterinburg,rihmi,28440,1956,151,151
+Yekaterinburg,rihmi,28440,1957,151,139
+Yekaterinburg,rihmi,28440,1958,151,149
+Yekaterinburg,rihmi,28440,1959,152,145
+Yekaterinburg,rihmi,28440,1960,151,148
+Yekaterinburg,rihmi,28440,1961,151,143
+Yekaterinburg,rihmi,28440,1962,151,146
+Yekaterinburg,rihmi,28440,1963,152,147
+Yekaterinburg,rihmi,28440,1964,151,150
+Yekaterinburg,rihmi,28440,1965,150,143
+Yekaterinburg,rihmi,28440,1966,151,151
+Yekaterinburg,rihmi,28440,1967,149,128
+Yekaterinburg,rihmi,28440,1968,151,151
+Yekaterinburg,rihmi,28440,1969,150,150
+Yekaterinburg,rihmi,28440,1970,151,151
+Yekaterinburg,rihmi,28440,1971,146,136
+Yekaterinburg,rihmi,28440,1972,151,151
+Yekaterinburg,rihmi,28440,1973,151,151
+Yekaterinburg,rihmi,28440,1974,149,148
+Yekaterinburg,rihmi,28440,1975,152,152
+Yekaterinburg,rihmi,28440,1976,150,150
+Yekaterinburg,rihmi,28440,1977,121,115
+Yekaterinburg,rihmi,28440,1978,151,151
+Yekaterinburg,rihmi,28440,1979,152,152
+Yekaterinburg,rihmi,28440,1980,151,146
+Yekaterinburg,rihmi,28440,1981,151,140
+Yekaterinburg,rihmi,28440,1982,149,145
+Yekaterinburg,rihmi,28440,1983,152,133
+Yekaterinburg,rihmi,28440,1984,151,146
+Yekaterinburg,rihmi,28440,1985,151,151
+Yekaterinburg,rihmi,28440,1986,151,146
+Yekaterinburg,rihmi,28440,1987,152,138
+Yekaterinburg,rihmi,28440,1988,151,146
+Yekaterinburg,rihmi,28440,1989,150,150
+Yekaterinburg,rihmi,28440,1990,151,150
+Yekaterinburg,rihmi,28440,1991,152,142
+Yekaterinburg,rihmi,28440,1992,151,150
+Yekaterinburg,rihmi,28440,1993,151,151
+Yekaterinburg,rihmi,28440,1994,150,141
+Yekaterinburg,rihmi,28440,1995,152,142
+Yekaterinburg,rihmi,28440,1996,151,141
+Yekaterinburg,rihmi,28440,1997,151,146
+Yekaterinburg,rihmi,28440,1998,151,149
+Yekaterinburg,rihmi,28440,1999,152,147
+Yekaterinburg,rihmi,28440,2000,151,136
+Yekaterinburg,rihmi,28440,2001,151,151
+Yekaterinburg,rihmi,28440,2002,151,149
+Yekaterinburg,rihmi,28440,2003,152,147
+Yekaterinburg,rihmi,28440,2004,151,141
+Yekaterinburg,rihmi,28440,2005,151,129
+Yekaterinburg,rihmi,28440,2006,149,141
+Yekaterinburg,rihmi,28440,2007,149,144
+Yekaterinburg,rihmi,28440,2008,148,128
+Yekaterinburg,rihmi,28440,2009,149,149
+Yekaterinburg,rihmi,28440,2010,151,131
+Yekaterinburg,rihmi,28440,2011,152,150
+Yekaterinburg,rihmi,28440,2012,149,145
+Yekaterinburg,rihmi,28440,2013,150,133
+Yekaterinburg,rihmi,28440,2014,151,151
+Yekaterinburg,rihmi,28440,2015,152,152
+Yekaterinburg,rihmi,28440,2016,151,151
+Yekaterinburg,rihmi,28440,2017,151,138
+Yekaterinburg,rihmi,28440,2018,151,141
+Yekaterinburg,rihmi,28440,2019,149,142
+Yekaterinburg,rihmi,28440,2020,151,141
+Yekaterinburg,rihmi,28440,2021,151,149
+Yekaterinburg,rihmi,28440,2022,147,138
+Yekaterinburg,rihmi,28440,2023,152,148
+Yekaterinburg,rihmi,28440,2024,150,145
+Yekaterinburg,rihmi,28440,2025,61,41

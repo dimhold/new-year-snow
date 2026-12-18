@@ -1,0 +1,13 @@
+night_label,series,nights,compared,agree,share,white_vs_0,green_vs_1,patchy,patchy_series_white,conflict,too_few_or_unclear
+label,station_white,calibration,35,27,0.77,0,8,0,0,17,20
+label,station_white,open,0,0,,0,0,0,0,0,0
+label,era5land_white,calibration,35,21,0.60,0,14,0,0,17,20
+label,era5land_white,open,16,11,0.69,0,5,0,0,1,7
+label,ims_white,calibration,35,23,0.66,1,11,0,0,17,20
+label,ims_white,open,16,14,0.88,0,2,0,0,1,7
+majority,station_white,calibration,50,34,0.68,1,15,0,0,2,20
+majority,station_white,open,0,0,,0,0,0,0,0,0
+majority,era5land_white,calibration,50,26,0.52,1,23,0,0,2,20
+majority,era5land_white,open,17,11,0.65,0,6,0,0,0,7
+majority,ims_white,calibration,50,30,0.60,2,18,0,0,2,20
+majority,ims_white,open,17,15,0.88,0,2,0,0,0,7

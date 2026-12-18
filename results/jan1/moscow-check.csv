@@ -1,0 +1,9 @@
+date,source,station,depth_cm,published
+2008-01-01,ecad,87:17028,2,2 cm
+2008-01-01,ghcn,RSM00027612,2.0,2 cm
+2008-01-01,rihmi,27612,2,2 cm
+2014-01-01,ghcn,RSM00027612,3.0,3 cm
+2014-01-01,rihmi,27612,3,3 cm
+2016-01-01,ghcn,RSM00027612,3.0,3 cm
+2016-01-01,rihmi,27612,3,3 cm
+2018-01-01,rihmi,27612,0,0 cm

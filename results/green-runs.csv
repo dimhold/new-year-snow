@@ -1,0 +1,23 @@
+city,longest_green_run,from,to,known_years,green_share,p_run_this_long_by_chance
+Almaty,1,1965,1965,51,0.059,0.955
+Astana,0,,,50,0.0,
+Brest,7,2018,2024,75,0.48,0.196
+Gomel,0,,,0,0,
+Grodno,0,,,0,0,
+Kaliningrad,8,1987,1994,75,0.533,0.195
+Kazan,0,,,75,0.0,
+Kyiv,1,1951,1951,39,0.205,1.0
+Minsk,2,2006,2007,49,0.143,0.586
+Mogilev,0,,,0,0,
+Moscow,1,1951,1951,74,0.027,0.868
+Nizhny Novgorod,0,,,75,0.0,
+Riga,3,1955,1957,66,0.409,0.954
+Rostov-on-Don,4,1997,2000,59,0.61,0.987
+Saint Petersburg,2,2006,2007,76,0.184,0.894
+Tallinn,6,2015,2020,76,0.355,0.089
+Vienna,7,1986,1992,63,0.683,0.791
+Vilnius,5,2016,2020,53,0.321,0.109
+Vitebsk,0,,,0,0,
+Voronezh,1,1954,1954,76,0.171,1.0
+Warsaw,7,2018,2024,75,0.56,0.432
+Yekaterinburg,0,,,76,0.0,

@@ -1,0 +1,62 @@
+check,wmo,city,year,national_cm,synop_state,group
+group4,26702,Kaliningrad,2000,13.0,white,47018
+group4,26702,Kaliningrad,2001,29.0,white,47029
+group4,26702,Kaliningrad,2002,9.0,white,47010
+group4,26702,Kaliningrad,2008,0.0,green,41997
+group4,34123,Voronezh,2002,10.0,white,43010
+group4,34123,Voronezh,2003,3.0,white,47003
+group4,34123,Voronezh,2004,7.0,white,43007
+group4,34123,Voronezh,2005,30.0,white,47030
+group4,34123,Voronezh,2007,14.0,white,47014
+group4,34123,Voronezh,2008,5.0,white,47005
+group4,34123,Voronezh,2009,12.0,white,47012
+group4,34123,Voronezh,2010,4.0,white,42004
+group4,34123,Voronezh,2013,1.0,white,42001
+group4,34123,Voronezh,2014,29.0,white,47029
+group4,34123,Voronezh,2015,0.0,green,47997
+group4,34123,Voronezh,2016,27.0,white,43027
+group4,34123,Voronezh,2018,42.0,white,47042
+group4,34123,Voronezh,2020,14.0,white,43014
+group4,34123,Voronezh,2021,17.0,white,47017
+group4,34123,Voronezh,2022,14.0,white,43014
+group4,34123,Voronezh,2023,11.0,white,43011
+group4,34123,Voronezh,2024,0.0,green,47997
+group4,34123,Voronezh,2025,18.0,white,47018
+group4,34730,Rostov-on-Don,2003,4.0,white,41004
+group4,34730,Rostov-on-Don,2004,0.0,green,43997
+group4,35188,Astana,2001,10.0,white,47010
+group4,35188,Astana,2002,27.0,white,47027
+group4,35188,Astana,2003,10.0,white,47010
+group4,35188,Astana,2004,13.0,white,47013
+group4,35188,Astana,2005,15.0,white,47015
+group4,36870,Almaty,2001,10.0,white,43010
+group4,36870,Almaty,2002,28.0,white,47028
+group4,36870,Almaty,2003,5.0,white,42005
+group4,36870,Almaty,2004,12.0,white,47012
+group4,36870,Almaty,2005,13.0,white,47013
+cis_silent,26063,Saint Petersburg,2011,0.0,unknown,
+cis_silent,26063,Saint Petersburg,2013,0.0,unknown,
+cis_silent,26063,Saint Petersburg,2016,0.0,unknown,
+cis_silent,26063,Saint Petersburg,2019,0.0,unknown,
+cis_silent,26063,Saint Petersburg,2024,0.0,unknown,
+cis_silent,33008,Brest,2003,0.0,unknown,
+cis_silent,33008,Brest,2004,0.0,unknown,
+cis_silent,33008,Brest,2006,0.0,unknown,
+cis_silent,33008,Brest,2007,0.0,unknown,
+cis_silent,33008,Brest,2011,0.0,unknown,
+cis_silent,33008,Brest,2013,0.0,unknown,
+cis_silent,33008,Brest,2015,0.0,unknown,
+cis_silent,33008,Brest,2016,0.0,unknown,
+cis_silent,33008,Brest,2018,0.0,unknown,
+cis_silent,33008,Brest,2019,0.0,unknown,
+cis_silent,33008,Brest,2020,0.0,unknown,
+cis_silent,33008,Brest,2021,0.0,unknown,
+cis_silent,33008,Brest,2022,0.0,unknown,
+cis_silent,33008,Brest,2023,0.0,unknown,
+cis_silent,33008,Brest,2024,0.0,unknown,
+cis_silent,34123,Voronezh,2000,0.0,unknown,
+cis_silent,34123,Voronezh,2001,42.0,unknown,
+cis_silent,34123,Voronezh,2006,0.0,unknown,
+cis_silent,34123,Voronezh,2011,1.0,unknown,
+cis_silent,34123,Voronezh,2017,0.0,unknown,
+cis_silent,34123,Voronezh,2019,0.0,unknown,

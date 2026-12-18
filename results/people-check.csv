@@ -1,0 +1,39 @@
+statement,source,place,test,ours,verdict,note
+"only one New Year without snow in 90 years, 2017",S03 Central UGMS (mentoday.ru 2026),Moscow,"green years on 31 Dec, all known years","green: [1951, 2017]; 74 known years 1950-2025",partly,1951 is green in our series (see note in text)
+1 Jan 2008: 2 cm,Vilfand via Izvestia 2020; lenta.ru 2025 (S02),Moscow,1 January depth by source,ecad 2; ghcn 2; rihmi 2,match,
+1 Jan 2014: 3 cm,Vilfand via Izvestia 2020; lenta.ru 2025 (S02),Moscow,1 January depth by source,ghcn 3; rihmi 3,match,
+1 Jan 2016: 3 cm,Vilfand via Izvestia 2020; lenta.ru 2025 (S02),Moscow,1 January depth by source,ghcn 3; rihmi 3,match,
+1 Jan 2018: 0 cm,Vilfand via Izvestia 2020; lenta.ru 2025 (S02),Moscow,1 January depth by source,rihmi 0,match,
+1 Jan 2020: 1 cm,Vilfand via Izvestia 2020; lenta.ru 2025 (S02),Moscow,1 January depth by source,ghcn 1; rihmi 1,match,
+centre: a New Year without snow once in 4-5 years (white 75-80%),"neg.by 2025, 'experts'",Minsk (centre),"station 31 Dec, all known years","42 of 49 white (0.86), 1950-2007",,
+centre: a New Year without snow once in 4-5 years (white 75-80%),"neg.by 2025, 'experts'",Minsk (centre),"station 31 Dec, last 30 known years","24 of 30 white (0.8), 1969-2007",,
+south: every second New Year without snow (white 50%),"neg.by 2025, 'experts'",Brest (south-west),"station 31 Dec, all known years","39 of 75 white (0.52), 1951-2025",,
+south: every second New Year without snow (white 50%),"neg.by 2025, 'experts'",Brest (south-west),"station 31 Dec, last 30 known years","13 of 30 white (0.43), 1996-2025",,
+south: white 50%,"neg.by 2025, 'experts'",Gomel,"era5land_white 31 Dec, 1991-2025","31 of 35 white (0.89), 1991-2025",,ERA5-Land overestimates white (C11)
+south: white 50%,"neg.by 2025, 'experts'",Gomel,"ims_white 31 Dec, 1998-2025","20 of 28 white (0.71), 1998-2025",,"satellite, 00 UTC"
+north: once in 8 years green (white 87.5%),"neg.by 2025, 'experts'",Vitebsk,"era5land_white 31 Dec, 1991-2025","32 of 35 white (0.91), 1991-2025",,ERA5-Land overestimates white (C11)
+north: once in 8 years green (white 87.5%),"neg.by 2025, 'experts'",Vitebsk,"ims_white 31 Dec, 1998-2025","23 of 28 white (0.82), 1998-2025",,"satellite, 00 UTC"
+centre: white 75-80%,"neg.by 2025, 'experts'",Minsk,"era5land_white 31 Dec, 1991-2025","29 of 35 white (0.83), 1991-2025",,ERA5-Land overestimates white (C11)
+centre: white 75-80%,"neg.by 2025, 'experts'",Minsk,"ims_white 31 Dec, 1998-2025","20 of 28 white (0.71), 1998-2025",,"satellite, 00 UTC"
+south: white 50%,"neg.by 2025, 'experts'",Brest,"era5land_white 31 Dec, 1991-2025","24 of 35 white (0.69), 1991-2025",,ERA5-Land overestimates white (C11)
+south: white 50%,"neg.by 2025, 'experts'",Brest,"ims_white 31 Dec, 1998-2025","13 of 28 white (0.46), 1998-2025",,"satellite, 00 UTC"
+"Minsk, New Year 2024: celebrated without snow cover",charter97 2026 (Belhydromet archive),Minsk,31 Dec 2023: station / ERA5-Land / IMS,station none; ERA5-Land 0; IMS 0,match,
+"snow cover on 31 Dec in 2005, 2007, 2010, 2011, 2014, 2017, 2021 only (2004-2023)",weather channel 'Погода и метеоявления' via newkaliningrad.ru 2024,Kaliningrad,station_white 31 Dec 2004-2023,"agree 16 of 20; differ: [2007, 2009, 2011, 2021]",,channel's station not named; 'cover' threshold not given
+"snow cover on 31 Dec in 2005, 2007, 2010, 2011, 2014, 2017, 2021 only (2004-2023)",weather channel 'Погода и метеоявления' via newkaliningrad.ru 2024,Kaliningrad,era5land_white 31 Dec 2004-2023,"agree 14 of 20; differ: [2004, 2007, 2008, 2009, 2011, 2012]",,channel's station not named; 'cover' threshold not given
+"snow cover on 31 Dec in 2005, 2007, 2010, 2011, 2014, 2017, 2021 only (2004-2023)",weather channel 'Погода и метеоявления' via newkaliningrad.ru 2024,Kaliningrad,ims_white 31 Dec 2004-2023,"agree 12 of 20; differ: [2007, 2008, 2009, 2011, 2012, 2017, 2018, 2020]",,channel's station not named; 'cover' threshold not given
+Vilnius: winter holidays snowless in 11 of the past 20 years,LRT 2025,Vilnius,station_white 31 Dec 2005-2024,green 8 of 9 known,,'winter holidays' not defined
+Vilnius: winter holidays snowless in 11 of the past 20 years,LRT 2025,Vilnius,era5land_white 31 Dec 2005-2024,green 7 of 20 known,,'winter holidays' not defined
+Vilnius: winter holidays snowless in 11 of the past 20 years,LRT 2025,Vilnius,ims_white 31 Dec 2005-2024,green 9 of 20 known,,'winter holidays' not defined
+no snow anywhere in Latvia at Christmas 1951,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[0, 0, 0]",match,
+no snow anywhere in Latvia at Christmas 1960,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[0, 0, 0]",match,
+no snow anywhere in Latvia at Christmas 1974,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[0, 0, 0]",match,
+no snow anywhere in Latvia at Christmas 2006,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[0, 0, 0]",match,
+no snow anywhere in Latvia at Christmas 2013,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[None, None, None]",no value,
+no snow anywhere in Latvia at Christmas 2015,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[None, None, None]",no value,
+no snow anywhere in Latvia at Christmas 2016,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[None, None, None]",no value,
+no snow anywhere in Latvia at Christmas 2019,LCEGM via bb.lv 2025,Riga,ECA&D 24/25/26 Dec depth,"[0, 0, 0]",match,
+white Christmas in 77% of years 1961-1990 (country average),LCEGM via bb.lv 2025,Riga,ECA&D: >=1 cm on any of 24-26 Dec,"24 of 30 white (0.8), 1961-1990",,country average vs one coastal city
+white Christmas in 63% of years 1991-2020 (country average),LCEGM via bb.lv 2025,Riga,ECA&D: >=1 cm on any of 24-26 Dec,"16 of 20 white (0.8), 1991-2020",,country average vs one coastal city
+Tallinn: snow on Christmas Eve in about half of the last 50 years,Estonian Weather Service via Postimees 2016,Tallinn,"ECA&D 24 Dec, 1966-2015","35 of 50 white (0.7), 1966-2015",,
+"white Christmas in 2001, 2002, 2010, 2021 only (Gdansk, Krakow, Poznan, Lublin, Lodz)",IMGW via OKO.press 2025,Warsaw (not in their list),"ECA&D 24 Dec 2000-2021, white years","white: [2001, 2002, 2003, 2005, 2010, 2012, 2021]",,different cities
+"white Christmas about once a decade, 1971-2021",IMGW via OKO.press 2025,Warsaw (not in their list),ECA&D 24 Dec 1971-2021,"10 of 51 white (0.2), 1971-2021",,different cities

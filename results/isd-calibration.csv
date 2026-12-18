@@ -1,0 +1,8 @@
+what,group,n,agree_or_white,list
+depth,city years with station value and ISD white/green,365,356,Nizhny Novgorod 2023 isd green 0 / station 30.0; Rostov-on-Don 1977 isd white 44 / station 0.0; Rostov-on-Don 1985 isd white 1 / station 0.0; Saint Petersburg 1994 isd white 1 / station 0.0; Tallinn 2018 isd white 1 / station 0.0; Vilnius 2018 isd white 2 / station 0.0; Vilnius 2022 isd white 3 / station 0.0; Voronezh 2015 isd white 1 / station 0.0; Voronezh 2024 isd white 1 / station 0.0
+depth,"same, 1973-1999",187,184,
+depth,"same, 2000-2025",178,172,
+depth,"ISD patchy, station white",5,0,
+snowfall,snowfall=1: station white,439,367,
+snowfall,snowfall=0: station white,272,120,
+snowfall,snowfall with 0 cm in the morning,72,,Brest 1982; Brest 2003; Brest 2007; Brest 2011; Brest 2019; Kaliningrad 1977; Kaliningrad 2007; Kyiv 1974; Kyiv 1988; Minsk 1975; Minsk 2004; Minsk 2006; Minsk 2007; Moscow 2017; Riga 1979; Riga 1985; Riga 2003; Riga 2006; Riga 2007; Riga 2008; Riga 2019; Riga 2020; Riga 2023; Riga 2024; Rostov-on-Don 1978; Rostov-on-Don 1985; Rostov-on-Don 2002; Rostov-on-Don 2004; Saint Petersburg 1979; Saint Petersburg 1982; Saint Petersburg 2006; Saint Petersburg 2007; Saint Petersburg 2011; Saint Petersburg 2019; Saint Petersburg 2024; Tallinn 1982; Tallinn 1989; Tallinn 1992; Tallinn 2003; Tallinn 2006; Tallinn 2007; Tallinn 2015; Tallinn 2017; Tallinn 2018; Tallinn 2019; Tallinn 2020; Tallinn 2024; Vienna 1974; Vienna 1976; Vienna 1989; Vienna 1991; Vienna 1992; Vienna 2001; Vienna 2003; Vienna 2007; Vienna 2010; Vienna 2024; Vilnius 1973; Vilnius 1975; Vilnius 2017; Vilnius 2018; Vilnius 2019; Vilnius 2023; Voronezh 2015; Voronezh 2019; Voronezh 2024; Warsaw 1973; Warsaw 1974; Warsaw 2003; Warsaw 2004; Warsaw 2007; Warsaw 2019

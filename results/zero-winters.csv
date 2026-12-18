@@ -1,0 +1,10 @@
+city,year,source,station,valid_days_nov_mar,decision
+Rostov-on-Don,1992,ecad,403:17357,151,not used
+Rostov-on-Don,1993,ecad,403:17357,151,not used
+Rostov-on-Don,1994,ecad,403:17357,151,not used
+Rostov-on-Don,1995,ecad,403:17357,152,not used
+Rostov-on-Don,2006,ecad,403:17357,151,not used
+Rostov-on-Don,2007,ecad,403:17357,152,not used
+Rostov-on-Don,2008,ecad,403:17357,61,not used
+Vienna,2024,ecad,16:2164,151,used: IMS green
+Warsaw,2019,ecad,209:140611,152,used: IMS green

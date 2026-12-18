@@ -1,0 +1,133 @@
+series,threshold,city,white_1961_1990,known_1961_1990,white_1991_2020,known_1991_2020,share_1961_1990,share_1991_2020,difference,newcombe_low,newcombe_high,fisher_p,holm_p,note
+stations,1,Almaty,27,30,8,9,,,,,,,,not enough data
+stations,1,Astana,30,30,9,9,,,,,,,,not enough data
+stations,1,Brest,19,30,16,30,0.633,0.533,-0.1,-0.3268,0.1424,0.601,1.0,
+stations,1,Gomel,0,0,0,0,,,,,,,,not enough data
+stations,1,Grodno,0,0,0,0,,,,,,,,not enough data
+stations,1,Kaliningrad,17,29,10,30,0.586,0.333,-0.2529,-0.4652,0.0001,0.0692,0.6921,
+stations,1,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations,1,Kyiv,20,26,3,3,,,,,,,,not enough data
+stations,1,Minsk,24,28,8,11,,,,,,,,not enough data
+stations,1,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations,1,Moscow,29,29,29,30,1.0,0.967,-0.0333,-0.1667,0.0868,1.0,1.0,
+stations,1,Nizhny Novgorod,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations,1,Riga,19,30,12,19,,,,,,,,not enough data
+stations,1,Rostov-on-Don,9,25,7,21,,,,,,,,not enough data
+stations,1,Saint Petersburg,28,30,23,30,0.933,0.767,-0.1667,-0.3491,0.0199,0.1455,1.0,
+stations,1,Tallinn,21,30,21,30,0.7,0.7,0.0,-0.223,0.223,1.0,1.0,
+stations,1,Vienna,12,30,8,19,,,,,,,,not enough data
+stations,1,Vilnius,23,28,3,7,,,,,,,,not enough data
+stations,1,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations,1,Voronezh,26,30,26,30,0.867,0.867,0.0,-0.1821,0.1821,1.0,1.0,
+stations,1,Warsaw,16,30,11,30,0.533,0.367,-0.1667,-0.3878,0.0809,0.2993,1.0,
+stations,1,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations,10,Almaty,27,30,8,9,,,,,,,,not enough data
+stations,10,Astana,30,30,9,9,,,,,,,,not enough data
+stations,10,Brest,19,30,16,30,0.633,0.533,-0.1,-0.3268,0.1424,0.601,1.0,
+stations,10,Gomel,0,0,0,0,,,,,,,,not enough data
+stations,10,Grodno,0,0,0,0,,,,,,,,not enough data
+stations,10,Kaliningrad,17,29,10,30,0.586,0.333,-0.2529,-0.4652,0.0001,0.0692,0.6921,
+stations,10,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations,10,Kyiv,20,26,3,3,,,,,,,,not enough data
+stations,10,Minsk,24,28,8,11,,,,,,,,not enough data
+stations,10,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations,10,Moscow,29,29,29,30,1.0,0.967,-0.0333,-0.1667,0.0868,1.0,1.0,
+stations,10,Nizhny Novgorod,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations,10,Riga,19,30,12,19,,,,,,,,not enough data
+stations,10,Rostov-on-Don,9,25,7,21,,,,,,,,not enough data
+stations,10,Saint Petersburg,28,30,23,30,0.933,0.767,-0.1667,-0.3491,0.0199,0.1455,1.0,
+stations,10,Tallinn,21,30,21,30,0.7,0.7,0.0,-0.223,0.223,1.0,1.0,
+stations,10,Vienna,12,30,8,19,,,,,,,,not enough data
+stations,10,Vilnius,23,28,3,7,,,,,,,,not enough data
+stations,10,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations,10,Voronezh,26,30,26,30,0.867,0.867,0.0,-0.1821,0.1821,1.0,1.0,
+stations,10,Warsaw,16,30,11,30,0.533,0.367,-0.1667,-0.3878,0.0809,0.2993,1.0,
+stations,10,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations,30,Almaty,27,30,8,9,,,,,,,,not enough data
+stations,30,Astana,30,30,9,9,,,,,,,,not enough data
+stations,30,Brest,19,30,16,30,0.633,0.533,-0.1,-0.3268,0.1424,0.601,1.0,
+stations,30,Gomel,0,0,0,0,,,,,,,,not enough data
+stations,30,Grodno,0,0,0,0,,,,,,,,not enough data
+stations,30,Kaliningrad,17,29,10,30,0.586,0.333,-0.2529,-0.4652,0.0001,0.0692,0.6921,
+stations,30,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations,30,Kyiv,20,26,3,3,,,,,,,,not enough data
+stations,30,Minsk,24,28,8,11,,,,,,,,not enough data
+stations,30,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations,30,Moscow,29,29,29,30,1.0,0.967,-0.0333,-0.1667,0.0868,1.0,1.0,
+stations,30,Nizhny Novgorod,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations,30,Riga,19,30,12,19,,,,,,,,not enough data
+stations,30,Rostov-on-Don,9,25,7,21,,,,,,,,not enough data
+stations,30,Saint Petersburg,28,30,23,30,0.933,0.767,-0.1667,-0.3491,0.0199,0.1455,1.0,
+stations,30,Tallinn,21,30,21,30,0.7,0.7,0.0,-0.223,0.223,1.0,1.0,
+stations,30,Vienna,12,30,8,19,,,,,,,,not enough data
+stations,30,Vilnius,23,28,3,7,,,,,,,,not enough data
+stations,30,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations,30,Voronezh,26,30,26,30,0.867,0.867,0.0,-0.1821,0.1821,1.0,1.0,
+stations,30,Warsaw,16,30,11,30,0.533,0.367,-0.1667,-0.3878,0.0809,0.2993,1.0,
+stations,30,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations_without_zero_winter_rule,1,Almaty,27,30,8,9,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Astana,30,30,9,9,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Brest,19,30,16,30,0.633,0.533,-0.1,-0.3268,0.1424,0.601,1.0,
+stations_without_zero_winter_rule,1,Gomel,0,0,0,0,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Grodno,0,0,0,0,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Kaliningrad,17,29,10,30,0.586,0.333,-0.2529,-0.4652,0.0001,0.0692,0.7613,
+stations_without_zero_winter_rule,1,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations_without_zero_winter_rule,1,Kyiv,20,26,3,3,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Minsk,24,28,8,11,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Moscow,29,29,29,30,1.0,0.967,-0.0333,-0.1667,0.0868,1.0,1.0,
+stations_without_zero_winter_rule,1,Nizhny Novgorod,15,30,22,30,0.5,0.733,0.2333,-0.0116,0.443,0.1102,1.0,
+stations_without_zero_winter_rule,1,Riga,19,30,12,19,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Rostov-on-Don,9,25,7,27,0.36,0.259,-0.1007,-0.3336,0.1442,0.5509,1.0,
+stations_without_zero_winter_rule,1,Saint Petersburg,28,30,23,30,0.933,0.767,-0.1667,-0.3491,0.0199,0.1455,1.0,
+stations_without_zero_winter_rule,1,Tallinn,21,30,21,30,0.7,0.7,0.0,-0.223,0.223,1.0,1.0,
+stations_without_zero_winter_rule,1,Vienna,12,30,8,19,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Vilnius,23,28,3,7,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations_without_zero_winter_rule,1,Voronezh,26,30,26,30,0.867,0.867,0.0,-0.1821,0.1821,1.0,1.0,
+stations_without_zero_winter_rule,1,Warsaw,16,30,11,30,0.533,0.367,-0.1667,-0.3878,0.0809,0.2993,1.0,
+stations_without_zero_winter_rule,1,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations_2cm,1,Almaty,25,30,8,9,,,,,,,,not enough data
+stations_2cm,1,Astana,30,30,9,9,,,,,,,,not enough data
+stations_2cm,1,Brest,19,30,15,30,0.633,0.5,-0.1333,-0.3575,0.1119,0.4348,1.0,
+stations_2cm,1,Gomel,0,0,0,0,,,,,,,,not enough data
+stations_2cm,1,Grodno,0,0,0,0,,,,,,,,not enough data
+stations_2cm,1,Kaliningrad,16,29,10,30,0.552,0.333,-0.2184,-0.4348,0.0327,0.1188,1.0,
+stations_2cm,1,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations_2cm,1,Kyiv,19,26,2,3,,,,,,,,not enough data
+stations_2cm,1,Minsk,23,28,8,11,,,,,,,,not enough data
+stations_2cm,1,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations_2cm,1,Moscow,29,29,28,30,1.0,0.933,-0.0667,-0.2132,0.0598,0.4915,1.0,
+stations_2cm,1,Nizhny Novgorod,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations_2cm,1,Riga,18,30,11,19,,,,,,,,not enough data
+stations_2cm,1,Rostov-on-Don,7,25,7,21,,,,,,,,not enough data
+stations_2cm,1,Saint Petersburg,27,30,22,30,0.9,0.733,-0.1667,-0.3561,0.0333,0.1806,1.0,
+stations_2cm,1,Tallinn,19,30,18,30,0.633,0.6,-0.0333,-0.2639,0.2022,1.0,1.0,
+stations_2cm,1,Vienna,11,30,8,19,,,,,,,,not enough data
+stations_2cm,1,Vilnius,20,28,2,7,,,,,,,,not enough data
+stations_2cm,1,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations_2cm,1,Voronezh,25,30,23,30,0.833,0.767,-0.0667,-0.2658,0.138,0.748,1.0,
+stations_2cm,1,Warsaw,15,30,8,30,0.5,0.267,-0.2333,-0.443,0.0116,0.1102,1.0,
+stations_2cm,1,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations_without_letter,1,Almaty,27,30,8,9,,,,,,,,not enough data
+stations_without_letter,1,Astana,30,30,9,9,,,,,,,,not enough data
+stations_without_letter,1,Brest,19,30,16,30,0.633,0.533,-0.1,-0.3268,0.1424,0.601,1.0,
+stations_without_letter,1,Gomel,0,0,0,0,,,,,,,,not enough data
+stations_without_letter,1,Grodno,0,0,0,0,,,,,,,,not enough data
+stations_without_letter,1,Kaliningrad,17,24,8,12,,,,,,,,not enough data
+stations_without_letter,1,Kazan,29,29,30,30,1.0,1.0,0.0,-0.1135,0.117,1.0,1.0,
+stations_without_letter,1,Kyiv,20,25,3,3,,,,,,,,not enough data
+stations_without_letter,1,Minsk,24,27,8,11,,,,,,,,not enough data
+stations_without_letter,1,Mogilev,0,0,0,0,,,,,,,,not enough data
+stations_without_letter,1,Moscow,29,29,29,30,1.0,0.967,-0.0333,-0.1667,0.0868,1.0,1.0,
+stations_without_letter,1,Nizhny Novgorod,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,
+stations_without_letter,1,Riga,19,30,12,19,,,,,,,,not enough data
+stations_without_letter,1,Rostov-on-Don,9,25,4,10,,,,,,,,not enough data
+stations_without_letter,1,Saint Petersburg,28,30,23,30,0.933,0.767,-0.1667,-0.3491,0.0199,0.1455,1.0,
+stations_without_letter,1,Tallinn,21,30,21,30,0.7,0.7,0.0,-0.223,0.223,1.0,1.0,
+stations_without_letter,1,Vienna,12,30,8,19,,,,,,,,not enough data
+stations_without_letter,1,Vilnius,23,28,3,7,,,,,,,,not enough data
+stations_without_letter,1,Vitebsk,0,0,0,0,,,,,,,,not enough data
+stations_without_letter,1,Voronezh,26,30,26,30,0.867,0.867,0.0,-0.1821,0.1821,1.0,1.0,
+stations_without_letter,1,Warsaw,16,30,11,30,0.533,0.367,-0.1667,-0.3878,0.0809,0.2993,1.0,
+stations_without_letter,1,Yekaterinburg,30,30,30,30,1.0,1.0,0.0,-0.1135,0.1135,1.0,1.0,

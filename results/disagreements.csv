@@ -1,0 +1,65 @@
+city,year,source_a,station_a,depth_a,origin_a,source_b,station_b,depth_b,origin_b
+Kaliningrad,1977,ecad,77:17009,1.0,RIHMI,hsdsd,26702,0.0,RIHMI
+Kaliningrad,1977,ecad,77:17009,1.0,RIHMI,rihmi_letter,26702,0.0,RIHMI
+Kyiv,1988,ecad,252:17455,1.0,RIHMI,hsdsd,33345,0.0,RIHMI
+Kyiv,1988,hsdsd,33345,0.0,RIHMI,rihmi_letter,33345,1.0,RIHMI
+Nizhny Novgorod,1977,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,26.0,RIHMI
+Nizhny Novgorod,1978,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,27.0,RIHMI
+Nizhny Novgorod,1979,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,26.0,RIHMI
+Nizhny Novgorod,1980,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,27.0,RIHMI
+Nizhny Novgorod,1981,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,20.0,RIHMI
+Nizhny Novgorod,1982,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,7.0,RIHMI
+Nizhny Novgorod,1983,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,13.0,RIHMI
+Nizhny Novgorod,1984,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,25.0,RIHMI
+Nizhny Novgorod,1985,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,29.0,RIHMI
+Nizhny Novgorod,1986,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,23.0,RIHMI
+Nizhny Novgorod,1987,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,38.0,RIHMI
+Nizhny Novgorod,1988,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,48.0,RIHMI
+Nizhny Novgorod,1989,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,28.0,RIHMI
+Nizhny Novgorod,1990,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,11.0,RIHMI
+Nizhny Novgorod,1991,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,28.0,RIHMI
+Nizhny Novgorod,1992,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,23.0,RIHMI
+Nizhny Novgorod,1993,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,45.0,RIHMI
+Nizhny Novgorod,1994,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,22.0,RIHMI
+Nizhny Novgorod,1995,ecad,3224:17022,0.0,RIHMI,hsdsd,27553,31.0,RIHMI
+Nizhny Novgorod,1977,ecad,3224:17022,0.0,RIHMI,rihmi,27459,26.0,RIHMI
+Nizhny Novgorod,1978,ecad,3224:17022,0.0,RIHMI,rihmi,27459,27.0,RIHMI
+Nizhny Novgorod,1979,ecad,3224:17022,0.0,RIHMI,rihmi,27459,26.0,RIHMI
+Nizhny Novgorod,1980,ecad,3224:17022,0.0,RIHMI,rihmi,27459,27.0,RIHMI
+Nizhny Novgorod,1981,ecad,3224:17022,0.0,RIHMI,rihmi,27459,20.0,RIHMI
+Nizhny Novgorod,1982,ecad,3224:17022,0.0,RIHMI,rihmi,27459,7.0,RIHMI
+Nizhny Novgorod,1983,ecad,3224:17022,0.0,RIHMI,rihmi,27459,13.0,RIHMI
+Nizhny Novgorod,1984,ecad,3224:17022,0.0,RIHMI,rihmi,27459,25.0,RIHMI
+Nizhny Novgorod,1985,ecad,3224:17022,0.0,RIHMI,rihmi,27459,29.0,RIHMI
+Nizhny Novgorod,1986,ecad,3224:17022,0.0,RIHMI,rihmi,27459,23.0,RIHMI
+Nizhny Novgorod,1987,ecad,3224:17022,0.0,RIHMI,rihmi,27459,38.0,RIHMI
+Nizhny Novgorod,1988,ecad,3224:17022,0.0,RIHMI,rihmi,27459,48.0,RIHMI
+Nizhny Novgorod,1989,ecad,3224:17022,0.0,RIHMI,rihmi,27459,28.0,RIHMI
+Nizhny Novgorod,1990,ecad,3224:17022,0.0,RIHMI,rihmi,27459,11.0,RIHMI
+Nizhny Novgorod,1991,ecad,3224:17022,0.0,RIHMI,rihmi,27459,28.0,RIHMI
+Nizhny Novgorod,1992,ecad,3224:17022,0.0,RIHMI,rihmi,27459,23.0,RIHMI
+Nizhny Novgorod,1993,ecad,3224:17022,0.0,RIHMI,rihmi,27459,45.0,RIHMI
+Nizhny Novgorod,1994,ecad,3224:17022,0.0,RIHMI,rihmi,27459,22.0,RIHMI
+Nizhny Novgorod,1995,ecad,3224:17022,0.0,RIHMI,rihmi,27459,31.0,RIHMI
+Nizhny Novgorod,2001,ecad,3224:17022,0.0,RIHMI,rihmi,27459,42.0,RIHMI
+Nizhny Novgorod,2002,ecad,3224:17022,0.0,RIHMI,rihmi,27459,36.0,RIHMI
+Nizhny Novgorod,2003,ecad,3224:17022,0.0,RIHMI,rihmi,27459,15.0,RIHMI
+Nizhny Novgorod,1994,ecad,3224:17022,0.0,RIHMI,ghcn,RSM00027459,22.1,GTS
+Nizhny Novgorod,1995,ecad,3224:17022,0.0,RIHMI,ghcn,RSM00027459,31.0,GTS
+Nizhny Novgorod,2001,ecad,3224:17022,0.0,RIHMI,ghcn,RSM00027459,41.9,GTS
+Nizhny Novgorod,2002,ecad,3224:17022,0.0,RIHMI,ghcn,RSM00027459,36.1,GTS
+Nizhny Novgorod,2003,ecad,3224:17022,0.0,RIHMI,ghcn,RSM00027459,15.0,GTS
+Rostov-on-Don,1954,ecad,403:17357,0.0,RIHMI,rihmi_letter,34730,1.0,RIHMI
+Rostov-on-Don,1954,hsdsd,34731,0.0,RIHMI,rihmi_letter,34730,1.0,RIHMI
+Saint Petersburg,1994,ecad_gts,85:926063,1.0,GTS,rihmi,26063,0.0,RIHMI
+Saint Petersburg,1994,rihmi,26063,0.0,RIHMI,ghcn,RSM00026063,1.0,GTS
+Tallinn,1945,ecad,11363:75198,26.0,Estonia,hsdsd,26038,0.0,RIHMI
+Tallinn,1956,ecad,11363:75198,1.0,Estonia,hsdsd,26038,0.0,RIHMI
+Tallinn,1973,ecad,11363:75198,0.0,Estonia,hsdsd,26038,1.0,RIHMI
+Tallinn,2018,ecad,11363:75198,0.0,Estonia,ghcn,EN000026038,1.0,GTS
+Vilnius,1925,ecad,202:17420,20.0,RIHMI,hsdsd,26730,0.0,RIHMI
+Vilnius,1983,ecad,202:17420,0.0,RIHMI,hsdsd,26730,1.0,RIHMI
+Vilnius,2018,lhmt,vilniaus-ams,0.0,LHMT,ghcn,LH000026730,2.0,GTS
+Vilnius,2022,lhmt,vilniaus-ams,0.0,LHMT,ghcn,LH000026730,2.0,GTS
+Voronezh,2015,rihmi,34123,0.0,RIHMI,ghcn,RSM00034123,1.0,GTS
+Voronezh,2024,rihmi,34123,0.0,RIHMI,ghcn,RSM00034123,1.0,GTS

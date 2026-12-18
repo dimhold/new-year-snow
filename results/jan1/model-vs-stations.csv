@@ -1,0 +1,56 @@
+source,city,shared_years,model_white_station_white,model_green_station_white,model_white_station_green,model_green_station_green,agreement
+era5_land,Almaty,50,46,0,4,0,0.92
+era5_land,Astana,48,48,0,0,0,1.0
+era5_land,Brest,76,43,1,9,23,0.868
+era5_land,Kaliningrad,75,34,1,13,27,0.813
+era5_land,Kazan,74,74,0,0,0,1.0
+era5_land,Kyiv,40,33,0,6,1,0.85
+era5_land,Minsk,50,41,0,5,4,0.9
+era5_land,Moscow,73,72,0,1,0,0.986
+era5_land,Nizhny Novgorod,75,75,0,0,0,1.0
+era5_land,Riga,65,40,0,13,12,0.8
+era5_land,Rostov-on-Don,62,24,0,16,22,0.742
+era5_land,Saint Petersburg,75,62,1,7,5,0.893
+era5_land,Tallinn,76,54,1,15,6,0.789
+era5_land,Vienna,62,23,1,16,22,0.726
+era5_land,Vilnius,51,36,0,9,6,0.824
+era5_land,Voronezh,75,65,0,8,2,0.893
+era5_land,Warsaw,76,32,1,14,29,0.803
+era5_land,Yekaterinburg,75,75,0,0,0,1.0
+era5_land,ALL,1178,877,6,136,159,0.879
+ims,Almaty,5,4,0,1,0,0.8
+ims,Astana,5,5,0,0,0,1.0
+ims,Brest,28,10,2,4,12,0.786
+ims,Kaliningrad,28,8,1,4,15,0.821
+ims,Kazan,27,27,0,0,0,1.0
+ims,Minsk,8,5,1,0,2,0.875
+ims,Moscow,27,25,1,0,1,0.963
+ims,Nizhny Novgorod,27,27,0,0,0,1.0
+ims,Riga,17,8,1,1,7,0.882
+ims,Rostov-on-Don,24,8,0,7,9,0.708
+ims,Saint Petersburg,27,20,0,2,5,0.926
+ims,Tallinn,23,11,5,2,5,0.696
+ims,Vienna,14,4,1,3,6,0.714
+ims,Vilnius,10,3,0,2,5,0.8
+ims,Voronezh,27,20,2,3,2,0.815
+ims,Warsaw,28,8,1,1,18,0.929
+ims,Yekaterinburg,27,27,0,0,0,1.0
+ims,ALL,352,220,15,30,87,0.872
+ims_jan2,Almaty,5,4,0,1,0,0.8
+ims_jan2,Astana,5,5,0,0,0,1.0
+ims_jan2,Brest,28,10,2,4,12,0.786
+ims_jan2,Kaliningrad,28,8,1,5,14,0.786
+ims_jan2,Kazan,27,27,0,0,0,1.0
+ims_jan2,Minsk,8,5,1,0,2,0.875
+ims_jan2,Moscow,27,26,0,1,0,0.963
+ims_jan2,Nizhny Novgorod,27,27,0,0,0,1.0
+ims_jan2,Riga,17,8,1,1,7,0.882
+ims_jan2,Rostov-on-Don,24,8,0,6,10,0.75
+ims_jan2,Saint Petersburg,27,19,1,3,4,0.852
+ims_jan2,Tallinn,23,12,4,2,5,0.739
+ims_jan2,Vienna,14,4,1,3,6,0.714
+ims_jan2,Vilnius,10,3,0,1,6,0.9
+ims_jan2,Voronezh,27,22,0,3,2,0.889
+ims_jan2,Warsaw,28,8,1,2,17,0.893
+ims_jan2,Yekaterinburg,27,27,0,0,0,1.0
+ims_jan2,ALL,352,223,12,32,85,0.875

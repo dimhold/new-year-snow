@@ -1,0 +1,52 @@
+year_1_january,night,belhydromet,ours_part_b,source,detail,mark,agree,part_a_depth_cm,part_a_source,era5land,ims,other_sources
+1975,1974,absent,unknown,,,,,,,snow,,
+1976,1975,absent,absent,rihmi_letter,H=0 S=0 Q1=1,,yes,0.0,ecad,snow,,ecad: absent SD=0 cm (SOUID 17425)
+1977,1976,snow,snow,hsdsd,SD=14 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,14.0,hsdsd,snow,,rihmi_letter: snow H=14 S=10 Q1=0; ecad: snow SD=14 cm (SOUID 17425)
+1978,1977,snow,snow,hsdsd,SD=18 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,18.0,hsdsd,snow,,rihmi_letter: snow H=18 S=10 Q1=0; ecad: snow SD=18 cm (SOUID 17425)
+1979,1978,snow,snow,hsdsd,SD=16 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,16.0,hsdsd,snow,,rihmi_letter: snow H=16 S=10 Q1=0; ecad: snow SD=16 cm (SOUID 17425)
+1980,1979,snow,snow,hsdsd,SD=5 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,5.0,hsdsd,snow,,rihmi_letter: snow H=5 S=10 Q1=0; ecad: snow SD=5 cm (SOUID 17425)
+1981,1980,snow,absent,rihmi_letter,H=0 S=0 Q1=1,,no,0.0,ecad,absent,,ecad: absent SD=0 cm (SOUID 17425)
+1982,1981,snow,snow,hsdsd,SD=18 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,18.0,hsdsd,snow,,rihmi_letter: snow H=18 S=10 Q1=0; ecad: snow SD=18 cm (SOUID 17425)
+1983,1982,snow,snow,hsdsd,SD=2 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,2.0,hsdsd,snow,,rihmi_letter: snow H=2 S=10 Q1=0; ecad: snow SD=2 cm (SOUID 17425)
+1984,1983,snow,snow,hsdsd,SD=1 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,1.0,hsdsd,snow,,rihmi_letter: snow H=1 S=10 Q1=0; ecad: snow SD=1 cm (SOUID 17425)
+1985,1984,absent,snow,hsdsd,SD=16 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,no,16.0,hsdsd,snow,,rihmi_letter: snow H=16 S=10 Q1=0; ecad: snow SD=16 cm (SOUID 17425)
+1986,1985,snow,snow,hsdsd,SD=15 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,15.0,hsdsd,snow,,rihmi_letter: snow H=15 S=10 Q1=0; ecad: snow SD=15 cm (SOUID 17425)
+1987,1986,snow,snow,hsdsd,SD=24 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,24.0,hsdsd,snow,,rihmi_letter: snow H=24 S=10 Q1=0; ecad: snow SD=24 cm (SOUID 17425)
+1988,1987,snow,snow,hsdsd,SD=3 SDC=0 SDQ=0 SCP=5 SCC=0 SCQ=0,,yes,3.0,hsdsd,snow,,rihmi_letter: snow H=3 S=5 Q1=0; ecad: snow SD=3 cm (SOUID 17425)
+1989,1988,snow,snow,hsdsd,SD=2 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,2.0,hsdsd,snow,,rihmi_letter: snow H=2 S=10 Q1=0; ecad: snow SD=2 cm (SOUID 17425)
+1990,1989,absent,absent,rihmi_letter,H=0 S=0 Q1=1,,yes,0.0,rihmi_letter,snow,,
+1991,1990,snow,snow,hsdsd,SD=8 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,8.0,hsdsd,snow,,rihmi_letter: snow H=8 S=10 Q1=0; ecad: snow SD=8 cm (SOUID 17425)
+1992,1991,snow,snow,hsdsd,SD=2 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,2.0,hsdsd,snow,,rihmi_letter: snow H=2 S=10 Q1=0; ecad: snow SD=2 cm (SOUID 17425)
+1993,1992,snow,snow,hsdsd,SD=5 SDC=0 SDQ=0 SCP=0 SCC=1 SCQ=0,,yes,5.0,hsdsd,snow,,ecad: snow SD=5 cm (SOUID 17425)
+1994,1993,snow,unknown,,,,,,,snow,,
+1995,1994,absent,absent,ecad,SD=0 cm (SOUID 17425),depth only,yes,0.0,ecad,absent,,
+1996,1995,snow,unknown,,,,,,,snow,,
+1997,1996,snow,unknown,,,,,,,snow,,
+1998,1997,snow,unknown,,,,,,,snow,,
+1999,1998,snow,unknown,,,,,,,snow,snow,
+2000,1999,snow,snow,ecad,SD=13 cm (SOUID 17425),,yes,13.0,ecad,snow,snow,
+2001,2000,snow,snow,ecad,SD=7 cm (SOUID 17425),,yes,7.0,ecad,snow,snow,synop: snow 26850 06 UTC group 47007
+2002,2001,snow,snow,ecad,SD=29 cm (SOUID 17425),,yes,29.0,ecad,snow,snow,synop: snow 26850 06 UTC group 47029
+2003,2002,snow,snow,ecad,SD=10 cm (SOUID 17425),,yes,10.0,ecad,snow,snow,synop: snow 26850 06 UTC group 47010
+2004,2003,snow,snow,ecad,SD=8 cm (SOUID 17425),,yes,8.0,ecad,snow,absent,synop: snow 26850 06 UTC group 47008
+2005,2004,absent,absent,ecad,SD=0 cm (SOUID 17425),depth only,yes,0.0,ecad,snow,absent,
+2006,2005,snow,snow,ecad,SD=7 cm (SOUID 17425),,yes,7.0,ecad,snow,snow,synop: snow 26850 06 UTC group 43007
+2007,2006,absent,absent,ecad,SD=0 cm (SOUID 17425),depth only,yes,0.0,ecad,absent,absent,
+2008,2007,snow,snow,synop,26850 06 UTC group 43001,,yes,,,snow,absent,
+2009,2008,snow,snow,synop,26850 06 UTC group 47006,,yes,,,snow,snow,
+2010,2009,snow,snow,synop,26850 06 UTC group 47012,,yes,,,snow,snow,
+2011,2010,snow,snow,synop,26850 06 UTC group 47033,,yes,,,snow,snow,
+2012,2011,snow,snow,synop,26850 06 UTC group 47003,,yes,,,snow,snow,
+2013,2012,snow,snow,synop,26850 06 UTC group 43007,,yes,,,snow,snow,
+2014,2013,absent,unknown,,,,,,,absent,snow,
+2015,2014,snow,snow,synop,26850 06 UTC group 43002,,yes,,,snow,snow,
+2016,2015,snow,snow,synop,26850 06 UTC group 47008,,yes,,,snow,snow,
+2017,2016,snow,snow,synop,26850 06 UTC group 43001,,yes,,,snow,snow,
+2018,2017,absent,unknown,,,,,,,snow,absent,
+2019,2018,snow,snow,synop,26850 06 UTC group 43012,,yes,,,snow,snow,
+2020,2019,snow,snow,synop,26850 06 UTC group 43004,,yes,,,snow,snow,
+2021,2020,snow,snow,synop,26850 06 UTC group 42001,,yes,,,snow,absent,
+2022,2021,snow,snow,synop,26850 06 UTC group 42002,,yes,,,snow,snow,
+2023,2022,snow,snow,synop,26850 06 UTC group 43010,,yes,,,snow,snow,
+2024,2023,absent,unknown,,,,,,,absent,absent,
+2025,2024,absent,unknown,,,,,,,absent,absent,

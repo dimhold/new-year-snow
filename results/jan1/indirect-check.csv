@@ -1,0 +1,340 @@
+label_set,city,year,label,service_only,station_white,era5land_white,ims_white,synop_white
+all items,Saint Petersburg,2011,green,0,0,1,0,
+all items,Saint Petersburg,2012,white,0,1,1,1,
+all items,Saint Petersburg,2013,green,0,0,0,0,
+all items,Saint Petersburg,2014,white,0,1,1,1,
+all items,Saint Petersburg,2015,white,0,1,0,1,
+all items,Saint Petersburg,2016,green,0,0,0,0,
+all items,Saint Petersburg,2017,conflict,0,1,1,1,
+all items,Saint Petersburg,2018,white,0,1,1,1,
+all items,Saint Petersburg,2019,green,0,0,0,0,
+all items,Saint Petersburg,2020,green,0,1,1,1,
+all items,Saint Petersburg,2021,white,1,1,1,1,
+all items,Saint Petersburg,2022,patchy,0,1,1,1,
+all items,Saint Petersburg,2023,white,0,1,1,1,
+all items,Saint Petersburg,2024,white,0,0,0,0,
+all items,Saint Petersburg,2025,white,0,,1,1,
+all items,Moscow,2010,white,0,1,1,1,
+all items,Moscow,2011,white,0,1,1,1,
+all items,Moscow,2012,white,0,1,1,1,
+all items,Moscow,2013,green,0,1,1,1,
+all items,Moscow,2014,white,0,1,1,1,
+all items,Moscow,2015,white,0,1,1,1,
+all items,Moscow,2016,white,0,1,1,1,
+all items,Moscow,2017,green,0,0,1,0,
+all items,Moscow,2018,white,1,1,1,1,
+all items,Moscow,2019,patchy,0,1,1,1,
+all items,Moscow,2021,white,0,1,1,1,
+all items,Moscow,2022,white,0,1,1,1,
+all items,Moscow,2023,white,0,1,1,0,
+all items,Moscow,2024,white,0,1,1,1,
+all items,Moscow,2025,white,0,,1,1,
+all items,Vienna,2010,white,0,,1,1,
+all items,Vienna,2012,green,0,,0,1,
+all items,Vienna,2013,green,0,,0,0,
+all items,Vienna,2014,white,0,,1,1,
+all items,Vienna,2015,green,0,,0,0,
+all items,Vienna,2016,green,0,,0,0,
+all items,Vienna,2017,green,0,,0,0,
+all items,Vienna,2018,green,0,,0,0,
+all items,Vienna,2019,green,0,,0,0,
+all items,Vienna,2021,green,0,,0,0,
+all items,Vienna,2022,green,0,,0,0,
+all items,Vienna,2023,green,0,,0,0,
+all items,Vienna,2024,patchy,0,0,0,0,
+all items,Vienna,2025,green,0,0,1,0,
+all items,Almaty,2015,white,0,,1,1,1
+all items,Almaty,2022,white,0,,1,1,1
+all items,Almaty,2023,patchy,0,,1,1,1
+all items,Almaty,2024,white,0,,1,1,1
+all items,Almaty,2025,green,0,,1,1,1
+all items,Astana,2011,white,0,,1,1,1
+all items,Astana,2012,white,0,,1,1,1
+all items,Astana,2013,white,0,,1,1,1
+all items,Astana,2014,white,0,,1,1,1
+all items,Astana,2015,white,0,,1,1,1
+all items,Astana,2016,white,0,,1,1,1
+all items,Astana,2017,white,0,,1,1,1
+all items,Astana,2018,white,0,,1,1,1
+all items,Astana,2019,white,0,,1,1,1
+all items,Astana,2021,white,0,,1,1,1
+all items,Astana,2022,white,0,,1,1,1
+all items,Astana,2023,white,0,,1,1,1
+all items,Astana,2024,white,0,,1,1,1
+all items,Astana,2025,white,0,,1,1,1
+all items,Kyiv,2011,green,0,,0,0,
+all items,Kyiv,2012,white,0,,1,1,1
+all items,Kyiv,2013,green,0,,1,0,1
+all items,Kyiv,2014,white,0,,1,0,
+all items,Kyiv,2015,patchy,0,,1,0,1
+all items,Kyiv,2017,green,0,,1,0,
+all items,Kyiv,2021,green,0,,1,1,0
+all items,Kyiv,2022,green,0,,1,0,0
+all items,Kyiv,2023,green,0,,0,0,0
+all items,Kyiv,2024,patchy,0,,1,0,0
+all items,Kyiv,2025,white,0,,1,1,1
+all items,Vilnius,2014,white,0,,1,1,1
+all items,Vilnius,2015,white,0,,1,1,1
+all items,Vilnius,2016,green,0,0,1,0,0
+all items,Vilnius,2019,green,0,0,0,0,0
+all items,Vilnius,2020,green,0,0,0,1,
+all items,Kaliningrad,2010,white,1,1,1,1,1
+all items,Kaliningrad,2011,patchy,1,0,0,0,
+all items,Kaliningrad,2012,green,1,0,0,1,
+all items,Kaliningrad,2013,green,0,0,0,0,
+all items,Kaliningrad,2014,white,1,0,1,1,
+all items,Kaliningrad,2015,green,1,0,0,0,
+all items,Kaliningrad,2016,green,1,0,0,0,
+all items,Kaliningrad,2017,white,1,0,1,0,
+all items,Kaliningrad,2018,green,0,0,0,1,
+all items,Kaliningrad,2019,green,1,0,0,0,
+all items,Kaliningrad,2020,green,1,0,0,0,
+all items,Kaliningrad,2021,patchy,1,0,1,0,
+all items,Kaliningrad,2022,green,1,0,0,0,
+all items,Kaliningrad,2023,green,1,0,0,0,
+all items,Kaliningrad,2024,green,0,0,0,0,
+all items,Kaliningrad,2025,white,0,1,1,1,
+all items,Rostov-on-Don,2010,patchy,0,0,1,1,
+all items,Rostov-on-Don,2018,white,0,1,1,1,
+all items,Rostov-on-Don,2021,white,0,1,1,1,
+all items,Rostov-on-Don,2022,green,0,0,0,0,
+all items,Rostov-on-Don,2023,green,0,0,0,0,
+all items,Rostov-on-Don,2024,green,0,0,0,0,
+all items,Rostov-on-Don,2025,white,0,1,1,1,
+all items,Minsk,2010,white,0,,1,1,1
+all items,Minsk,2013,green,0,,0,1,
+all items,Minsk,2017,green,0,,1,0,
+all items,Minsk,2019,green,0,,1,1,1
+all items,Minsk,2020,green,0,,1,0,1
+all items,Minsk,2021,green,0,,1,1,1
+all items,Minsk,2022,green,0,,1,1,1
+all items,Minsk,2023,patchy,0,,0,0,
+all items,Minsk,2024,green,0,,0,0,
+all items,Minsk,2025,white,0,,1,1,1
+all items,Grodno,2012,patchy,0,,1,1,1
+all items,Grodno,2013,green,0,,0,0,
+all items,Grodno,2014,patchy,0,,1,1,1
+all items,Grodno,2015,patchy,0,,0,0,0
+all items,Grodno,2016,green,0,,1,0,
+all items,Grodno,2017,green,0,,1,1,
+all items,Grodno,2018,patchy,0,,1,1,
+all items,Grodno,2019,green,0,,0,0,
+all items,Grodno,2020,green,0,,0,0,
+all items,Grodno,2021,green,0,,1,1,
+all items,Grodno,2025,white,0,,1,1,
+all items,Brest,2010,white,0,1,1,1,1
+all items,Brest,2011,green,0,0,0,0,
+all items,Brest,2013,green,0,0,0,0,
+all items,Brest,2014,patchy,0,1,1,1,1
+all items,Brest,2015,green,0,0,0,0,0
+all items,Brest,2016,green,0,0,1,0,
+all items,Brest,2017,white,0,0,1,1,
+all items,Brest,2018,green,0,0,0,1,
+all items,Brest,2019,green,0,0,1,0,
+all items,Brest,2020,green,0,0,0,0,
+all items,Brest,2021,green,0,0,0,1,
+all items,Brest,2022,green,0,0,0,0,
+all items,Brest,2023,green,0,0,0,0,
+all items,Brest,2024,green,0,0,0,0,
+all items,Brest,2025,white,0,1,1,1,1
+all items,Gomel,2014,green,0,,1,1,1
+all items,Gomel,2015,white,0,,1,1,1
+all items,Gomel,2016,patchy,0,,1,1,0
+all items,Gomel,2017,green,0,,0,0,
+all items,Gomel,2018,white,0,,1,1,1
+all items,Gomel,2019,green,0,,1,1,
+all items,Gomel,2020,green,0,,0,0,
+all items,Gomel,2021,green,0,,1,1,1
+all items,Gomel,2022,green,0,,1,1,0
+all items,Gomel,2023,patchy,0,,0,0,
+all items,Gomel,2024,green,0,,0,0,
+all items,Gomel,2025,white,0,,1,1,1
+all items,Mogilev,2017,green,0,,1,0,
+all items,Mogilev,2018,white,0,,1,1,1
+all items,Mogilev,2020,green,0,,1,1,
+all items,Mogilev,2022,green,0,,1,1,1
+all items,Mogilev,2024,green,0,,0,0,
+all items,Mogilev,2025,white,0,,1,1,1
+all items,Vitebsk,2013,green,0,,0,1,
+all items,Vitebsk,2016,green,0,,1,1,0
+all items,Vitebsk,2017,green,0,,1,0,
+all items,Vitebsk,2018,white,0,,1,1,1
+all items,Vitebsk,2019,patchy,0,,1,1,1
+all items,Vitebsk,2024,green,0,,1,0,
+all items,Warsaw,2010,white,0,1,1,1,
+all items,Warsaw,2011,green,0,0,1,0,
+all items,Warsaw,2012,green,0,0,0,0,
+all items,Warsaw,2013,green,0,0,0,0,
+all items,Warsaw,2014,patchy,0,1,1,1,
+all items,Warsaw,2015,green,0,0,0,0,
+all items,Warsaw,2016,green,0,0,0,0,
+all items,Warsaw,2017,green,0,0,0,0,
+all items,Warsaw,2018,green,0,0,0,0,
+all items,Warsaw,2019,green,0,0,0,0,
+all items,Warsaw,2020,green,0,0,0,0,
+all items,Warsaw,2021,green,0,0,0,0,
+all items,Warsaw,2022,green,0,0,0,0,
+all items,Warsaw,2023,green,0,0,0,0,
+all items,Warsaw,2024,green,0,0,0,0,
+all items,Warsaw,2025,white,0,1,1,1,
+all items,Riga,2010,white,0,,1,1,
+all items,Riga,2011,green,0,,0,0,
+all items,Riga,2018,green,0,,1,1,
+all items,Riga,2025,white,0,1,1,1,
+all items,Tallinn,2010,white,0,1,1,1,
+all items,Tallinn,2011,white,0,1,1,0,
+all items,Tallinn,2012,patchy,0,1,1,1,
+all items,Tallinn,2013,green,0,0,0,0,
+all items,Tallinn,2014,patchy,0,1,1,1,
+all items,Tallinn,2016,green,0,0,0,0,
+all items,Tallinn,2017,green,0,1,1,0,
+all items,Tallinn,2018,conflict,0,1,1,1,
+all items,Tallinn,2019,green,0,0,0,1,
+all items,Tallinn,2021,white,0,1,1,1,
+all items,Tallinn,2022,green,0,0,1,0,
+all items,Tallinn,2023,white,0,1,1,1,
+all items,Tallinn,2024,green,0,1,1,0,
+all items,Tallinn,2025,white,0,1,1,1,
+all items,Almaty,2013,patchy,0,,1,1,1
+all items,Almaty,2016,white,0,,1,1,1
+all items,Almaty,2017,white,0,,1,1,1
+all items,Almaty,2018,white,0,,1,1,1
+all items,Almaty,2020,patchy,0,,1,1,1
+all items,Almaty,2021,white,0,,1,1,1
+all items,Riga,2012,green,0,,1,1,
+all items,Riga,2013,green,0,,0,0,
+all items,Riga,2014,white,0,,1,1,1
+all items,Riga,2015,white,0,,1,1,1
+all items,Riga,2016,green,0,,0,0,
+all items,Riga,2017,green,0,,1,0,
+all items,Riga,2019,green,0,0,0,0,
+all items,Riga,2020,green,0,0,1,1,
+all items,Riga,2021,white,0,1,1,1,
+all items,Riga,2023,white,0,0,0,0,
+all items,Riga,2024,green,0,0,1,0,
+all items,Mogilev,2011,green,0,,1,1,1
+all items,Mogilev,2012,white,0,,1,1,1
+all items,Mogilev,2023,green,0,,0,0,
+all items,Vitebsk,2011,patchy,0,,1,1,1
+all items,Vitebsk,2015,green,0,,1,1,1
+all items,Vitebsk,2022,patchy,0,,1,1,1
+all items,Vitebsk,2023,green,0,,1,0,0
+all items,Vitebsk,2025,white,0,,1,1,1
+all items,Minsk,2011,green,0,,1,1,1
+all items,Minsk,2012,white,0,,1,1,1
+all items,Minsk,2014,white,0,,1,1,1
+all items,Minsk,2015,white,0,,1,1,1
+all items,Minsk,2018,patchy,0,,1,1,1
+items of 1 January,Almaty,2015,white,0,,1,1,1
+items of 1 January,Almaty,2022,white,0,,1,1,1
+items of 1 January,Almaty,2023,patchy,0,,1,1,1
+items of 1 January,Astana,2019,white,0,,1,1,1
+items of 1 January,Brest,2011,green,0,0,0,0,
+items of 1 January,Brest,2013,green,0,0,0,0,
+items of 1 January,Brest,2014,patchy,0,1,1,1,1
+items of 1 January,Brest,2018,green,0,0,0,1,
+items of 1 January,Brest,2019,green,0,0,1,0,
+items of 1 January,Brest,2021,green,0,0,0,1,
+items of 1 January,Brest,2022,green,0,0,0,0,
+items of 1 January,Brest,2023,green,0,0,0,0,
+items of 1 January,Brest,2024,green,0,0,0,0,
+items of 1 January,Brest,2025,white,0,1,1,1,1
+items of 1 January,Gomel,2017,green,0,,0,0,
+items of 1 January,Gomel,2018,white,0,,1,1,1
+items of 1 January,Gomel,2021,green,0,,1,1,1
+items of 1 January,Gomel,2022,green,0,,1,1,0
+items of 1 January,Gomel,2023,patchy,0,,0,0,
+items of 1 January,Gomel,2024,green,0,,0,0,
+items of 1 January,Gomel,2025,white,0,,1,1,1
+items of 1 January,Grodno,2013,green,0,,0,0,
+items of 1 January,Grodno,2014,patchy,0,,1,1,1
+items of 1 January,Grodno,2015,patchy,0,,0,0,0
+items of 1 January,Grodno,2016,green,0,,1,0,
+items of 1 January,Grodno,2017,green,0,,1,1,
+items of 1 January,Grodno,2018,patchy,0,,1,1,
+items of 1 January,Grodno,2019,green,0,,0,0,
+items of 1 January,Grodno,2020,green,0,,0,0,
+items of 1 January,Grodno,2021,green,0,,1,1,
+items of 1 January,Grodno,2025,white,0,,1,1,
+items of 1 January,Kaliningrad,2018,green,0,0,0,1,
+items of 1 January,Kaliningrad,2025,white,0,1,1,1,
+items of 1 January,Kyiv,2011,green,0,,0,0,
+items of 1 January,Kyiv,2012,white,0,,1,1,1
+items of 1 January,Kyiv,2015,patchy,0,,1,0,1
+items of 1 January,Kyiv,2017,green,0,,1,0,
+items of 1 January,Kyiv,2021,green,0,,1,1,0
+items of 1 January,Kyiv,2022,green,0,,1,0,0
+items of 1 January,Kyiv,2023,green,0,,0,0,0
+items of 1 January,Kyiv,2024,patchy,0,,1,0,0
+items of 1 January,Kyiv,2025,white,0,,1,1,1
+items of 1 January,Minsk,2010,white,0,,1,1,1
+items of 1 January,Minsk,2012,white,0,,1,1,1
+items of 1 January,Minsk,2020,green,0,,1,0,1
+items of 1 January,Minsk,2021,green,0,,1,1,1
+items of 1 January,Minsk,2022,green,0,,1,1,1
+items of 1 January,Minsk,2024,green,0,,0,0,
+items of 1 January,Minsk,2025,white,0,,1,1,1
+items of 1 January,Mogilev,2017,green,0,,1,0,
+items of 1 January,Mogilev,2018,white,0,,1,1,1
+items of 1 January,Mogilev,2024,green,0,,0,0,
+items of 1 January,Mogilev,2025,white,0,,1,1,1
+items of 1 January,Moscow,2011,white,0,1,1,1,
+items of 1 January,Moscow,2012,white,0,1,1,1,
+items of 1 January,Moscow,2013,green,0,1,1,1,
+items of 1 January,Moscow,2014,white,0,1,1,1,
+items of 1 January,Moscow,2015,white,0,1,1,1,
+items of 1 January,Moscow,2017,green,0,0,1,0,
+items of 1 January,Moscow,2021,white,0,1,1,1,
+items of 1 January,Moscow,2022,white,0,1,1,1,
+items of 1 January,Moscow,2023,white,0,1,1,0,
+items of 1 January,Riga,2010,white,0,,1,1,
+items of 1 January,Riga,2011,green,0,,0,0,
+items of 1 January,Riga,2018,green,0,,1,1,
+items of 1 January,Rostov-on-Don,2023,green,0,0,0,0,
+items of 1 January,Rostov-on-Don,2024,green,0,0,0,0,
+items of 1 January,Rostov-on-Don,2025,white,0,1,1,1,
+items of 1 January,Saint Petersburg,2011,patchy,0,0,1,0,
+items of 1 January,Saint Petersburg,2012,white,0,1,1,1,
+items of 1 January,Saint Petersburg,2015,white,0,1,0,1,
+items of 1 January,Saint Petersburg,2016,green,0,0,0,0,
+items of 1 January,Saint Petersburg,2017,white,0,1,1,1,
+items of 1 January,Saint Petersburg,2018,white,0,1,1,1,
+items of 1 January,Saint Petersburg,2019,green,0,0,0,0,
+items of 1 January,Saint Petersburg,2020,green,0,1,1,1,
+items of 1 January,Saint Petersburg,2021,white,1,1,1,1,
+items of 1 January,Saint Petersburg,2022,patchy,0,1,1,1,
+items of 1 January,Saint Petersburg,2023,white,0,1,1,1,
+items of 1 January,Saint Petersburg,2024,white,0,0,0,0,
+items of 1 January,Saint Petersburg,2025,white,0,,1,1,
+items of 1 January,Tallinn,2010,white,0,1,1,1,
+items of 1 January,Tallinn,2011,white,0,1,1,0,
+items of 1 January,Tallinn,2013,green,0,0,0,0,
+items of 1 January,Tallinn,2014,patchy,0,1,1,1,
+items of 1 January,Tallinn,2017,green,0,1,1,0,
+items of 1 January,Tallinn,2018,green,0,1,1,1,
+items of 1 January,Tallinn,2019,green,0,0,0,1,
+items of 1 January,Tallinn,2021,white,0,1,1,1,
+items of 1 January,Tallinn,2023,white,0,1,1,1,
+items of 1 January,Tallinn,2024,green,0,1,1,0,
+items of 1 January,Vienna,2010,white,0,,1,1,
+items of 1 January,Vienna,2012,green,0,,0,1,
+items of 1 January,Vienna,2014,white,0,,1,1,
+items of 1 January,Vienna,2015,green,0,,0,0,
+items of 1 January,Vilnius,2016,green,0,0,1,0,0
+items of 1 January,Vilnius,2019,green,0,0,0,0,0
+items of 1 January,Vitebsk,2016,patchy,0,,1,1,0
+items of 1 January,Vitebsk,2017,green,0,,1,0,
+items of 1 January,Vitebsk,2018,white,0,,1,1,1
+items of 1 January,Vitebsk,2025,white,0,,1,1,1
+items of 1 January,Warsaw,2010,white,0,1,1,1,
+items of 1 January,Warsaw,2011,green,0,0,1,0,
+items of 1 January,Warsaw,2013,green,0,0,0,0,
+items of 1 January,Warsaw,2015,green,0,0,0,0,
+items of 1 January,Warsaw,2016,green,0,0,0,0,
+items of 1 January,Warsaw,2017,green,0,0,0,0,
+items of 1 January,Warsaw,2018,green,0,0,0,0,
+items of 1 January,Warsaw,2020,green,0,0,0,0,
+items of 1 January,Warsaw,2021,green,0,0,0,0,
+items of 1 January,Warsaw,2022,green,0,0,0,0,
+items of 1 January,Warsaw,2024,green,0,0,0,0,
+items of 1 January,Warsaw,2025,white,0,1,1,1,

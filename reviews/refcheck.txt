@@ -1,0 +1,79 @@
+Refchecker v3.0.117 - Validate references in academic papers
+
+📄 Processing: Local Document refs.bib
+   Local File: refs.bib
+   paper/refs.bib
+2026-12-13 09:29:48,934 - INFO - Processing BibTeX file: paper/refs.bib
+   Bibliography extraction: .bib bibliography
+[1/9] White or green Christmas
+       GeoSphere Austria
+       2025
+       https://geosphere.at/en/news-and-events/news/white%20or%20green%20christmas%202025
+
+       Verified URL: https://geosphere.at/en/news-and-events/news/white%20or%20green%20christmas%202025
+[2/9] Какая погода будет на Новый год-2026 в Москве?
+       Lenta.ru
+       2025
+       https://lenta.ru/articles/2025/12/29/pogoda-na-novyy-god-v-moskve/
+
+       Verified URL: https://lenta.ru/articles/2025/12/29/pogoda-na-novyy-god-v-moskve/
+[3/9] Аномальных морозов можно не ждать: раскрыт прогноз погоды в Москве на новогоднюю ночь
+       Mentoday.ru
+       2026
+       https://www.mentoday.ru/life/news/01-12-2026/anomalnyh-morozov-mojno-ne-jdat-raskryt-prognoz-pogody-v-moskve-na-novogodnyuyu-noch/
+
+       Verified URL: https://www.mentoday.ru/life/news/01-12-2026/anomalnyh-morozov-mojno-ne-jdat-raskryt-prognoz-pogody-v-moskve-na-novogodnyuyu-noch/
+[4/9] Бесснежное прошлое: новогодняя погода 2000-х
+       Moskva
+       2013
+       https://www.m24.ru/articles/33813
+
+       Verified URL: https://www.m24.ru/articles/33813
+[5/9] Snow depth in eastern Europe in relation to circulation patterns
+       Ewa Bednorz, Joanna Wibig
+       Annals of Glaciology
+       2008
+       10.3189/172756408784700815
+       https://doi.org/10.3189/172756408784700815
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/c95831e46fba673e14545aa2c1d6eeecd94a3819
+[6/9] Changes of snow cover in Poland
+       Małgorzata Szwed, Iwona Pińskwar, Zbigniew W. Kundzewicz, Dariusz Graczyk, Abdelkader Mezghani
+       Acta Geophysica
+       2017
+       10.1007/s11600-017-0007-z
+       https://doi.org/10.1007/s11600-017-0007-z
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/0041c6354b02c397f27ba008880949400461dfc5
+[7/9] Multi-Source Dataset Assessment and Variation Characteristics of Snow Depth in Eurasia from 1980 to
+       Kaili Cheng, Zhigang Wei, Xianru Li, Li Ma
+       Atmosphere
+       2024
+       10.3390/atmos15050530
+       https://doi.org/10.3390/atmos15050530
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/7958d9f9d4da201da5b434ed0fcbdeca05801111
+[8/9] Changes in snow cover characteristics over Northern Eurasia since
+       O. N. Bulygina, P. Ya Groisman, V. N. Razuvaev, N. N. Korshunova
+       Environmental Research Letters
+       2011
+       10.1088/1748-9326/6/4/045204
+       https://doi.org/10.1088/1748-9326/6/4/045204
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/4d3e26c302c3bac4db1012576b8c7f2cd016da48
+[9/9] Характеристики снежного покрова (ежедневные данные)
+       RIHMI-WDC
+       2026
+       http://meteo.ru/data/snow-cover/
+
+       Verified URL: http://meteo.ru/data/snow-cover/
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 9
+✅ All references verified successfully!

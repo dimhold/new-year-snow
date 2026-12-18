@@ -1,0 +1,81 @@
+check,city,threshold,31_december,1_january,changed
+group,Almaty,1,mostly white 48/51,mostly white 46/50,no
+group,Astana,1,always white 50/50,always white 48/48,no
+group,Brest,1,often green 39/75,often green 44/76,no
+group,Kaliningrad,1,often green 35/75,often green 35/75,no
+group,Kazan,1,always white 75/75,always white 74/74,no
+group,Kyiv,1,mostly white 31/39,mostly white 33/40,no
+group,Minsk,1,mostly white 42/49,mostly white 41/50,no
+group,Moscow,1,mostly white 72/74,mostly white 72/73,no
+group,Nizhny Novgorod,1,always white 75/75,always white 75/75,no
+group,Riga,1,often green 39/66,often green 40/65,no
+group,Rostov-on-Don,1,often green 23/59,often green 24/62,no
+group,Saint Petersburg,1,mostly white 62/76,mostly white 63/75,no
+group,Tallinn,1,often green 49/76,mostly white 55/76,yes
+group,Vienna,1,often green 20/63,often green 24/62,no
+group,Vilnius,1,mostly white 36/53,mostly white 36/51,no
+group,Voronezh,1,mostly white 63/76,mostly white 65/75,no
+group,Warsaw,1,often green 33/75,often green 33/76,no
+group,Yekaterinburg,1,always white 76/76,always white 75/75,no
+normal,Brest,1,"fall -7 points (-30 to +18), 17/30 -> 15/30, Holm p 1.0","fall -10 points (-33 to +14), 19/30 -> 16/30, Holm p 1.0",no
+normal (31 Dec without letter),Brest,1,"fall -7 points (-30 to +18), 17/30 -> 15/30, Holm p 1.0","fall -10 points (-33 to +14), 19/30 -> 16/30, Holm p 1.0",no
+normal,Kaliningrad,1,"fall -25 points (-47 to -0), excludes 0, 18/29 -> 11/30, Holm p 0.6985","fall -25 points (-47 to +0), 17/29 -> 10/30, Holm p 0.6921",yes
+normal (31 Dec without letter),Kaliningrad,1,not enough data,"fall -25 points (-47 to +0), 17/29 -> 10/30, Holm p 0.6921",yes
+normal,Kazan,1,"none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0","none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0",no
+normal (31 Dec without letter),Kazan,1,"none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0","none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0",no
+normal,Moscow,1,"fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0","fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0",no
+normal (31 Dec without letter),Moscow,1,"fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0","fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0",no
+normal,Nizhny Novgorod,1,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal (31 Dec without letter),Nizhny Novgorod,1,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal,Saint Petersburg,1,"fall -17 points (-36 to +3), 27/30 -> 22/30, Holm p 1.0","fall -17 points (-35 to +2), 28/30 -> 23/30, Holm p 1.0",no
+normal (31 Dec without letter),Saint Petersburg,1,"fall -17 points (-36 to +3), 27/30 -> 22/30, Holm p 1.0","fall -17 points (-35 to +2), 28/30 -> 23/30, Holm p 1.0",no
+normal,Tallinn,1,"fall -20 points (-41 to +5), 21/30 -> 15/30, Holm p 1.0","none +0 points (-22 to +22), 21/30 -> 21/30, Holm p 1.0",yes
+normal (31 Dec without letter),Tallinn,1,"fall -20 points (-41 to +5), 21/30 -> 15/30, Holm p 1.0","none +0 points (-22 to +22), 21/30 -> 21/30, Holm p 1.0",yes
+normal,Voronezh,1,"fall -7 points (-26 to +13), 26/30 -> 24/30, Holm p 1.0","none +0 points (-18 to +18), 26/30 -> 26/30, Holm p 1.0",yes
+normal (31 Dec without letter),Voronezh,1,"fall -7 points (-26 to +13), 26/30 -> 24/30, Holm p 1.0","none +0 points (-18 to +18), 26/30 -> 26/30, Holm p 1.0",yes
+normal,Warsaw,1,"fall -17 points (-39 to +8), 17/30 -> 12/30, Holm p 1.0","fall -17 points (-39 to +8), 16/30 -> 11/30, Holm p 1.0",no
+normal (31 Dec without letter),Warsaw,1,"fall -17 points (-39 to +8), 17/30 -> 12/30, Holm p 1.0","fall -17 points (-39 to +8), 16/30 -> 11/30, Holm p 1.0",no
+normal,Yekaterinburg,1,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal (31 Dec without letter),Yekaterinburg,1,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal 2 cm,Brest,2,"fall -3 points (-27 to +21), 16/30 -> 15/30, Holm p 1.0","fall -13 points (-36 to +11), 19/30 -> 15/30, Holm p 1.0",no
+normal 2 cm,Kaliningrad,2,"fall -25 points (-47 to -0), excludes 0, 18/29 -> 11/30, Holm p 0.5747","fall -22 points (-43 to +3), 16/29 -> 10/30, Holm p 1.0",yes
+normal 2 cm,Kazan,2,"none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0","none +0 points (-11 to +12), 29/29 -> 30/30, Holm p 1.0",no
+normal 2 cm,Moscow,2,"fall -3 points (-17 to +9), 29/29 -> 29/30, Holm p 1.0","fall -7 points (-21 to +6), 29/29 -> 28/30, Holm p 1.0",no
+normal 2 cm,Nizhny Novgorod,2,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal 2 cm,Saint Petersburg,2,"fall -23 points (-42 to -2), excludes 0, 27/30 -> 20/30, Holm p 0.5747","fall -17 points (-36 to +3), 27/30 -> 22/30, Holm p 1.0",yes
+normal 2 cm,Tallinn,2,"fall -20 points (-42 to +5), 20/30 -> 14/30, Holm p 1.0","fall -3 points (-26 to +20), 19/30 -> 18/30, Holm p 1.0",no
+normal 2 cm,Voronezh,2,"fall -7 points (-27 to +15), 24/30 -> 22/30, Holm p 1.0","fall -7 points (-27 to +14), 25/30 -> 23/30, Holm p 1.0",no
+normal 2 cm,Warsaw,2,"fall -27 points (-47 to -2), excludes 0, 15/30 -> 7/30, Holm p 0.5747","fall -23 points (-44 to +1), 15/30 -> 8/30, Holm p 1.0",yes
+normal 2 cm,Yekaterinburg,2,"none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0","none +0 points (-11 to +11), 30/30 -> 30/30, Holm p 1.0",no
+normal 10 cm,Brest,10,"fall -27 points (-46 to -4), excludes 0, 12/30 -> 4/30, Holm p 0.391","fall -17 points (-36 to +4), 9/30 -> 4/30, Holm p 1.0",yes
+normal 10 cm,Kaliningrad,10,"fall -11 points (-32 to +11), 9/29 -> 6/30, Holm p 1.0","fall -4 points (-24 to +16), 6/29 -> 5/30, Holm p 1.0",no
+normal 10 cm,Kazan,10,"rise +0 points (-15 to +16), 27/29 -> 28/30, Holm p 1.0","rise +0 points (-14 to +14), 28/29 -> 29/30, Holm p 1.0",no
+normal 10 cm,Moscow,10,"fall -16 points (-36 to +6), 24/29 -> 20/30, Holm p 1.0","fall -16 points (-36 to +6), 24/29 -> 20/30, Holm p 1.0",no
+normal 10 cm,Nizhny Novgorod,10,"fall -3 points (-18 to +11), 29/30 -> 28/30, Holm p 1.0","fall -3 points (-18 to +11), 29/30 -> 28/30, Holm p 1.0",no
+normal 10 cm,Saint Petersburg,10,"fall -17 points (-39 to +8), 17/30 -> 12/30, Holm p 1.0","fall -20 points (-42 to +5), 17/30 -> 11/30, Holm p 1.0",no
+normal 10 cm,Tallinn,10,"fall -17 points (-38 to +7), 12/30 -> 7/30, Holm p 1.0","fall -10 points (-32 to +13), 11/30 -> 8/30, Holm p 1.0",no
+normal 10 cm,Voronezh,10,"none +0 points (-24 to +24), 16/30 -> 16/30, Holm p 1.0","rise +3 points (-21 to +27), 15/30 -> 16/30, Holm p 1.0",yes
+normal 10 cm,Warsaw,10,"fall -13 points (-32 to +6), 7/30 -> 3/30, Holm p 1.0","fall -10 points (-28 to +9), 6/30 -> 3/30, Holm p 1.0",no
+normal 10 cm,Yekaterinburg,10,"none +0 points (-15 to +15), 28/30 -> 28/30, Holm p 1.0","none +0 points (-15 to +15), 28/30 -> 28/30, Holm p 1.0",no
+green run,Almaty,1,"1 (1965-1965), p 0.955","1 (1965-1965), p 0.985",no
+green run,Astana,1,"0 (-), p ","0 (-), p ",no
+green run,Brest,1,"7 (2018-2024), p 0.196","10 (2015-2024), p 0.007",yes
+green run,Gomel,1,"0 (-), p ","0 (-), p ",no
+green run,Grodno,1,"0 (-), p ","0 (-), p ",no
+green run,Kaliningrad,1,"8 (1987-1994), p 0.195","14 (2011-2024), p 0.004",yes
+green run,Kazan,1,"0 (-), p ","0 (-), p ",no
+green run,Kyiv,1,"1 (1951-1951), p 1.0","3 (1988-1990), p 0.158",yes
+green run,Minsk,1,"2 (2006-2007), p 0.586","1 (1951-1951), p 1.0",yes
+green run,Mogilev,1,"0 (-), p ","0 (-), p ",no
+green run,Moscow,1,"1 (1951-1951), p 0.868","1 (2017-2017), p 0.635",yes
+green run,Nizhny Novgorod,1,"0 (-), p ","0 (-), p ",no
+green run,Riga,1,"3 (1955-1957), p 0.954","3 (1971-1973), p 0.922",yes
+green run,Rostov-on-Don,1,"4 (1997-2000), p 0.987","5 (1973-1977), p 0.917",yes
+green run,Saint Petersburg,1,"2 (2006-2007), p 0.894","1 (1951-1951), p 1.0",yes
+green run,Tallinn,1,"6 (2015-2020), p 0.089","4 (1989-1992), p 0.271",yes
+green run,Vienna,1,"7 (1986-1992), p 0.791","7 (1974-1980), p 0.55",yes
+green run,Vilnius,1,"5 (2016-2020), p 0.109","3 (2022-2024), p 0.612",yes
+green run,Vitebsk,1,"0 (-), p ","0 (-), p ",no
+green run,Voronezh,1,"1 (1954-1954), p 1.0","1 (1960-1960), p 1.0",yes
+green run,Warsaw,1,"7 (2018-2024), p 0.432","10 (2015-2024), p 0.096",yes
+green run,Yekaterinburg,1,"0 (-), p ","0 (-), p ",no

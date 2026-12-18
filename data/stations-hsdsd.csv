@@ -1,0 +1,17 @@
+city,station_id,station_name,km_from_centre
+Tallinn,26038,TALLIN,4.9
+Saint Petersburg,26063,SANKT-PETERSBURG (LENINGRAD),6.9
+Riga,26422,RIGA,8.8
+Kaliningrad,26702,KALININGRAD,5.8
+Vilnius,26730,VIL'NJUS,1.8
+Minsk,26850,MINSK (doc = 27850),4.4
+Nizhny Novgorod,27553,GOR'KIJ,3.2
+Kazan,27595,KAZAN',11.2
+Moscow,27612,*MOSKVA (doc = 27515),5.4
+Yekaterinburg,28440,SVERDLOVSK,6.4
+Brest,33008,BREST,1.6
+Kyiv,33345,KIEV,5.3
+Voronezh,34122,VORONEZ,7.3
+Rostov-on-Don,34731,ROSTOV-NA-DONU,7.3
+Astana,35188,CELINOGRAD,3.9
+Almaty,36870,ALMA-ATA,5.9

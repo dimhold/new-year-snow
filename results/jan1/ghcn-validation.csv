@@ -1,0 +1,67 @@
+city,country,threshold,n,ghcn_white_nat_white,ghcn_zero_nat_white,ghcn_white_nat_zero,ghcn_zero_nat_zero,agreement,false_zero_share,years,own_validation,status
+Almaty,KZ,1,23,10,11,0,2,0.522,0.524,1973-2003,fail,failed
+Astana,KZ,1,24,13,11,0,0,0.542,0.458,1973-2004,fail,failed
+Brest,BY,1,47,22,2,2,21,0.915,0.083,1977-2023,fail,failed
+Gomel,BY,1,0,0,0,0,0,,,,fail,failed (country)
+Grodno,BY,1,0,0,0,0,0,,,,fail,failed (country)
+Kaliningrad,RU,1,43,16,2,0,25,0.953,0.111,1976-2018,fail,failed
+Kazan,RU,1,37,23,14,0,0,0.622,0.378,1973-2023,fail,failed
+Kyiv,UA,1,18,10,4,0,4,0.778,0.286,1973-1994,fail,failed
+Minsk,BY,1,25,15,4,0,6,0.84,0.211,1973-2006,fail,failed
+Mogilev,BY,1,0,0,0,0,0,,,,fail,failed (country)
+Moscow,RU,1,39,32,6,0,1,0.846,0.158,1973-2020,fail,failed
+Nizhny Novgorod,RU,1,29,24,5,0,0,0.828,0.172,1995-2023,fail,failed
+Riga,LV,1,28,12,5,0,11,0.821,0.294,1973-2003,fail,failed
+Rostov-on-Don,RU,1,1,0,0,0,1,1.0,,2004-2004,fail,failed
+Saint Petersburg,RU,1,51,29,14,1,7,0.706,0.326,1973-2023,fail,failed
+Tallinn,EE,1,47,25,9,0,13,0.809,0.265,1973-2023,fail,failed
+Vienna,AT,1,0,0,0,0,0,,,,fail,failed
+Vilnius,LT,1,23,10,3,2,8,0.783,0.231,1976-2023,fail,failed
+Vitebsk,BY,1,0,0,0,0,0,,,,fail,failed (country)
+Voronezh,RU,1,22,17,2,0,3,0.909,0.105,2002-2023,fail,failed
+Warsaw,PL,1,42,14,0,0,28,1.0,0.0,1982-2023,pass,validated
+Yekaterinburg,RU,1,45,27,18,0,0,0.6,0.4,1975-2023,fail,failed
+Almaty,KZ,10,11,7,2,0,2,0.818,0.222,1974-2003,fail,failed
+Astana,KZ,10,15,9,6,0,0,0.6,0.4,1973-2004,fail,failed
+Brest,BY,10,47,22,2,2,21,0.915,0.083,1977-2023,fail,failed
+Gomel,BY,10,0,0,0,0,0,,,,fail,failed (country)
+Grodno,BY,10,0,0,0,0,0,,,,fail,failed (country)
+Kaliningrad,RU,10,34,13,2,0,19,0.941,0.133,1977-2017,fail,failed
+Kazan,RU,10,29,21,8,0,0,0.724,0.276,1977-2023,fail,failed
+Kyiv,UA,10,14,8,2,0,4,0.857,0.2,1977-1994,fail,failed
+Minsk,BY,10,23,15,3,0,5,0.87,0.167,1976-2006,fail,failed
+Mogilev,BY,10,0,0,0,0,0,,,,fail,failed (country)
+Moscow,RU,10,30,26,3,0,1,0.9,0.103,1977-2019,fail,failed
+Nizhny Novgorod,RU,10,29,24,5,0,0,0.828,0.172,1995-2023,fail,failed
+Riga,LV,10,25,12,4,0,9,0.84,0.25,1976-2003,fail,failed
+Rostov-on-Don,RU,10,1,0,0,0,1,1.0,,2004-2004,fail,failed
+Saint Petersburg,RU,10,47,27,12,1,7,0.723,0.308,1973-2023,fail,failed
+Tallinn,EE,10,38,23,5,0,10,0.868,0.179,1974-2023,fail,failed
+Vienna,AT,10,0,0,0,0,0,,,,fail,failed
+Vilnius,LT,10,19,7,3,1,8,0.789,0.3,1977-2023,fail,failed
+Vitebsk,BY,10,0,0,0,0,0,,,,fail,failed (country)
+Voronezh,RU,10,22,17,2,0,3,0.909,0.105,2002-2023,fail,failed
+Warsaw,PL,10,40,14,0,0,26,1.0,0.0,1982-2023,pass,validated
+Yekaterinburg,RU,10,35,24,11,0,0,0.686,0.314,1975-2023,fail,failed
+Almaty,KZ,30,7,4,1,0,2,0.857,0.2,1977-2002,fail,failed
+Astana,KZ,30,10,7,3,0,0,0.7,0.3,1977-2004,fail,failed
+Brest,BY,30,40,21,2,2,15,0.9,0.087,1977-2022,fail,failed
+Gomel,BY,30,0,0,0,0,0,,,,fail,failed (country)
+Grodno,BY,30,0,0,0,0,0,,,,fail,failed (country)
+Kaliningrad,RU,30,25,11,2,0,12,0.92,0.154,1977-2017,fail,failed
+Kazan,RU,30,25,19,6,0,0,0.76,0.24,1977-2023,fail,failed
+Kyiv,UA,30,10,8,1,0,1,0.9,0.111,1977-1994,fail,failed
+Minsk,BY,30,23,15,3,0,5,0.87,0.167,1976-2006,fail,failed
+Mogilev,BY,30,0,0,0,0,0,,,,fail,failed (country)
+Moscow,RU,30,30,26,3,0,1,0.9,0.103,1977-2019,fail,failed
+Nizhny Novgorod,RU,30,29,24,5,0,0,0.828,0.172,1995-2023,fail,failed
+Riga,LV,30,21,9,3,0,9,0.857,0.25,1977-2003,fail,failed
+Rostov-on-Don,RU,30,1,0,0,0,1,1.0,,2004-2004,fail,failed
+Saint Petersburg,RU,30,37,22,7,1,7,0.784,0.241,1974-2023,fail,failed
+Tallinn,EE,30,25,16,2,0,7,0.92,0.111,1977-2022,fail,failed
+Vienna,AT,30,0,0,0,0,0,,,,fail,failed
+Vilnius,LT,30,16,6,2,1,7,0.812,0.25,1977-2023,fail,failed
+Vitebsk,BY,30,0,0,0,0,0,,,,fail,failed (country)
+Voronezh,RU,30,21,16,2,0,3,0.905,0.111,2003-2023,fail,failed
+Warsaw,PL,30,15,7,0,0,8,1.0,0.0,1983-2017,fail,failed
+Yekaterinburg,RU,30,28,23,5,0,0,0.821,0.179,1980-2023,fail,failed

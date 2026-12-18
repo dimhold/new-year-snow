@@ -1,0 +1,242 @@
+# City-year labels from blind searches for photos, video and news of the New Year night (CRITERIA, part B).
+# label: white | green | patchy | conflict | none; service_only: 1 if the label rests only on a weather-service statement in news.
+# Items with links: data/indirect-items.csv.
+# Reductions of the search summaries by the author: Moscow 2020 Zelenograd only -> none (not the city itself);
+# Gomel 2013 (source of 8 January, not the night) -> none; Kaliningrad 2011 green story is from the Baltic Spit -> dropped;
+# Tallinn 2020 rests on a 3 January recap (outside the window) -> none; Tallinn 2022 patchy + green -> green;
+# Tallinn 2024 "white later" item is a forecast for the morning -> dropped.
+# City-year label recomputed from the items by the CRITERIA rule where the search summary differed
+# (Almaty 2015, Moscow 2013, Saint Petersburg 2011 and 2020, Vienna 2015, Vitebsk 2016). Items: data/indirect-items.csv.
+# Rows of batches 010-012 (a second, gap-filling search, 13.12.2026) set by the same rule from the items; an item counts only if
+# its title, on-screen date, publication or an upload within days fixes the night (else excluded, reason in the items file).
+city,year,label,service_only,batch
+Saint Petersburg,2010,none,0,008
+Saint Petersburg,2011,green,0,008
+Saint Petersburg,2012,white,0,008
+Saint Petersburg,2013,green,0,008
+Saint Petersburg,2014,white,0,008
+Saint Petersburg,2015,white,0,008
+Saint Petersburg,2016,green,0,008
+Saint Petersburg,2017,conflict,0,008
+Saint Petersburg,2018,white,0,008
+Saint Petersburg,2019,green,0,008
+Saint Petersburg,2020,green,0,008
+Saint Petersburg,2021,white,1,008
+Saint Petersburg,2022,patchy,0,008
+Saint Petersburg,2023,white,0,008
+Saint Petersburg,2024,white,0,008
+Saint Petersburg,2025,white,0,008
+Moscow,2010,white,0,008
+Moscow,2011,white,0,008
+Moscow,2012,white,0,008
+Moscow,2013,green,0,008
+Moscow,2014,white,0,008
+Moscow,2015,white,0,008
+Moscow,2016,white,0,008
+Moscow,2017,green,0,008
+Moscow,2018,white,1,008
+Moscow,2019,patchy,0,008
+Moscow,2020,none,0,008
+Moscow,2021,white,0,008
+Moscow,2022,white,0,008
+Moscow,2023,white,0,008
+Moscow,2024,white,0,008
+Moscow,2025,white,0,008
+Vienna,2010,white,0,008
+Vienna,2011,none,0,008
+Vienna,2012,green,0,008
+Vienna,2013,green,0,008
+Vienna,2014,white,0,008
+Vienna,2015,green,0,008
+Vienna,2016,green,0,008
+Vienna,2017,green,0,008
+Vienna,2018,green,0,008
+Vienna,2019,green,0,008
+Vienna,2020,none,0,008
+Vienna,2021,green,0,008
+Vienna,2022,green,0,008
+Vienna,2023,green,0,008
+Vienna,2024,patchy,0,008
+Vienna,2025,green,0,008
+Almaty,2015,white,0,008
+Almaty,2022,white,0,008
+Almaty,2023,patchy,0,008
+Almaty,2024,white,0,008
+Almaty,2025,green,0,008
+Astana,2011,white,0,008
+Astana,2012,white,0,008
+Astana,2013,white,0,008
+Astana,2014,white,0,008
+Astana,2015,white,0,008
+Astana,2016,white,0,008
+Astana,2017,white,0,008
+Astana,2018,white,0,008
+Astana,2019,white,0,008
+Astana,2021,white,0,008
+Astana,2022,white,0,008
+Astana,2023,white,0,008
+Astana,2024,white,0,008
+Astana,2025,white,0,008
+Kyiv,2011,green,0,006
+Kyiv,2012,white,0,006
+Kyiv,2013,green,0,006
+Kyiv,2014,white,0,006
+Kyiv,2015,patchy,0,006
+Kyiv,2017,green,0,006
+Kyiv,2021,green,0,006
+Kyiv,2022,green,0,006
+Kyiv,2023,green,0,006
+Kyiv,2024,patchy,0,006
+Kyiv,2025,white,0,006
+Vilnius,2014,white,0,006
+Vilnius,2015,white,0,006
+Vilnius,2016,green,0,006
+Vilnius,2019,green,0,006
+Vilnius,2020,green,0,006
+Kaliningrad,2010,white,1,006
+Kaliningrad,2011,patchy,1,006
+Kaliningrad,2012,green,1,006
+Kaliningrad,2013,green,0,006
+Kaliningrad,2014,white,1,006
+Kaliningrad,2015,green,1,006
+Kaliningrad,2016,green,1,006
+Kaliningrad,2017,white,1,006
+Kaliningrad,2018,green,0,006
+Kaliningrad,2019,green,1,006
+Kaliningrad,2020,green,1,006
+Kaliningrad,2021,patchy,1,006
+Kaliningrad,2022,green,1,006
+Kaliningrad,2023,green,1,006
+Kaliningrad,2024,green,0,006
+Kaliningrad,2025,white,0,006
+Rostov-on-Don,2010,patchy,0,006
+Rostov-on-Don,2018,white,0,006
+Rostov-on-Don,2021,white,0,006
+Rostov-on-Don,2022,green,0,006
+Rostov-on-Don,2023,green,0,006
+Rostov-on-Don,2024,green,0,006
+Rostov-on-Don,2025,white,0,006
+Minsk,2010,white,0,004
+Minsk,2013,green,0,004
+Minsk,2017,green,0,004
+Minsk,2019,green,0,004
+Minsk,2020,green,0,004
+Minsk,2021,green,0,004
+Minsk,2022,green,0,004
+Minsk,2023,patchy,0,004
+Minsk,2024,green,0,004
+Minsk,2025,white,0,004
+Grodno,2012,patchy,0,004
+Grodno,2013,green,0,004
+Grodno,2014,patchy,0,004
+Grodno,2015,patchy,0,004
+Grodno,2016,green,0,004
+Grodno,2017,green,0,004
+Grodno,2018,patchy,0,004
+Grodno,2019,green,0,004
+Grodno,2020,green,0,004
+Grodno,2021,green,0,004
+Grodno,2025,white,0,004
+Brest,2010,white,0,004
+Brest,2011,green,0,004
+Brest,2013,green,0,004
+Brest,2014,patchy,0,004
+Brest,2015,green,0,004
+Brest,2016,green,0,004
+Brest,2017,white,0,004
+Brest,2018,green,0,004
+Brest,2019,green,0,004
+Brest,2020,green,0,004
+Brest,2021,green,0,004
+Brest,2022,green,0,004
+Brest,2023,green,0,004
+Brest,2024,green,0,004
+Brest,2025,white,0,004
+Gomel,2014,green,0,005
+Gomel,2015,white,0,005
+Gomel,2016,patchy,0,005
+Gomel,2017,green,0,005
+Gomel,2018,white,0,005
+Gomel,2019,green,0,005
+Gomel,2020,green,0,005
+Gomel,2021,green,0,005
+Gomel,2022,green,0,005
+Gomel,2023,patchy,0,005
+Gomel,2024,green,0,005
+Gomel,2025,white,0,005
+Mogilev,2017,green,0,005
+Mogilev,2018,white,0,005
+Mogilev,2020,green,0,005
+Mogilev,2022,green,0,005
+Mogilev,2024,green,0,005
+Mogilev,2025,white,0,005
+Vitebsk,2013,green,0,005
+Vitebsk,2016,green,0,005
+Vitebsk,2017,green,0,005
+Vitebsk,2018,white,0,005
+Vitebsk,2019,patchy,0,005
+Vitebsk,2024,green,0,005
+Warsaw,2010,white,0,007
+Warsaw,2011,green,0,007
+Warsaw,2012,green,0,007
+Warsaw,2013,green,0,007
+Warsaw,2014,patchy,0,007
+Warsaw,2015,green,0,007
+Warsaw,2016,green,0,007
+Warsaw,2017,green,0,007
+Warsaw,2018,green,0,007
+Warsaw,2019,green,0,007
+Warsaw,2020,green,0,007
+Warsaw,2021,green,0,007
+Warsaw,2022,green,0,007
+Warsaw,2023,green,0,007
+Warsaw,2024,green,0,007
+Warsaw,2025,white,0,007
+Riga,2010,white,0,007
+Riga,2011,green,0,007
+Riga,2018,green,0,007
+Riga,2025,white,0,007
+Tallinn,2010,white,0,007
+Tallinn,2011,white,0,007
+Tallinn,2012,patchy,0,007
+Tallinn,2013,green,0,007
+Tallinn,2014,patchy,0,007
+Tallinn,2016,green,0,007
+Tallinn,2017,green,0,007
+Tallinn,2018,conflict,0,007
+Tallinn,2019,green,0,007
+Tallinn,2021,white,0,007
+Tallinn,2022,green,0,007
+Tallinn,2023,white,0,007
+Tallinn,2024,green,0,007
+Tallinn,2025,white,0,007
+Almaty,2013,patchy,0,011
+Almaty,2016,white,0,011
+Almaty,2017,white,0,011
+Almaty,2018,white,0,011
+Almaty,2020,patchy,0,011
+Almaty,2021,white,0,011
+Riga,2012,green,0,010
+Riga,2013,green,0,010
+Riga,2014,white,0,010
+Riga,2015,white,0,010
+Riga,2016,green,0,010
+Riga,2017,green,0,010
+Riga,2019,green,0,010
+Riga,2020,green,0,010
+Riga,2021,white,0,010
+Riga,2023,white,0,010
+Riga,2024,green,0,010
+Mogilev,2011,green,0,012
+Mogilev,2012,white,0,012
+Mogilev,2023,green,0,012
+Vitebsk,2011,patchy,0,012
+Vitebsk,2015,green,0,012
+Vitebsk,2022,patchy,0,012
+Vitebsk,2023,green,0,012
+Vitebsk,2025,white,0,012
+Minsk,2011,green,0,012
+Minsk,2012,white,0,012
+Minsk,2014,white,0,012
+Minsk,2015,white,0,012
+Minsk,2018,patchy,0,012
